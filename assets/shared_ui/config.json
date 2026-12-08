@@ -1,0 +1,696 @@
+{
+  "importBase": "import",
+  "nativeBase": "native",
+  "name": "shared_ui",
+  "deps": [],
+  "uuids": [
+    "04Dto8YtBP0KhXJKuVq12b@6c48a",
+    "11Oa0uOrtCL7wkeFjCnnUx@6c48a",
+    "16xBRVD3FDE6hCh2uwi9pa@6c48a",
+    "17wONBq9deaZHmFYxUksLC@6c48a",
+    "1a72CcO/VHdbBmDoAYqIy7@6c48a",
+    "1fkxeXy6pJj5Bp1SX1X9PI@6c48a",
+    "26UbZ6vfdZb5vXgS+8djRA@6c48a",
+    "4aBJJ5WvZPtoURJJnjY4MP@6c48a",
+    "4aZRvDNMdBe4RRD5yTRiKr@6c48a",
+    "4bgVMUvM9JDrxEcXgQDTRe@6c48a",
+    "54Q4VghQ9J/56l3Ny8QGj7@6c48a",
+    "67AOFID1pYrqxjIPoTVvr/@6c48a",
+    "68RZ+r2HtG/JQpc3O1kpyQ@6c48a",
+    "6991YJytpVKKlLKf7ClfXb@6c48a",
+    "76GF+dXiVG9LaTqr/maa8o@6c48a",
+    "80mqy+X4hehJPRvFIEpDn5@6c48a",
+    "860I19uulVBqNN7MoJa3cD@6c48a",
+    "8ch6N6SLJWIaBOVPO7B5gn@6c48a",
+    "8cxXbr/d1TT5nft+B3mvcR@6c48a",
+    "8f/OtRpd9cyJZQxVOqtZqL@6c48a",
+    "9ac+BvCMFGmpsmzR9VXIKW@6c48a",
+    "9cG5vwiiVBZq7nj9GHGpgX@6c48a",
+    "b5IbUbX+dTEo5sYwbqnLPO@6c48a",
+    "bcrq1ZIIVSnYYvTxD9+LF/@6c48a",
+    "c2NXawLOdQI4iUpD6mwd6q@6c48a",
+    "c8KGS7PcZAMafaiezz4crG@6c48a",
+    "d0MR1juTFGOKp0Z1HMgJlI@6c48a",
+    "e2jlIa7XhMKYPU3EfBTUNu@6c48a",
+    "e4TA6ekaZQfJHhLdzYokuD@6c48a",
+    "e9D57xovleAr8tzTflNH/k@6c48a",
+    "f1q7ZS17VYT7LHP1OIG4qA@6c48a",
+    "f9T+wUu2NHKLuA4w5/A1E5@6c48a",
+    "fdbNGGnvhKo7Ar/FDxcOhF@6c48a",
+    "02GJyJGUVWtL1Y85X3+nOs",
+    "04Dto8YtBP0KhXJKuVq12b",
+    "0430YFr0lahaJ6F1h6XjmA",
+    "06rYZZxghAwZQkgXHqwcil",
+    "07aCppIdNS66jWYcv4UGia",
+    "08dbd2c8f",
+    "2dWp2HagZSt6y1+ujTYyBk@6c48a",
+    "0c2Te/UbRHt6Rm9hQORM5P",
+    "0fqr3Eg+VLcbzkyl8LrIko",
+    "10u5A9vklCoZwWtHKuWePo",
+    "11Oa0uOrtCL7wkeFjCnnUx",
+    "16xBRVD3FDE6hCh2uwi9pa",
+    "17wONBq9deaZHmFYxUksLC",
+    "1a72CcO/VHdbBmDoAYqIy7",
+    "1fkxeXy6pJj5Bp1SX1X9PI",
+    "26UbZ6vfdZb5vXgS+8djRA",
+    "29aADrPjpEJLB4w2K7Lkcs",
+    "2dWp2HagZSt6y1+ujTYyBk",
+    "35uB1VhvNVO6S4T7sUJjmb",
+    "3a7v572ClPjYkv6pO1ymqR",
+    "4aBJJ5WvZPtoURJJnjY4MP",
+    "4aZRvDNMdBe4RRD5yTRiKr",
+    "4bgVMUvM9JDrxEcXgQDTRe",
+    "54Q4VghQ9J/56l3Ny8QGj7",
+    "57ZVT5SMhW35T8wffdQe52",
+    "5eRH/r0fBfzJnJcY6BjYoN",
+    "5fnk8h32lWermPTpojG5WF",
+    "67AOFID1pYrqxjIPoTVvr/",
+    "68RZ+r2HtG/JQpc3O1kpyQ",
+    "6991YJytpVKKlLKf7ClfXb",
+    "76GF+dXiVG9LaTqr/maa8o",
+    "7dBoupHfBZ5IOVNT/fHCFJ",
+    "80mqy+X4hehJPRvFIEpDn5",
+    "860I19uulVBqNN7MoJa3cD",
+    "882MlkRPNG/L7BfrQFn4Kz",
+    "8ch6N6SLJWIaBOVPO7B5gn",
+    "8cupiLPjxIRbUXMcps2ic4",
+    "8cxXbr/d1TT5nft+B3mvcR",
+    "8f/OtRpd9cyJZQxVOqtZqL",
+    "9ac+BvCMFGmpsmzR9VXIKW",
+    "9cG5vwiiVBZq7nj9GHGpgX",
+    "a0EvrTMxdCA5s12zBtQH8S",
+    "b5IbUbX+dTEo5sYwbqnLPO",
+    "bcrq1ZIIVSnYYvTxD9+LF/",
+    "c2NXawLOdQI4iUpD6mwd6q",
+    "c8KGS7PcZAMafaiezz4crG",
+    "c8qwWiUphXRb9gWISGl2ZM",
+    "caiqgM8DJcAphPyNtxqsG/",
+    "d0MR1juTFGOKp0Z1HMgJlI",
+    "e2jlIa7XhMKYPU3EfBTUNu",
+    "e4TA6ekaZQfJHhLdzYokuD",
+    "e9D57xovleAr8tzTflNH/k",
+    "efb46ydD1Yl5MOypmgXPIw",
+    "f1q7ZS17VYT7LHP1OIG4qA",
+    "f7FBxdxYFfWLRWjdIChllO",
+    "f9T+wUu2NHKLuA4w5/A1E5",
+    "fdbNGGnvhKo7Ar/FDxcOhF",
+    "30afVLOhBRwYWkt4XxnOPN",
+    "8dWSmE6XRaYLTqEc4IRT5N",
+    "8dWSmE6XRaYLTqEc4IRT5N@6c48a",
+    "8aQw1augpUVb8wO6rbSKgb",
+    "f0gb3Qv5VVTp1++Dkbsons",
+    "f0gb3Qv5VVTp1++Dkbsons@6c48a",
+    "deoyHYrw5ewrRgPsCGHwz5",
+    "64zOyYpUJb17/DfRG93WVD",
+    "64zOyYpUJb17/DfRG93WVD@6c48a",
+    "fbXc0N7INdvZ64x8aTH9iV",
+    "70ISBRcRtQk5+lv5wCFwGg",
+    "70ISBRcRtQk5+lv5wCFwGg@6c48a",
+    "3d/3Gd9phQlZAju0kBISul",
+    "91tuxtiStbfp/eN0nk2VTW",
+    "91tuxtiStbfp/eN0nk2VTW@6c48a"
+  ],
+  "paths": {
+    "0": [
+      "home89/ui-676/texture",
+      2,
+      1
+    ],
+    "1": [
+      "home89/ui-788/texture",
+      2,
+      1
+    ],
+    "2": [
+      "home89/scene-788/texture",
+      2,
+      1
+    ],
+    "3": [
+      "role-icons/role-control/texture",
+      2,
+      1
+    ],
+    "4": [
+      "home89/scene-732/texture",
+      2,
+      1
+    ],
+    "5": [
+      "home89/scene-620/texture",
+      2,
+      1
+    ],
+    "6": [
+      "role-icons/role-buff/texture",
+      2,
+      1
+    ],
+    "7": [
+      "widgets/widgets_atlas_p1/texture",
+      2,
+      1
+    ],
+    "8": [
+      "role-icons/role-8425/texture",
+      2,
+      1
+    ],
+    "9": [
+      "atlas/art6/texture",
+      2,
+      1
+    ],
+    "10": [
+      "home89/scene-676/texture",
+      2,
+      1
+    ],
+    "11": [
+      "role-icons/role-dodge/texture",
+      2,
+      1
+    ],
+    "12": [
+      "role-icons/role-68b0/texture",
+      2,
+      1
+    ],
+    "13": [
+      "home89/drill/texture",
+      2,
+      1
+    ],
+    "14": [
+      "role-icons/role-7530/texture",
+      2,
+      1
+    ],
+    "15": [
+      "home89/motion-844/texture",
+      2,
+      1
+    ],
+    "16": [
+      "role-icons/role-lightning/texture",
+      2,
+      1
+    ],
+    "17": [
+      "role-icons/role-coin/texture",
+      2,
+      1
+    ],
+    "18": [
+      "widgets/s1-profile-art/texture",
+      2,
+      1
+    ],
+    "19": [
+      "home89/motion-732/texture",
+      2,
+      1
+    ],
+    "20": [
+      "home89/scene-844/texture",
+      2,
+      1
+    ],
+    "21": [
+      "home89/ui-620/texture",
+      2,
+      1
+    ],
+    "22": [
+      "widgets/faction-flag/texture",
+      2,
+      1
+    ],
+    "23": [
+      "home89/motion-788/texture",
+      2,
+      1
+    ],
+    "24": [
+      "home89/motion-676/texture",
+      2,
+      1
+    ],
+    "25": [
+      "home89/ui-844/texture",
+      2,
+      1
+    ],
+    "26": [
+      "role-icons/role-flight/texture",
+      2,
+      1
+    ],
+    "27": [
+      "role-icons/role-706b/texture",
+      2,
+      1
+    ],
+    "28": [
+      "atlas/chapter1-art-0/texture",
+      2,
+      1
+    ],
+    "29": [
+      "home89/motion-620/texture",
+      2,
+      1
+    ],
+    "30": [
+      "widgets/s1-download-art/texture",
+      2,
+      1
+    ],
+    "31": [
+      "role-icons/role-8c61/texture",
+      2,
+      1
+    ],
+    "32": [
+      "home89/ui-732/texture",
+      2,
+      1
+    ],
+    "33": [
+      "audio/approved/coin_collect_L",
+      5,
+      1
+    ],
+    "34": [
+      "home89/ui-676",
+      1,
+      1
+    ],
+    "35": [
+      "widgets/s1-download-art",
+      3,
+      1
+    ],
+    "36": [
+      "fonts/ttgameSH",
+      4,
+      1
+    ],
+    "37": [
+      "audio/approved/ui_error_B",
+      5,
+      1
+    ],
+    "39": [
+      "widgets/s1-cdk-art/texture",
+      2,
+      1
+    ],
+    "40": [
+      "fonts/ttgameS",
+      4,
+      1
+    ],
+    "41": [
+      "home89/codex-palette",
+      0,
+      1
+    ],
+    "42": [
+      "atlas/manifest",
+      3,
+      1
+    ],
+    "43": [
+      "home89/ui-788",
+      1,
+      1
+    ],
+    "44": [
+      "home89/scene-788",
+      1,
+      1
+    ],
+    "45": [
+      "role-icons/role-control",
+      1,
+      1
+    ],
+    "46": [
+      "home89/scene-732",
+      1,
+      1
+    ],
+    "47": [
+      "home89/scene-620",
+      1,
+      1
+    ],
+    "48": [
+      "role-icons/role-buff",
+      1,
+      1
+    ],
+    "49": [
+      "fonts/ttgame",
+      4,
+      1
+    ],
+    "50": [
+      "widgets/s1-cdk-art",
+      1,
+      1
+    ],
+    "51": [
+      "audio/approved/ui_click_A",
+      5,
+      1
+    ],
+    "52": [
+      "fonts/ttgameB",
+      4,
+      1
+    ],
+    "53": [
+      "widgets/widgets_atlas_p1",
+      1,
+      1
+    ],
+    "54": [
+      "role-icons/role-8425",
+      1,
+      1
+    ],
+    "55": [
+      "atlas/art6",
+      1,
+      1
+    ],
+    "56": [
+      "home89/scene-676",
+      1,
+      1
+    ],
+    "57": [
+      "audio/approved/recruit_reveal_I",
+      5,
+      1
+    ],
+    "58": [
+      "audio/approved/ui_back_A",
+      5,
+      1
+    ],
+    "59": [
+      "audio/approved/bgm",
+      5,
+      1
+    ],
+    "60": [
+      "role-icons/role-dodge",
+      1,
+      1
+    ],
+    "61": [
+      "role-icons/role-68b0",
+      1,
+      1
+    ],
+    "62": [
+      "home89/drill",
+      1,
+      1
+    ],
+    "63": [
+      "role-icons/role-7530",
+      1,
+      1
+    ],
+    "64": [
+      "widgets/s1-cdk-art",
+      3,
+      1
+    ],
+    "65": [
+      "home89/motion-844",
+      1,
+      1
+    ],
+    "66": [
+      "role-icons/role-lightning",
+      1,
+      1
+    ],
+    "67": [
+      "widgets/widgets_atlas",
+      3,
+      1
+    ],
+    "68": [
+      "role-icons/role-coin",
+      1,
+      1
+    ],
+    "69": [
+      "fonts/ttgameH",
+      4,
+      1
+    ],
+    "70": [
+      "widgets/s1-profile-art",
+      1,
+      1
+    ],
+    "71": [
+      "home89/motion-732",
+      1,
+      1
+    ],
+    "72": [
+      "home89/scene-844",
+      1,
+      1
+    ],
+    "73": [
+      "home89/ui-620",
+      1,
+      1
+    ],
+    "74": [
+      "fonts/hero_name_hand_full",
+      4,
+      1
+    ],
+    "75": [
+      "widgets/faction-flag",
+      1,
+      1
+    ],
+    "76": [
+      "home89/motion-788",
+      1,
+      1
+    ],
+    "77": [
+      "home89/motion-676",
+      1,
+      1
+    ],
+    "78": [
+      "home89/ui-844",
+      1,
+      1
+    ],
+    "79": [
+      "audio/approved/harvest_W",
+      5,
+      1
+    ],
+    "80": [
+      "audio/approved/recruit_rare_G",
+      5,
+      1
+    ],
+    "81": [
+      "role-icons/role-flight",
+      1,
+      1
+    ],
+    "82": [
+      "role-icons/role-706b",
+      1,
+      1
+    ],
+    "83": [
+      "atlas/chapter1-art-0",
+      1,
+      1
+    ],
+    "84": [
+      "home89/motion-620",
+      1,
+      1
+    ],
+    "85": [
+      "widgets/s1-profile-art",
+      3,
+      1
+    ],
+    "86": [
+      "widgets/s1-download-art",
+      1,
+      1
+    ],
+    "87": [
+      "audio/approved/star_up_G",
+      5,
+      1
+    ],
+    "88": [
+      "role-icons/role-8c61",
+      1,
+      1
+    ],
+    "89": [
+      "home89/ui-732",
+      1,
+      1
+    ],
+    "90": [
+      "widgets/s1-tasks-art",
+      3,
+      1
+    ],
+    "91": [
+      "widgets/s1-tasks-art",
+      1,
+      1
+    ],
+    "92": [
+      "widgets/s1-tasks-art/texture",
+      2,
+      1
+    ],
+    "93": [
+      "widgets/s1-farm-unlock-art",
+      3,
+      1
+    ],
+    "94": [
+      "widgets/s1-farm-unlock-art",
+      1,
+      1
+    ],
+    "95": [
+      "widgets/s1-farm-unlock-art/texture",
+      2,
+      1
+    ],
+    "96": [
+      "widgets/s1-home-notices-art",
+      3,
+      1
+    ],
+    "97": [
+      "widgets/s1-home-notices-art",
+      1,
+      1
+    ],
+    "98": [
+      "widgets/s1-home-notices-art/texture",
+      2,
+      1
+    ],
+    "99": [
+      "widgets/s1-farm-harvest-art",
+      3,
+      1
+    ],
+    "100": [
+      "widgets/s1-farm-harvest-art",
+      1,
+      1
+    ],
+    "101": [
+      "widgets/s1-farm-harvest-art/texture",
+      2,
+      1
+    ],
+    "102": [
+      "widgets/s1-farm-plots-art",
+      3,
+      1
+    ],
+    "103": [
+      "widgets/s1-farm-plots-art",
+      1,
+      1
+    ],
+    "104": [
+      "widgets/s1-farm-plots-art/texture",
+      2,
+      1
+    ]
+  },
+  "scenes": {},
+  "packs": {
+    "08dbd2c8f": [
+      4,
+      5,
+      39,
+      8,
+      7,
+      9,
+      17,
+      18,
+      19,
+      20,
+      21,
+      2,
+      3,
+      0,
+      13,
+      16,
+      15,
+      1,
+      6,
+      11,
+      12,
+      14,
+      10,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      92,
+      95,
+      98,
+      101,
+      104
+    ]
+  },
+  "versions": {
+    "import": [],
+    "native": []
+  },
+  "redirect": [],
+  "debug": false,
+  "extensionMap": {},
+  "hasPreloadScript": true,
+  "dependencyRelationships": {},
+  "types": [
+    "cc.EffectAsset",
+    "cc.ImageAsset",
+    "cc.Texture2D",
+    "cc.JsonAsset",
+    "cc.TTFFont",
+    "cc.AudioClip"
+  ]
+}

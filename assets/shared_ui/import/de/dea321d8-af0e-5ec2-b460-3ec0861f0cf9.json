@@ -1,0 +1,324 @@
+[
+  1,
+  0,
+  0,
+  [
+    [
+      "cc.JsonAsset",
+      [
+        "_name",
+        "json"
+      ],
+      1
+    ]
+  ],
+  [
+    [
+      0,
+      0,
+      1,
+      3
+    ]
+  ],
+  [
+    [
+      0,
+      "s1-home-notices-art",
+      {
+        "friends-locked-paper": [
+          1,
+          1,
+          663,
+          632
+        ],
+        "ad-reward-paper": [
+          666,
+          1,
+          728,
+          586
+        ],
+        "ad-unavailable-paper": [
+          1,
+          635,
+          665,
+          414
+        ],
+        "save-failure-backing": [
+          668,
+          635,
+          695,
+          387
+        ],
+        "save-failure-paper": [
+          1365,
+          635,
+          642,
+          337
+        ],
+        "friends-locked-swords": [
+          1,
+          1051,
+          426,
+          265
+        ],
+        "share-icon": [
+          429,
+          1051,
+          225,
+          237
+        ],
+        "ad-unavailable-film": [
+          656,
+          1051,
+          407,
+          201
+        ],
+        "ad-reward-film": [
+          1065,
+          1051,
+          420,
+          187
+        ],
+        "friends-disabled-oval": [
+          1487,
+          1051,
+          531,
+          149
+        ],
+        "ad-reward-title-blank": [
+          1,
+          1318,
+          497,
+          148
+        ],
+        "share-title": [
+          500,
+          1318,
+          507,
+          140
+        ],
+        "reward-toast-paper": [
+          1009,
+          1318,
+          555,
+          138
+        ],
+        "friends-select-button": [
+          1566,
+          1318,
+          371,
+          127
+        ],
+        "warning-medallion": [
+          1,
+          1468,
+          122,
+          123
+        ],
+        "friends-locked-title": [
+          125,
+          1468,
+          431,
+          120
+        ],
+        "reward-green-check": [
+          558,
+          1468,
+          119,
+          119
+        ],
+        "ad-watch-button": [
+          679,
+          1468,
+          323,
+          115
+        ],
+        "ad-cancel-button": [
+          1004,
+          1468,
+          308,
+          115
+        ],
+        "ad-retry-button": [
+          1314,
+          1468,
+          364,
+          114
+        ],
+        "share-notice-paper": [
+          1,
+          1593,
+          572,
+          111
+        ],
+        "save-failure-retry-base": [
+          575,
+          1593,
+          289,
+          104
+        ],
+        "save-failed-title": [
+          866,
+          1593,
+          369,
+          103
+        ],
+        "save-failure-close-base": [
+          1237,
+          1593,
+          286,
+          103
+        ],
+        "ad-reward-title": [
+          1525,
+          1593,
+          345,
+          99
+        ],
+        "ad-unavailable-title": [
+          1,
+          1706,
+          475,
+          97
+        ],
+        "friends-join-label": [
+          478,
+          1706,
+          247,
+          94
+        ],
+        "friends-notice-paper": [
+          727,
+          1706,
+          535,
+          93
+        ],
+        "friends-create-label": [
+          1264,
+          1706,
+          248,
+          91
+        ],
+        "friends-swords": [
+          1514,
+          1706,
+          102,
+          91
+        ],
+        "friends-service-label": [
+          1618,
+          1706,
+          302,
+          85
+        ],
+        "reward-claimed-title": [
+          1,
+          1805,
+          302,
+          69
+        ],
+        "friends-people": [
+          305,
+          1805,
+          111,
+          69
+        ],
+        "save-retry-subtitle": [
+          418,
+          1805,
+          169,
+          67
+        ],
+        "share-instruction": [
+          589,
+          1805,
+          471,
+          58
+        ],
+        "share-ray-right-upper": [
+          1062,
+          1805,
+          55,
+          56
+        ],
+        "share-ray-upper": [
+          1119,
+          1805,
+          51,
+          50
+        ],
+        "share-ray-middle": [
+          1172,
+          1805,
+          63,
+          35
+        ],
+        "share-ray-lower": [
+          1237,
+          1805,
+          42,
+          34
+        ],
+        "warning-left-upper": [
+          1281,
+          1805,
+          38,
+          34
+        ],
+        "warning-right-upper": [
+          1321,
+          1805,
+          37,
+          33
+        ],
+        "share-ray-right-middle": [
+          1360,
+          1805,
+          54,
+          32
+        ],
+        "share-ray-right-lower": [
+          1416,
+          1805,
+          37,
+          28
+        ],
+        "warning-right-lower": [
+          1455,
+          1805,
+          36,
+          28
+        ],
+        "warning-left-lower": [
+          1493,
+          1805,
+          33,
+          27
+        ],
+        "save-failure-divider": [
+          1528,
+          1805,
+          472,
+          26
+        ],
+        "warning-right-middle": [
+          1,
+          1876,
+          47,
+          24
+        ],
+        "warning-left-middle": [
+          50,
+          1876,
+          46,
+          24
+        ]
+      }
+    ]
+  ],
+  0,
+  0,
+  [],
+  [],
+  []
+]

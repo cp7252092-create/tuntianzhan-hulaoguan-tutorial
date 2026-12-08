@@ -1,0 +1,128 @@
+{
+  "detail-hero-header.webp": {
+    "reason": "Replaced the assembled hero-template crop with complete detail components",
+    "sha256": "6ec8de12f119e1e6d3873964f25e63311a327c8672f04e5e933764f7effe019d",
+    "bytesRemoved": 79876,
+    "originalRetained": null
+  },
+  "detail-paper-runtime.webp": {
+    "reason": "Replaced the reduced export with the complete Battle2 original paper",
+    "sha256": "218ad815c579149938f54c313af9073c186bfd28ee9e13c293d39c44622381da",
+    "bytesRemoved": 22048,
+    "originalRetained": null
+  },
+  "detail-star-empty.png": {
+    "reason": "Battle2 uses the standalone outline for all unfilled stars",
+    "sha256": "42886b10dd3244912bde1edc00269ce923a971f6f2f1bcd9d04b8e3e420caef0",
+    "bytesRemoved": 0,
+    "originalRetained": "/Volumes/ORICO/CodexProjects/新版抖音002/独立素材/图鉴共用详情-v013/PNG/detail-star-empty.png"
+  },
+  "camp-bond-frame.webp": {
+    "reason": "Replaced the reduced export with the complete Battle2 bond frame",
+    "sha256": "75c883253d50348becf0c816b493b0a95f2936f76ecb4a5122492aa5ef6690fa",
+    "bytesRemoved": 3732,
+    "originalRetained": null
+  },
+  "effect-skill-frame.webp": {
+    "reason": "Replaced the reduced export with the complete Battle2 effect frame",
+    "sha256": "40268e54e20bbdb1710cd45d9548988f6fc46886a669d22545ca4471b48e4d9e",
+    "bytesRemoved": 9122,
+    "originalRetained": null
+  },
+  "detail-numbers.ttf": {
+    "reason": "Replaced the legacy subset with the shared, licensed Tuntian Serif Heavy program font",
+    "sha256": "3c34119d6a94a0f4c2ff47c0cf4b3be350e3b4efbba8167378341ec3dc14e2d1",
+    "bytesRemoved": 0,
+    "originalRetained": "/Volumes/ORICO/CodexProjects/新版抖音002/battle-map-review/战场地块模拟器/战场详情-整张手绘/detail-numbers.ttf"
+  },
+  "recruit-flag.png": {
+    "reason": "Replaced the mount with the same flag using the simulator recruit color treatment",
+    "sha256": "6ecc21a550e0708659e1307a4098e7519164f989628c402b500cdcc5315b8c24",
+    "bytesRemoved": 0,
+    "originalRetained": "/Volumes/ORICO/CodexProjects/新版抖音002/招募网页模拟/assets/sprites/mini-flag-blank.png"
+  },
+  "soil.webp": {
+    "reason": "Replaced by the approved complete soil tile",
+    "sha256": "c5bf4f40f1401d19bb3d3f1300ce76d99f4afde76f417ba0fa5f48656997f0e2",
+    "bytesRemoved": 17754,
+    "originalRetained": null
+  },
+  "paddy-ground.webp": {
+    "reason": "Replaced by the approved empty paddy tile",
+    "sha256": "d6648754171754b13842d29ac4d58bcd3e3f3ce20a508155d3bafa7a1ef72bf9",
+    "bytesRemoved": 65202,
+    "originalRetained": null
+  },
+  "paddy-heading.webp": {
+    "reason": "Replaced by complete paddy tiles",
+    "sha256": "f06637d5babb336ed3d6455e4da76f2d435efb270e885491fb6a4e8c4354e64a",
+    "bytesRemoved": 45086,
+    "originalRetained": null
+  },
+  "paddy-ripe.webp": {
+    "reason": "Replaced by complete paddy tiles",
+    "sha256": "ec0fcc76c9bbdf1870d0987695242e739c8815713df985c404a33ab02c4df503",
+    "bytesRemoved": 62900,
+    "originalRetained": null
+  },
+  "granary-ground.webp": {
+    "reason": "Replaced by the complete granary tile",
+    "sha256": "f0fc6b816df7bad0e1b216b6aebd43245c03a802f22e34df741acae2dde0b7b9",
+    "bytesRemoved": 47450,
+    "originalRetained": null
+  },
+  "granary-planted-sacks.png": {
+    "reason": "Included in the approved complete granary tile",
+    "sha256": "d6b86234110c0be102700d4d00db9fbe5284b99c8fe318db9eec001cfa2129ee",
+    "bytesRemoved": 0,
+    "originalRetained": "/Volumes/ORICO/CodexProjects/新版抖音002/独立素材/农田与粮仓-v001/粮袋草丛物件-v002.png"
+  },
+  "granary-tile.png": {
+    "reason": "Replaced by separate full-size ground, building and sacks",
+    "sha256": "114f2ddda80aefe9ec0193406e15e25ce9272ec9ad27a0442ecd7c1e9911220e",
+    "bytesRemoved": 0,
+    "originalRetained": "/Volumes/ORICO/CodexProjects/新版抖音002/概念图汇总/土块战场与手牌-v001-20261202/granary-tile-concept-v002.png"
+  },
+  "battle-forage.webp": {
+    "reason": "Replaced by the v028 wallet and independent wheat icon",
+    "sha256": "6a6bef7ba525208333b0bca1e1cb34c75cd3cae1d5c3a89d210abe1b43a1aa50",
+    "bytesRemoved": 27718,
+    "originalRetained": null
+  },
+  "hand-price-forage.webp": {
+    "reason": "Replaced by the v028 circular cost badge and independent wheat icon",
+    "sha256": "e112dfdc2827249c478eff08f99ae63a52b5f48f17e2e22c6a0576b9a3b4a277",
+    "bytesRemoved": 12484,
+    "originalRetained": null
+  },
+  "hand-price-coin.webp": {
+    "reason": "Replaced by the v028 circular cost badge",
+    "sha256": "a33e4348bd51ea330030a046460446fcd0e00a38bc0732062afba636b6f09bd5",
+    "bytesRemoved": 0,
+    "originalRetained": "/Volumes/ORICO/CodexProjects/新版抖音002/battle-map-review/战场地块模拟器/战斗概念图层/主界面/hand-price-coin.webp"
+  },
+  "hud-chapter.webp": {
+    "reason": "Chapter title removed from the v028 battle HUD",
+    "sha256": "6de968492f0faec4ad539cfa1e64210ef71b6f4aff0515aed87a654e51df2bdd",
+    "bytesRemoved": 0,
+    "originalRetained": "/Volumes/ORICO/CodexProjects/新版抖音002/battle-map-review/战场地块模拟器/战斗概念图层/主界面/hud-chapter.webp"
+  },
+  "battle-forage-wallet.png": {
+    "reason": "Replaced by the v007 combined bag and balance plate",
+    "sha256": "04f751d3aa40f8dece6638680444b72f9028c7fa58b6733cc74f776b2a29ba99",
+    "bytesRemoved": 0,
+    "originalRetained": "/Volumes/ORICO/CodexProjects/新版抖音002/概念图汇总/战场粮草整页概念-v002/粮袋图标-概念.png"
+  },
+  "battle-hand-fee-dot.png": {
+    "reason": "Replaced by the v007 oval fee badge",
+    "sha256": "9335b35aabcde5c1c17e01af3a9ed8589fb3bbce755b14b5aeea754e29539a5c",
+    "bytesRemoved": 0,
+    "originalRetained": "/Volumes/ORICO/CodexProjects/新版抖音002/概念图汇总/战场粮草整页概念-v014/费用圆底.png"
+  },
+  "granary.webp": {
+    "reason": "Replaced by the approved standalone granary building in the resource detail",
+    "sha256": "e58b0e4efc37b7538844a375d13017c866f05f730bd8428bea1a23a6e61c6bae",
+    "bytesRemoved": 71348,
+    "originalRetained": null
+  }
+}

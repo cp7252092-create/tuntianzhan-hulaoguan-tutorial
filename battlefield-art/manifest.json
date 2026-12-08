@@ -1,0 +1,3033 @@
+{
+  "assets": {
+    "ground-player.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/屯田战-S1第一章手机测试发布-20261114/audit/release23/interface-restoration-followup-20261125/设置与资源下载交件/实际对照/主公资料与农田收获整页复查/后续复验/完整补绘复验/复测修订二/工作文件/农田生长动画/农田升级/battlefield-terrain/uncultivated.png",
+      "sourceSha256": "05a3c80fe49ce93620930467d477aa9a6968afdc9e094840fcb26f8304496b2b",
+      "sha256": "2b1f53e4c18347fdbde80745e75f840701938a066d4805f85c48bcabd78aaddc",
+      "size": [
+        504,
+        720
+      ],
+      "preparation": "ground-only canvas export aligned to real 7×10 hit grid"
+    },
+    "ground-cultivated.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/屯田战-S1第一章手机测试发布-20261114/audit/release23/interface-restoration-followup-20261125/设置与资源下载交件/实际对照/主公资料与农田收获整页复查/后续复验/完整补绘复验/复测修订二/工作文件/农田生长动画/农田升级/battlefield-terrain/cultivated.png",
+      "sourceSha256": "d9f7be1619537ae8d59c01a00159c5de94a6fe0c287fc514c0e821084c959b04",
+      "sha256": "281557bbb1ec8b99c6956e7b40dcb5cfc6c824840b142b12ed5bd9c4679fe857",
+      "size": [
+        504,
+        720
+      ],
+      "preparation": "ground-only canvas export aligned to real 7×10 hit grid, saturation increased by 18%"
+    },
+    "ground-enemy.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/屯田战-S1第一章手机测试发布-20261114/audit/release23/interface-restoration-followup-20261125/设置与资源下载交件/实际对照/主公资料与农田收获整页复查/后续复验/完整补绘复验/复测修订二/工作文件/农田生长动画/农田升级/battlefield-terrain/mirrored.png",
+      "sourceSha256": "b27bd35464bae4e4e8b463d2d93fe2a855136a40b309afb9245646931518877a",
+      "sha256": "6dfa677f097a3830fb97fa2fb0a3c9b1f52bbf59d30624ed594b71f53dd3beae",
+      "size": [
+        504,
+        720
+      ],
+      "preparation": "ground-only canvas export aligned to real 7×10 hit grid"
+    },
+    "passage.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/屯田战-S1第一章手机测试发布-20261114/audit/release23/interface-restoration-followup-20261125/设置与资源下载交件/实际对照/主公资料与农田收获整页复查/后续复验/完整补绘复验/复测修订二/工作文件/农田生长动画/农田升级/battlefield-terrain/passage.png",
+      "sourceSha256": "dfa055bd93b89300da95d2e843f0feb73f07ecc0cc866b4110eb15694b83e365",
+      "sha256": "fc3e3f92d47f58decdf61537dee25d79b7047d85a163a396d5cbc90a337f1a82",
+      "size": [
+        807,
+        109
+      ],
+      "preparation": "ground-only canvas export, lossless encoding"
+    },
+    "passage-runes.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/battle-map-review/战场地块模拟器/战斗概念图层/主界面/passage-runes.webp",
+      "sourceSha256": "3972c3f0f0cd542137aff29e3baaee9ed91d2a31ab22f3095d29af8947f524c7",
+      "sha256": "3972c3f0f0cd542137aff29e3baaee9ed91d2a31ab22f3095d29af8947f524c7",
+      "size": [
+        1024,
+        1672
+      ],
+      "preparation": "original bytes"
+    },
+    "passage-streams.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/battle-map-review/战场地块模拟器/战斗概念图层/主界面/passage-streams.webp",
+      "sourceSha256": "d192f824113ac229706811639375f0ff8d2bcb593d90bead7c202d783de2d8a8",
+      "sha256": "d192f824113ac229706811639375f0ff8d2bcb593d90bead7c202d783de2d8a8",
+      "size": [
+        1024,
+        1672
+      ],
+      "preparation": "original bytes"
+    },
+    "sale-slot.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/battle-map-review/战场地块模拟器/战斗概念图层/主界面/sale-slot-v001.webp",
+      "sourceSha256": "6e388635a4bf0fb38e192c2e90a959e3c87c433798e3070e9830dad2ed8b74b1",
+      "sha256": "6e388635a4bf0fb38e192c2e90a959e3c87c433798e3070e9830dad2ed8b74b1",
+      "size": [
+        256,
+        256
+      ],
+      "preparation": "original bytes"
+    },
+    "sale-coin.png": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/招募网页模拟/assets/ui/icon-coin-hud.png",
+      "sourceSha256": "6fb044a6509c027bebabcf79dcd35b07680678560d6361630e9066db0aef06a4",
+      "sha256": "6fb044a6509c027bebabcf79dcd35b07680678560d6361630e9066db0aef06a4",
+      "size": [
+        51,
+        51
+      ],
+      "preparation": "original bytes"
+    },
+    "battle-forage-wallet-v007.png": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/概念图汇总/战场粮草跳字概念-v003/粮袋余额-无字底.png",
+      "sourceSha256": "853507f2e704e7898c3362a19d5e1eba8a730f7011f5910b63910e66a808a189",
+      "sha256": "853507f2e704e7898c3362a19d5e1eba8a730f7011f5910b63910e66a808a189",
+      "size": [
+        464,
+        208
+      ],
+      "preparation": "original bytes"
+    },
+    "battle-forage-wheat.png": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/概念图汇总/战场粮草整页概念-v002/费用麦穗-概念.png",
+      "sourceSha256": "42ceb8c3ce065633537c49bc0cf13e8fcf17a4f489120a7f21b9f391dfcbe6b3",
+      "sha256": "42ceb8c3ce065633537c49bc0cf13e8fcf17a4f489120a7f21b9f391dfcbe6b3",
+      "size": [
+        234,
+        288
+      ],
+      "preparation": "original bytes"
+    },
+    "clash.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/battle-map-review/战场地块模拟器/战斗概念图层/主界面/clash.webp",
+      "sourceSha256": "a6aedd5de90ec5d2ccd5a171ef358d7ccb853372c0675eaac2b18990f47813a7",
+      "sha256": "a6aedd5de90ec5d2ccd5a171ef358d7ccb853372c0675eaac2b18990f47813a7",
+      "size": [
+        40,
+        37
+      ],
+      "preparation": "original bytes"
+    },
+    "clock.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/battle-map-review/战场地块模拟器/战斗概念图层/重绘图标/clock.webp",
+      "sourceSha256": "989e6c966199e063c089140cbefea57be7f47518d659fa13dc1e5fd9bf04b32a",
+      "sha256": "989e6c966199e063c089140cbefea57be7f47518d659fa13dc1e5fd9bf04b32a",
+      "size": [
+        140,
+        142
+      ],
+      "preparation": "original bytes"
+    },
+    "warning-ink.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/battle-map-review/战场地块模拟器/战斗概念图层/主界面/warning-ink.webp",
+      "sourceSha256": "4e36c19adc7e9e092f6b543f6dd2da58ae651f78f5787d14cafe16b2aaa95224",
+      "sha256": "4e36c19adc7e9e092f6b543f6dd2da58ae651f78f5787d14cafe16b2aaa95224",
+      "size": [
+        2100,
+        57
+      ],
+      "preparation": "original bytes"
+    },
+    "settings.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/battle-map-review/战场地块模拟器/战斗概念图层/重绘图标/settings.webp",
+      "sourceSha256": "a712583b23421cef72d5a613b7c495577cac5397e5d1a63f11b48462c193a1fb",
+      "sha256": "a712583b23421cef72d5a613b7c495577cac5397e5d1a63f11b48462c193a1fb",
+      "size": [
+        140,
+        139
+      ],
+      "preparation": "original bytes"
+    },
+    "generals.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/battle-map-review/战场地块模拟器/战斗概念图层/重绘图标/generals.webp",
+      "sourceSha256": "807cab9450eabdaa3e2c72a67b111d11f3b2337d0e384534b813561713a3ae47",
+      "sha256": "807cab9450eabdaa3e2c72a67b111d11f3b2337d0e384534b813561713a3ae47",
+      "size": [
+        240,
+        355
+      ],
+      "preparation": "original bytes"
+    },
+    "refresh.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/battle-map-review/战场地块模拟器/战场界面-纸卡重绘/refresh.webp",
+      "sourceSha256": "4372be6b69bc029e1211cc971a3646d3002a6139aa10767de096a21932847bdf",
+      "sha256": "4372be6b69bc029e1211cc971a3646d3002a6139aa10767de096a21932847bdf",
+      "size": [
+        303,
+        358
+      ],
+      "preparation": "original bytes"
+    },
+    "refresh-plaque-bg.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/battle-map-review/战场地块模拟器/战场界面-纸卡重绘/refresh.webp",
+      "sourceSha256": "4372be6b69bc029e1211cc971a3646d3002a6139aa10767de096a21932847bdf",
+      "sha256": "ffd44ce330b3ad97400ef096037ded4c8cd58d28be65f3cdfb126725dfb01f26",
+      "size": [
+        303,
+        358
+      ],
+      "preparation": "refresh plaque background with center arrow separated for independent spin animation"
+    },
+    "refresh-arrows.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/battle-map-review/战场地块模拟器/战场界面-纸卡重绘/refresh.webp",
+      "sourceSha256": "4372be6b69bc029e1211cc971a3646d3002a6139aa10767de096a21932847bdf",
+      "sha256": "b1fd995593ba3ddaeedc28fb28f70bdf241e2ce75b4e341f3337cdeab19951d8",
+      "size": [
+        176,
+        176
+      ],
+      "preparation": "hand-painted refresh circular arrows centered at pivot (156, 124) for rotation"
+    },
+    "hand-soil.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/概念图汇总/土块战场与手牌-v001-20261202/hand-soil-v003.png",
+      "sourceSha256": "7ec70385205462209951212664835b3559175c98f44936cabda5923805278728",
+      "sha256": "1a2c526b1ffeb2ef47b6a55d095aa4de973dcae67affbf8d772b668b18e0e911",
+      "size": [
+        299,
+        436
+      ],
+      "preparation": "whole approved card, proportionate runtime-size export",
+      "assetId": "s1-battle-soil-hand"
+    },
+    "hand-farm.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/概念图汇总/资源手牌-Krumit画风-v001/稻田-资源手牌-v003.png",
+      "sourceSha256": "ecae903302b97ab9c2413d5a72c68eeeb0a9478622e46d52da141b0acd9acc16",
+      "sha256": "aad672f24933a6d27724ec87becca1b5a3cf470341b8ca6217e3dfd694b99661",
+      "size": [
+        299,
+        436
+      ],
+      "preparation": "whole approved card, proportionate runtime-size export"
+    },
+    "hand-warehouse.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/概念图汇总/资源手牌-Krumit画风-v001/粮仓-资源手牌-v002.png",
+      "sourceSha256": "18cf542d115ea78ee3351d83aec43eb1cead6795e832a14fdd56c74c52c55d55",
+      "sha256": "b7addb24ab076773ab264da2109b6686e7be9c8c235c127145efa3f662e9bf16",
+      "size": [
+        299,
+        436
+      ],
+      "preparation": "whole approved card, proportionate runtime-size export"
+    },
+    "hand-blade.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/概念图汇总/兵营卡牌-建筑样卡-v001/评级放大-v001/刀兵营-建筑地块-v004.png",
+      "sourceSha256": "a5e11fd8c10ae5296f26594bb5130954819fcb296d8e511dc227822f47f4e410",
+      "sha256": "3b345cc38115efa263356f90f83603c5956479e71e99b732ae87ab7ac44a6c47",
+      "size": [
+        299,
+        436
+      ],
+      "preparation": "whole approved card, proportionate runtime-size export"
+    },
+    "hand-spear.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/概念图汇总/兵营卡牌-建筑样卡-v001/评级放大-v001/枪兵营-建筑地块-v005.png",
+      "sourceSha256": "fa386124ef367313aa6a5515b7d54398ed26fd26d7b8678d9f1565c736a78354",
+      "sha256": "c92d26b934e45a7bd5be129ff5bcf63bd5a7e956779066d0a122a613d8706c22",
+      "size": [
+        299,
+        436
+      ],
+      "preparation": "whole approved card, proportionate runtime-size export"
+    },
+    "hand-b1_huangjin.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/概念图汇总/兵营卡牌-建筑样卡-v001/评级放大-v001/太平弓手营-建筑地块-v004.png",
+      "sourceSha256": "9de9fe1a037b5c4491efb6f158b061c61888efc1669c19bd255030a71ecd69bf",
+      "sha256": "6e8a83922e0db1357604ba35615b74514f238afe35b5b56f3d64302a1c38839d",
+      "size": [
+        299,
+        436
+      ],
+      "preparation": "whole approved card, proportionate runtime-size export"
+    },
+    "hand-b2_huangjin.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/概念图汇总/兵营卡牌-建筑样卡-v001/评级放大-v001/黄天骑营-建筑地块-v005.png",
+      "sourceSha256": "758959795629ac7c51307fa83c514c03270bedb3c462d3658a1c9502f7f06cfe",
+      "sha256": "3b3d15fc8b70c90c91eb3e5d421720a7ac5547f6346d3317b099f310eb8dd7af",
+      "size": [
+        299,
+        436
+      ],
+      "preparation": "whole approved card, proportionate runtime-size export"
+    },
+    "hand-b3_huangjin.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/概念图汇总/兵营卡牌-建筑样卡-v001/评级放大-v001/黄巾力士营-建筑地块-v005.png",
+      "sourceSha256": "ea07f3e598ab717b96b36e314513946c012f603694362cf240b9d61059561a4d",
+      "sha256": "936ef12a4aefb188a2f33347f71ec764ad304ed1c1934990fa4ccd4742bfcc77",
+      "size": [
+        299,
+        436
+      ],
+      "preparation": "whole approved card, proportionate runtime-size export"
+    },
+    "hand-b5_huangjin.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/概念图汇总/兵营卡牌-建筑样卡-v001/评级放大-v001/太平道士营-建筑地块-v005.png",
+      "sourceSha256": "008e4fcaebd89e27dbfaf87d10a2f9000711e4369da57fc335a7a1c433a23bdc",
+      "sha256": "31d79bc0e2e3910a5bd634536a7058290705c64270e4eb25c25766f0e9a08771",
+      "size": [
+        299,
+        436
+      ],
+      "preparation": "whole approved card, proportionate runtime-size export"
+    },
+    "hand-c_huang_guidao.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/概念图汇总/兵营卡牌-建筑样卡-v001/评级放大-v001/鬼道师营-建筑地块-v005.png",
+      "sourceSha256": "c729bc50ee8297bd5015bd17c0e5add9e87662e4462a7cf6cec8b95a41c82d16",
+      "sha256": "172031d148a56ccca0dc04593da558dc83c41efa7eff46035745b069bd8ff05a",
+      "size": [
+        299,
+        436
+      ],
+      "preparation": "whole approved card, proportionate runtime-size export"
+    },
+    "hand-c_huang_zombie.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/概念图汇总/兵营卡牌-建筑样卡-v001/评级放大-v001/僵尸兵营-建筑地块-v005.png",
+      "sourceSha256": "844792dd309eff6440813905882fca76dc4f652f9848c391560918cbe9f77795",
+      "sha256": "6e6c12a678f81814f25f358611d0571f312a384d0bac509deef8bc2bd646c976",
+      "size": [
+        299,
+        436
+      ],
+      "preparation": "whole approved card, proportionate runtime-size export"
+    },
+    "skills.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/battle-map-review/战场地块模拟器/战斗概念图层/重绘图标/skills.webp",
+      "sourceSha256": "0717fcf9c23a931a7737ac3649419bd316b81d3071fc13e89c1d11b7f35264c3",
+      "sha256": "0717fcf9c23a931a7737ac3649419bd316b81d3071fc13e89c1d11b7f35264c3",
+      "size": [
+        140,
+        128
+      ],
+      "preparation": "original bytes"
+    },
+    "bonds.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/battle-map-review/战场地块模拟器/战斗概念图层/重绘图标/bonds.webp",
+      "sourceSha256": "5e3011b4a7c0f2ed79d7cc7e0c561b4e35998c9eec9d48cd3cca608d54cd0e53",
+      "sha256": "5e3011b4a7c0f2ed79d7cc7e0c561b4e35998c9eec9d48cd3cca608d54cd0e53",
+      "size": [
+        140,
+        136
+      ],
+      "preparation": "original bytes"
+    },
+    "collapse.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/battle-map-review/战场地块模拟器/战斗概念图层/重绘图标/collapse.webp",
+      "sourceSha256": "b7b01ea001175bd675d79b7006b464d759316384d64578c9b800accaebf347d5",
+      "sha256": "b7b01ea001175bd675d79b7006b464d759316384d64578c9b800accaebf347d5",
+      "size": [
+        140,
+        99
+      ],
+      "preparation": "original bytes"
+    },
+    "statistics.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/battle-map-review/战场地块模拟器/战斗概念图层/重绘图标/statistics.webp",
+      "sourceSha256": "cb2b1a0b5537da992455ac5f464daca558a847155ca31101f089c0e44030b0c2",
+      "sha256": "cb2b1a0b5537da992455ac5f464daca558a847155ca31101f089c0e44030b0c2",
+      "size": [
+        140,
+        118
+      ],
+      "preparation": "original bytes"
+    },
+    "detail-ribbon.png": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/battle-map-review/战场地块模拟器/战场详情-手绘原稿/ribbon.png",
+      "sourceSha256": "ccdd0dee8deee8b92d39ce4d79d60f6a8e9b3880ae672d484f0b021600681506",
+      "sha256": "ccdd0dee8deee8b92d39ce4d79d60f6a8e9b3880ae672d484f0b021600681506",
+      "size": [
+        555,
+        144
+      ],
+      "preparation": "original bytes"
+    },
+    "detail-grade.png": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/battle-map-review/战场地块模拟器/战场详情-手绘原稿/grade.png",
+      "sourceSha256": "b76999b683ab27f43d570b6440bff782261a8f4e6c0ead270c9c9b30eac8244a",
+      "sha256": "b76999b683ab27f43d570b6440bff782261a8f4e6c0ead270c9c9b30eac8244a",
+      "size": [
+        196,
+        233
+      ],
+      "preparation": "original bytes"
+    },
+    "detail-portrait.png": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/battle-map-review/战场地块模拟器/战场详情-手绘原稿/portrait.png",
+      "sourceSha256": "0cc7b3bca73f8b8e42ca6c34f0acb86faf8549c0c83e8d7dff41c4f8a6a80799",
+      "sha256": "0cc7b3bca73f8b8e42ca6c34f0acb86faf8549c0c83e8d7dff41c4f8a6a80799",
+      "size": [
+        365,
+        344
+      ],
+      "preparation": "original bytes"
+    },
+    "detail-heart.png": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/battle-map-review/战场地块模拟器/战场详情-手绘原稿/heart.png",
+      "sourceSha256": "db392246e054df1d2f5252e4fc9890368d5836255ab590c031648fa2e12b78f0",
+      "sha256": "db392246e054df1d2f5252e4fc9890368d5836255ab590c031648fa2e12b78f0",
+      "size": [
+        168,
+        137
+      ],
+      "preparation": "original bytes"
+    },
+    "detail-spear.png": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/battle-map-review/战场地块模拟器/战场详情-手绘原稿/spear.png",
+      "sourceSha256": "fff218daffec7c19dca7d87c477d1dbbc90d31152600bfde68adb030e9323da3",
+      "sha256": "fff218daffec7c19dca7d87c477d1dbbc90d31152600bfde68adb030e9323da3",
+      "size": [
+        196,
+        179
+      ],
+      "preparation": "original bytes"
+    },
+    "detail-bow.png": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/battle-map-review/战场地块模拟器/战场详情-手绘原稿/bow.png",
+      "sourceSha256": "b89ddc78afaaf0eaa47bf718170306e70d6c3f34a5ddc2bbedd1e7b3f21e4d24",
+      "sha256": "b89ddc78afaaf0eaa47bf718170306e70d6c3f34a5ddc2bbedd1e7b3f21e4d24",
+      "size": [
+        300,
+        299
+      ],
+      "preparation": "original bytes"
+    },
+    "detail-counter.png": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/battle-map-review/战场地块模拟器/战场详情-手绘原稿/counter.png",
+      "sourceSha256": "f0fe4576e872c29dbf2f4967db8b15ae180459743b8153cd293a9d5f33919915",
+      "sha256": "f0fe4576e872c29dbf2f4967db8b15ae180459743b8153cd293a9d5f33919915",
+      "size": [
+        186,
+        194
+      ],
+      "preparation": "original bytes"
+    },
+    "detail-stat.png": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/battle-map-review/战场地块模拟器/战场详情-手绘原稿/stat.png",
+      "sourceSha256": "733c39384cfbb63abbcf8c5ea90988ad8a67de0cb5915ca803efed6507d29db3",
+      "sha256": "733c39384cfbb63abbcf8c5ea90988ad8a67de0cb5915ca803efed6507d29db3",
+      "size": [
+        486,
+        123
+      ],
+      "preparation": "original bytes"
+    },
+    "detail-tent.png": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/battle-map-review/战场地块模拟器/战场详情-手绘原稿/tent.png",
+      "sourceSha256": "82d50a894f66e3e5f46ae1fe02dc2d7d56d7067de06363a0801d7e114d0f11fc",
+      "sha256": "82d50a894f66e3e5f46ae1fe02dc2d7d56d7067de06363a0801d7e114d0f11fc",
+      "size": [
+        248,
+        213
+      ],
+      "preparation": "original bytes"
+    },
+    "detail-kind.png": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/battle-map-review/战场地块模拟器/战场详情-手绘原稿/kind.png",
+      "sourceSha256": "ce8e46240524a50fd90f46eb3cb15f80c2252cad30b3e86c8eb94a928674c54d",
+      "sha256": "ce8e46240524a50fd90f46eb3cb15f80c2252cad30b3e86c8eb94a928674c54d",
+      "size": [
+        231,
+        201
+      ],
+      "preparation": "original bytes"
+    },
+    "detail-label.png": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/battle-map-review/战场地块模拟器/战场详情-手绘原稿/label.png",
+      "sourceSha256": "5f3fbb67987918a62c4506b2ece5624b4f93424687112344fc7f6be86169df1b",
+      "sha256": "5f3fbb67987918a62c4506b2ece5624b4f93424687112344fc7f6be86169df1b",
+      "size": [
+        465,
+        121
+      ],
+      "preparation": "original bytes"
+    },
+    "detail-gold.png": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/battle-map-review/战场地块模拟器/战场详情-手绘原稿/gold.png",
+      "sourceSha256": "073bc0625d1b16ab70400efca3bd8cd3f7e6d0752f844a0153ddc88bc51c0d08",
+      "sha256": "073bc0625d1b16ab70400efca3bd8cd3f7e6d0752f844a0153ddc88bc51c0d08",
+      "size": [
+        489,
+        101
+      ],
+      "preparation": "original bytes"
+    },
+    "detail-soil.png": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/battle-map-review/战场地块模拟器/战场详情-手绘原稿/土块详情-独立插画-v001.png",
+      "sourceSha256": "33395f3db507d7d64cc9ee8242d27fbb04c66b70b60f78bda7e2de90684100fe",
+      "sha256": "33395f3db507d7d64cc9ee8242d27fbb04c66b70b60f78bda7e2de90684100fe",
+      "size": [
+        1672,
+        941
+      ],
+      "preparation": "original bytes"
+    },
+    "detail-paper.png": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/battle-map-review/战场地块模拟器/战场详情-手绘原稿/paper.png",
+      "sourceSha256": "ba6eb5f02f58242abae878adbb798dbf92df0de3ec27132560bf150176ea707d",
+      "sha256": "ba6eb5f02f58242abae878adbb798dbf92df0de3ec27132560bf150176ea707d",
+      "size": [
+        522,
+        177
+      ],
+      "preparation": "original bytes"
+    },
+    "detail-camp-bond-frame.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/battle-map-review/战场地块模拟器/战场详情-整张手绘/camp-bond-frame.webp",
+      "sourceSha256": "e78490a3eb05c18b44b1f528b6d44c2ff2783dee98b8d8a57ff789867273a480",
+      "sha256": "e78490a3eb05c18b44b1f528b6d44c2ff2783dee98b8d8a57ff789867273a480",
+      "size": [
+        1030,
+        54
+      ],
+      "preparation": "original bytes"
+    },
+    "detail-effect-skill-frame.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/battle-map-review/战场地块模拟器/战场详情-整张手绘/effect-skill-frame.webp",
+      "sourceSha256": "b1bdb711f4f61c55c79e40f46d91ef66dbc1ee3b5e09ba62c8a891671fe90ae4",
+      "sha256": "b1bdb711f4f61c55c79e40f46d91ef66dbc1ee3b5e09ba62c8a891671fe90ae4",
+      "size": [
+        827,
+        173
+      ],
+      "preparation": "original bytes"
+    },
+    "hero-bond-title.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/battle-map-review/战场地块模拟器/战场详情-整张手绘/hero-bond-title.webp",
+      "sourceSha256": "7eb7aed9a84293f4e2a0559655e12d01b6b9200ecebb33af5e43092a0314af48",
+      "sha256": "7eb7aed9a84293f4e2a0559655e12d01b6b9200ecebb33af5e43092a0314af48",
+      "size": [
+        720,
+        82
+      ],
+      "preparation": "original bytes"
+    },
+    "hero-template.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/battle-map-review/战场地块模拟器/战场详情-整张手绘/hero-template.webp",
+      "sourceSha256": "7df04a22f090ece5cb156d9a21e199867563e693cd0a248aded0e1b4c5704086",
+      "sha256": "7df04a22f090ece5cb156d9a21e199867563e693cd0a248aded0e1b4c5704086",
+      "size": [
+        1122,
+        1402
+      ],
+      "preparation": "original bytes"
+    },
+    "camp-spear-v003.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/battle-map-review/战场地块模拟器/战场详情-整张手绘/camp-spear-v003.webp",
+      "sourceSha256": "fe7b46c3bd1f0966abb3e696aa1f8cf0f9f00c540dfe2dd3aa545a8c43dcd2ef",
+      "sha256": "fe7b46c3bd1f0966abb3e696aa1f8cf0f9f00c540dfe2dd3aa545a8c43dcd2ef",
+      "size": [
+        1200,
+        1310
+      ],
+      "preparation": "original bytes"
+    },
+    "hero-skill-邓茂.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/屯田战-S1-Krumit素材总控-20261117/dist/art/S1-手牌与技能羁绊图标-v001.png",
+      "sourceSha256": "50b11617eae511a9a4efdb0b8f55db3c984d90bf5bb29e693151e12806036a59",
+      "sha256": "68ca081ce7a56c47606206bfd5398078a6284b9093fc9fcc4676836bb8ff6e06",
+      "size": [
+        104,
+        99
+      ],
+      "preparation": "registered atlas region [12, 486, 221, 211], proportionate runtime size"
+    },
+    "hero-skill-程远志.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/屯田战-S1-Krumit素材总控-20261117/dist/art/S1-手牌与技能羁绊图标-v001.png",
+      "sourceSha256": "50b11617eae511a9a4efdb0b8f55db3c984d90bf5bb29e693151e12806036a59",
+      "sha256": "76ad00de53bf91af5d95bcb64940b70403b63f027cfe7a0abb7712bf107273ff",
+      "size": [
+        104,
+        100
+      ],
+      "preparation": "registered atlas region [239, 486, 220, 211], proportionate runtime size"
+    },
+    "hero-skill-张曼成.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/屯田战-S1-Krumit素材总控-20261117/dist/art/S1-手牌与技能羁绊图标-v001.png",
+      "sourceSha256": "50b11617eae511a9a4efdb0b8f55db3c984d90bf5bb29e693151e12806036a59",
+      "sha256": "4726827107b3c8fabf35a95e06c3808aa2681a10c6ef7bb71f1cecf1fbb7758b",
+      "size": [
+        104,
+        97
+      ],
+      "preparation": "registered atlas region [462, 486, 226, 211], proportionate runtime size"
+    },
+    "hero-skill-张梁.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/屯田战-S1-Krumit素材总控-20261117/dist/art/S1-手牌与技能羁绊图标-v001.png",
+      "sourceSha256": "50b11617eae511a9a4efdb0b8f55db3c984d90bf5bb29e693151e12806036a59",
+      "sha256": "6df2784a26614a83a010ec99f6073e44678fe5efffea4fd427038a5e882fe070",
+      "size": [
+        104,
+        98
+      ],
+      "preparation": "registered atlas region [692, 486, 224, 211], proportionate runtime size"
+    },
+    "hero-skill-高升.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/屯田战-S1-Krumit素材总控-20261117/dist/art/S1-友善骷髅关联图标-v003.png",
+      "sourceSha256": "47a767089eaf53d3a5605a8cb973fe7d97983cea2f71fd308310e7fe1bd313d1",
+      "sha256": "65d71030b61d86d7a6030eb03f5732eece8eeb58df0099f04f41ca38a12f5283",
+      "size": [
+        98,
+        104
+      ],
+      "preparation": "registered atlas region [444.4, 134, 414.4, 440], proportionate runtime size"
+    },
+    "hero-skill-波才.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/屯田战-S1-Krumit素材总控-20261117/dist/art/S1-手牌与技能羁绊图标-v001.png",
+      "sourceSha256": "50b11617eae511a9a4efdb0b8f55db3c984d90bf5bb29e693151e12806036a59",
+      "sha256": "4a6ee581e6b408d08b8e1e24ff56710c0dc95699689163ad5981aae764e70a9c",
+      "size": [
+        104,
+        98
+      ],
+      "preparation": "registered atlas region [1138, 486, 225, 211], proportionate runtime size"
+    },
+    "hero-skill-张宝.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/屯田战-S1-Krumit素材总控-20261117/dist/art/S1-手牌与技能羁绊图标-v001.png",
+      "sourceSha256": "50b11617eae511a9a4efdb0b8f55db3c984d90bf5bb29e693151e12806036a59",
+      "sha256": "0f11f38bd0bab2251149f87870debb5af433a317b32fdc52fd4c9c548f86a06c",
+      "size": [
+        104,
+        97
+      ],
+      "preparation": "registered atlas region [12, 702, 221, 207], proportionate runtime size"
+    },
+    "hero-skill-刘辟.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/屯田战-S1-Krumit素材总控-20261117/dist/art/S1-手牌与技能羁绊图标-v001.png",
+      "sourceSha256": "50b11617eae511a9a4efdb0b8f55db3c984d90bf5bb29e693151e12806036a59",
+      "sha256": "d2f2bb5768009817c3d9a940c72c16d8bb392ca9596fe0f0aa4ce84dd1875917",
+      "size": [
+        104,
+        98
+      ],
+      "preparation": "registered atlas region [239, 702, 220, 207], proportionate runtime size"
+    },
+    "hero-skill-管亥.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/屯田战-S1-Krumit素材总控-20261117/dist/art/S1-手牌与技能羁绊图标-v001.png",
+      "sourceSha256": "50b11617eae511a9a4efdb0b8f55db3c984d90bf5bb29e693151e12806036a59",
+      "sha256": "999102adcdfaa1c2e0af2b7b73effee15d841b8dcdd01c1b1cdb57560675cb3b",
+      "size": [
+        104,
+        95
+      ],
+      "preparation": "registered atlas region [462, 702, 226, 207], proportionate runtime size"
+    },
+    "hero-skill-张角.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/屯田战-S1-Krumit素材总控-20261117/dist/art/S1-手牌与技能羁绊图标-v001.png",
+      "sourceSha256": "50b11617eae511a9a4efdb0b8f55db3c984d90bf5bb29e693151e12806036a59",
+      "sha256": "3be1b3bc9da43e493cfaee5a56dbe17ea57a4c814ff0b303d19f03f30a6c4761",
+      "size": [
+        104,
+        96
+      ],
+      "preparation": "registered atlas region [692, 702, 224, 207], proportionate runtime size"
+    },
+    "bond-skill-bond-06.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/屯田战-S1-Krumit素材总控-20261117/dist/art/S1-手牌与技能羁绊图标-v001.png",
+      "sourceSha256": "50b11617eae511a9a4efdb0b8f55db3c984d90bf5bb29e693151e12806036a59",
+      "sha256": "7d75a5db4eace95515e90cece71425a63586695ffaadc766d192193430584d42",
+      "size": [
+        104,
+        99
+      ],
+      "preparation": "registered atlas region [918, 702, 217, 207], proportionate runtime size"
+    },
+    "bond-skill-s1-yellow-vanguard.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/屯田战-S1-Krumit素材总控-20261117/dist/art/S1-手牌与技能羁绊图标-v001.png",
+      "sourceSha256": "50b11617eae511a9a4efdb0b8f55db3c984d90bf5bb29e693151e12806036a59",
+      "sha256": "7988d0f306027c3aeaef0cb7dc3dd69fb1d75e61805b58dc36b2bbb41a25c2cb",
+      "size": [
+        104,
+        96
+      ],
+      "preparation": "registered atlas region [1138, 702, 225, 207], proportionate runtime size"
+    },
+    "bond-skill-s1-bone-host.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/屯田战-S1-Krumit素材总控-20261117/dist/art/S1-友善骷髅关联图标-v003.png",
+      "sourceSha256": "47a767089eaf53d3a5605a8cb973fe7d97983cea2f71fd308310e7fe1bd313d1",
+      "sha256": "ff5a798db8cc68b7d01f78c62adda52e4f68802e4333f848863a0c5d86c6f9db",
+      "size": [
+        98,
+        104
+      ],
+      "preparation": "registered atlas region [878.8, 134, 414.4, 440], proportionate runtime size"
+    },
+    "bond-skill-s1-return-soul.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/屯田战-S1-Krumit素材总控-20261117/dist/art/S1-友善骷髅关联图标-v003.png",
+      "sourceSha256": "47a767089eaf53d3a5605a8cb973fe7d97983cea2f71fd308310e7fe1bd313d1",
+      "sha256": "5df386aec449587401f01545ef865e51d83260c2cfdbd0660620e8c97d4b9a95",
+      "size": [
+        98,
+        104
+      ],
+      "preparation": "registered atlas region [1313.2, 134, 414.4, 440], proportionate runtime size"
+    },
+    "bond-skill-s1-thunder-shield.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/屯田战-S1-Krumit素材总控-20261117/dist/art/S1-手牌与技能羁绊图标-v001.png",
+      "sourceSha256": "50b11617eae511a9a4efdb0b8f55db3c984d90bf5bb29e693151e12806036a59",
+      "sha256": "bb43b92115dac70850b857b9120073812b323f1e476cc913b1303b8f76bbaae7",
+      "size": [
+        104,
+        98
+      ],
+      "preparation": "registered atlas region [462, 918, 226, 212], proportionate runtime size"
+    },
+    "bond-skill-s1-storm-riders.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/屯田战-S1-Krumit素材总控-20261117/dist/art/S1-手牌与技能羁绊图标-v001.png",
+      "sourceSha256": "50b11617eae511a9a4efdb0b8f55db3c984d90bf5bb29e693151e12806036a59",
+      "sha256": "21006cee1387bb99eb34f1db6a3b2551b091b5cce6828e5a44fe465e239aa2e8",
+      "size": [
+        104,
+        98
+      ],
+      "preparation": "registered atlas region [692, 918, 224, 212], proportionate runtime size"
+    },
+    "bond-skill-s1-earth-collapse.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/屯田战-S1-Krumit素材总控-20261117/dist/art/S1-岩牢圆形石阵图标-v005.png",
+      "sourceSha256": "6b46e46908fd5a925701b6aeb61540f8de8697c9cc29c75d686913b38fe17606",
+      "sha256": "2e1997cc0814860917d12806eaa7dc80dee590ff028aad171e43adb81a152e6a",
+      "size": [
+        104,
+        104
+      ],
+      "preparation": "registered atlas region [0, 0, 1254, 1254], proportionate runtime size"
+    },
+    "troop-skill-huangjin-magic-resistance.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/屯田战-S1-Krumit素材总控-20261117/dist/art/S1-小兵技能图标-v001.png",
+      "sourceSha256": "a472fe18f5babbd57f319d5163220f66bf7688244b275771f91f8816eb4b49d0",
+      "sha256": "a99fe0efbfeb0aa1553a6048ed30ecb8e2ec23675c0444bc27d7244ac41ca853",
+      "size": [
+        104,
+        104
+      ],
+      "preparation": "registered atlas region [1737.6, 144.8, 434.4, 434.4], proportionate runtime size"
+    },
+    "troop-skill-taiping-heal.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/屯田战-S1-Krumit素材总控-20261117/dist/art/S1-小兵技能图标-v001.png",
+      "sourceSha256": "a472fe18f5babbd57f319d5163220f66bf7688244b275771f91f8816eb4b49d0",
+      "sha256": "d2f3ae15d27b16f82a4b657b99acd6cd33ac621ca100ee11822d038d15de7d3e",
+      "size": [
+        104,
+        104
+      ],
+      "preparation": "registered atlas region [868.8, 144.8, 434.4, 434.4], proportionate runtime size"
+    },
+    "troop-skill-guidao-skeleton.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/屯田战-S1-Krumit素材总控-20261117/dist/art/S1-友善骷髅关联图标-v003.png",
+      "sourceSha256": "47a767089eaf53d3a5605a8cb973fe7d97983cea2f71fd308310e7fe1bd313d1",
+      "sha256": "3ab675576981fa2cbb49d98fcc659ebf1e5f861c7612628b0f17033d77bf7215",
+      "size": [
+        98,
+        104
+      ],
+      "preparation": "registered atlas region [1747.6, 134, 414.4, 440], proportionate runtime size"
+    },
+    "troop-skill-zombie-blood.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/屯田战-S1-Krumit素材总控-20261117/dist/art/S1-小兵技能图标-v001.png",
+      "sourceSha256": "a472fe18f5babbd57f319d5163220f66bf7688244b275771f91f8816eb4b49d0",
+      "sha256": "5f2c0dbdbbc2dc8c1dc5abb9cde9796cfded116c60625f2da4d67c94f2d66973",
+      "size": [
+        104,
+        104
+      ],
+      "preparation": "registered atlas region [1303.1999999999998, 144.8, 434.4, 434.4], proportionate runtime size"
+    },
+    "quality-C.png": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/独立素材/招募概率06a-v012/PNG/quality-C.png",
+      "sourceSha256": "027f49071cad59abb1245f5a58e014567f73c2ae467ffd8b0b24638003b31019",
+      "sha256": "027f49071cad59abb1245f5a58e014567f73c2ae467ffd8b0b24638003b31019",
+      "size": [
+        95,
+        70
+      ],
+      "preparation": "original bytes"
+    },
+    "quality-B.png": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/独立素材/招募概率06a-v012/PNG/quality-B.png",
+      "sourceSha256": "b40d85c99059c806411ed51daf55745afcd608ad33d123666b27be64c6e58413",
+      "sha256": "b40d85c99059c806411ed51daf55745afcd608ad33d123666b27be64c6e58413",
+      "size": [
+        95,
+        69
+      ],
+      "preparation": "original bytes"
+    },
+    "quality-A.png": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/独立素材/招募概率06a-v012/PNG/quality-A.png",
+      "sourceSha256": "b81b8ef87b7b02fe01069864d724d53bb551e943f3ce9069083c2cb6a53e20a0",
+      "sha256": "b81b8ef87b7b02fe01069864d724d53bb551e943f3ce9069083c2cb6a53e20a0",
+      "size": [
+        95,
+        71
+      ],
+      "preparation": "original bytes"
+    },
+    "quality-S.png": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/独立素材/招募概率06a-v012/PNG/quality-S.png",
+      "sourceSha256": "0c51904e0e337a0683926c212d1a441da071bbf70cf5637a206354d94362459a",
+      "sha256": "0c51904e0e337a0683926c212d1a441da071bbf70cf5637a206354d94362459a",
+      "size": [
+        95,
+        70
+      ],
+      "preparation": "original bytes"
+    },
+    "quality-U.png": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/独立素材/招募概率06a-v012/PNG/quality-U.png",
+      "sourceSha256": "649825845062ec87ffad8b89927e4524e2b1a7b81e2f2d50d88e46dbc65c5b1b",
+      "sha256": "649825845062ec87ffad8b89927e4524e2b1a7b81e2f2d50d88e46dbc65c5b1b",
+      "size": [
+        95,
+        72
+      ],
+      "preparation": "original bytes"
+    },
+    "detail-troop-blade.png": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/独立素材/第一章兵种图标-v001/PNG/blade-刀兵.png",
+      "sourceSha256": "263c4e5a3141559a5ca3388e02f11607cb951a503cd74eeb08f33f52eecdb436",
+      "sha256": "263c4e5a3141559a5ca3388e02f11607cb951a503cd74eeb08f33f52eecdb436",
+      "size": [
+        256,
+        256
+      ],
+      "preparation": "original bytes"
+    },
+    "detail-troop-spear.png": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/独立素材/第一章兵种图标-v001/PNG/spear-枪兵.png",
+      "sourceSha256": "264fb27b737fc95b98e48ca577588c9b4b57d1bf97b5764407e7e9b25268aeac",
+      "sha256": "264fb27b737fc95b98e48ca577588c9b4b57d1bf97b5764407e7e9b25268aeac",
+      "size": [
+        256,
+        256
+      ],
+      "preparation": "original bytes"
+    },
+    "detail-troop-b2_huangjin.png": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/独立素材/第一章兵种图标-v001/PNG/cavalry-黄天骑.png",
+      "sourceSha256": "40d837c1b3bb2e1ea60363d60dfce312259df29ce1fa09edd8fd31e12536ee47",
+      "sha256": "40d837c1b3bb2e1ea60363d60dfce312259df29ce1fa09edd8fd31e12536ee47",
+      "size": [
+        256,
+        256
+      ],
+      "preparation": "original bytes"
+    },
+    "detail-troop-b3_huangjin.png": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/独立素材/第一章兵种图标-v001/PNG/shield-黄巾力士.png",
+      "sourceSha256": "b6f13c38bfbd643ff6c6afad1e804d90b12d6d1febc0fa236a85ac144d776564",
+      "sha256": "b6f13c38bfbd643ff6c6afad1e804d90b12d6d1febc0fa236a85ac144d776564",
+      "size": [
+        256,
+        256
+      ],
+      "preparation": "original bytes"
+    },
+    "detail-troop-b5_huangjin.png": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/独立素材/第一章兵种图标-v001/PNG/medic-太平道士.png",
+      "sourceSha256": "a56622b2e1451bcefefd63def1d32cfa3127a738d840e9c685daca5c64083f57",
+      "sha256": "a56622b2e1451bcefefd63def1d32cfa3127a738d840e9c685daca5c64083f57",
+      "size": [
+        256,
+        256
+      ],
+      "preparation": "original bytes"
+    },
+    "detail-troop-c_huang_guidao.png": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/独立素材/第一章兵种图标-v001/PNG/magic-鬼道师.png",
+      "sourceSha256": "01a6536679de1f4aa502d8bf139f53c542a71c0f92683377d15b07b0ba6cf6ce",
+      "sha256": "01a6536679de1f4aa502d8bf139f53c542a71c0f92683377d15b07b0ba6cf6ce",
+      "size": [
+        256,
+        256
+      ],
+      "preparation": "original bytes"
+    },
+    "detail-troop-c_huang_zombie.png": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/独立素材/第一章兵种图标-v001/PNG/corpse-僵尸兵.png",
+      "sourceSha256": "851aae21d9edadab68e66080b684adb6931b6cf69295b1d8cb09c210fc6035ea",
+      "sha256": "851aae21d9edadab68e66080b684adb6931b6cf69295b1d8cb09c210fc6035ea",
+      "size": [
+        256,
+        256
+      ],
+      "preparation": "original bytes"
+    },
+    "detail-star-outline.png": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/battle-map-review/战场地块模拟器/战场详情-手绘原稿/star.png",
+      "sourceSha256": "4eede0028ec09e08f138f2ee16cf41d465dc22ee5d59bf5183d50266b2a149e1",
+      "sha256": "4eede0028ec09e08f138f2ee16cf41d465dc22ee5d59bf5183d50266b2a149e1",
+      "size": [
+        205,
+        185
+      ],
+      "preparation": "original bytes"
+    },
+    "troop-portrait-blade.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/概念图汇总/战场小兵-平底梯形-动作-v002/动作图集/blade.png",
+      "sourceSha256": "b3cdebd3027cb0ee1fcdb7ea2f9c99d721198efabf1cbfe0944e40dcc4de6335",
+      "sha256": "d9798306d6db2e19013735e7cf1ba661ca914dd09c0f37845c5ddc7bcaba75d3",
+      "size": [
+        290,
+        293
+      ],
+      "preparation": "Battle2 registered identity, original atlas frame [49, 72, 290, 293]"
+    },
+    "troop-portrait-spear.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/概念图汇总/战场小兵-平底梯形-动作-v002/动作图集/spear.png",
+      "sourceSha256": "c9f204a8569bbdf953a21eebf87df340e96d60a0b6479be51b96e99249318df7",
+      "sha256": "4d5968515146f473a17afc3308e306327f11cc5319e8dca8632b141c3f97276e",
+      "size": [
+        233,
+        283
+      ],
+      "preparation": "Battle2 registered identity, original atlas frame [57, 73, 233, 283]"
+    },
+    "troop-portrait-b1_huangjin.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/概念图汇总/战场小兵-平底梯形-动作-v002/动作图集/bow.png",
+      "sourceSha256": "b1d24b40f173cc55bd6131965b65d5cde8933741cbb6244eea81de04b29f466e",
+      "sha256": "05bfa7f3044ef4fd069b749114d3e9ddb079a561f2aab3347afc763c0f278a16",
+      "size": [
+        258,
+        280
+      ],
+      "preparation": "Battle2 registered identity, original atlas frame [54, 87, 258, 280]"
+    },
+    "troop-portrait-b2_huangjin.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/概念图汇总/战场小兵-平底梯形-动作-v002/动作图集/cavalry.png",
+      "sourceSha256": "854fdcee9447bfebaa8c5f65179c9246bd1d63f5508ba65462f9907fb39cf826",
+      "sha256": "a19c9b68c99a49333a36262cbec0f0eb93e607c6aa3df2773db5ccc30d3d2974",
+      "size": [
+        285,
+        268
+      ],
+      "preparation": "Battle2 registered identity, original atlas frame [59, 67, 285, 268]"
+    },
+    "troop-portrait-b3_huangjin.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/概念图汇总/战场小兵-平底梯形-动作-v002/动作图集/guard.png",
+      "sourceSha256": "617d7ad9ca9bb64279742d9c696579eb46724bfe1b7a4e5aa26d21b831998569",
+      "sha256": "2f0902b0faf6fb4587cb6f7752144436b2d97dd22fd64dc8d158f1c900ed7470",
+      "size": [
+        284,
+        280
+      ],
+      "preparation": "Battle2 registered identity, original atlas frame [52, 60, 284, 280]"
+    },
+    "troop-portrait-b5_huangjin.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/概念图汇总/战场小兵-平底梯形-动作-v002/动作图集/priest-v004.png",
+      "sourceSha256": "a5c4e9a3fcd5c36441d1216f922b3616832dbf2cb521f9dc0a38cf183810f4ba",
+      "sha256": "d962f3b8277120cdddb8847b8df09e38a903d21da2b97377d486da431371affb",
+      "size": [
+        309,
+        310
+      ],
+      "preparation": "Battle2 registered identity, original atlas frame [33, 34, 309, 310]"
+    },
+    "troop-portrait-c_huang_guidao.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/概念图汇总/战场小兵-平底梯形-动作-v002/动作图集/ghost.png",
+      "sourceSha256": "be1a4a37c34e85a8e3b125c8f2a10097a7ef287fccd1c129a40466e28753ae2d",
+      "sha256": "6effb647fda69ddf1154e73fb75e29037ce7e88e2cc04427950ba350dade7c7c",
+      "size": [
+        276,
+        322
+      ],
+      "preparation": "Battle2 registered identity, original atlas frame [63, 45, 276, 322]"
+    },
+    "troop-portrait-c_huang_zombie.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/概念图汇总/战场小兵-平底梯形-动作-v002/动作图集/zombie.png",
+      "sourceSha256": "0708c4a7b23a9871810316a69f3839e227a42b8cbcf1fe6ab115e49bb33c538e",
+      "sha256": "492c13e18e14a60058f5c560f3eb0e0c84a8cc54ac8a4ff26d92e98e16b2999c",
+      "size": [
+        261,
+        299
+      ],
+      "preparation": "Battle2 registered identity, original atlas frame [67, 58, 261, 299]"
+    },
+    "hero-portrait-邓茂.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/概念图汇总/英雄手牌-D02概念-v003/卡面/评级放大-v001/邓茂.png",
+      "sourceSha256": "8f6b980884580837fd41e5d8d7bcafc1d884fea06dad7ef38d3f449deb83b1ba",
+      "sha256": "44f408e22a52e473a6c9b4a767cba8b04a0fe5adb9c219ee297b77817f17ed55",
+      "size": [
+        246,
+        256
+      ],
+      "preparation": "One original-card texture with the simulator roster and detail viewports",
+      "sourceViewportXYSide": {
+        "roster": [
+          210.29000000000002,
+          272.29999999999995,
+          618.4200000000001
+        ],
+        "detail": [
+          112,
+          305,
+          774
+        ]
+      },
+      "sourceTextureLTRB": [
+        112,
+        272,
+        886,
+        1079
+      ],
+      "spriteFrameXYWH": {
+        "roster": [
+          31.2395,
+          0.0952,
+          196.5521,
+          196.1778
+        ],
+        "detail": [
+          0.0,
+          10.4684,
+          246.0,
+          245.5316
+        ]
+      }
+    },
+    "hero-portrait-程远志.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/概念图汇总/英雄手牌-D02概念-v003/卡面/评级放大-v001/程远志.png",
+      "sourceSha256": "8e2ea751116e80b6bf0c4d6d0a311a6eec2c4afc38aff515baa2def762727614",
+      "sha256": "7c908f806562c2a7ee3568646424d090821b052f5570530f8a2df062f23c7dbd",
+      "size": [
+        256,
+        239
+      ],
+      "preparation": "One original-card texture with the simulator roster and detail viewports",
+      "sourceViewportXYSide": {
+        "roster": [
+          211.29000000000002,
+          273.85,
+          618.4200000000001
+        ],
+        "detail": [
+          91,
+          237,
+          690
+        ]
+      },
+      "sourceTextureLTRB": [
+        91,
+        237,
+        830,
+        927
+      ],
+      "spriteFrameXYWH": {
+        "roster": [
+          41.6701,
+          12.764,
+          214.2294,
+          214.2063
+        ],
+        "detail": [
+          0.0,
+          0.0,
+          239.0257,
+          239.0
+        ]
+      }
+    },
+    "hero-portrait-张曼成.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/概念图汇总/英雄手牌-D02概念-v003/卡面/评级放大-v001/张曼成.png",
+      "sourceSha256": "dd0bc4bb72cc42cd513e724f90d3d72db786a5ddbcdee3b82bf2df5a14ec1978",
+      "sha256": "893abcb56c0fc3fe86b7482807d917dfbc39a71d5efed9b3a53b9ef977d463c6",
+      "size": [
+        256,
+        243
+      ],
+      "preparation": "One original-card texture with the simulator roster and detail viewports",
+      "sourceViewportXYSide": {
+        "roster": [
+          212.29000000000002,
+          273.7,
+          618.4200000000001
+        ],
+        "detail": [
+          86,
+          187,
+          691
+        ]
+      },
+      "sourceTextureLTRB": [
+        86,
+        187,
+        831,
+        893
+      ],
+      "spriteFrameXYWH": {
+        "roster": [
+          43.3963,
+          29.8415,
+          212.5041,
+          212.8556
+        ],
+        "detail": [
+          0.0,
+          0.0,
+          237.4443,
+          237.8371
+        ]
+      }
+    },
+    "hero-portrait-张梁.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/概念图汇总/英雄手牌-D02概念-v003/卡面/评级放大-v001/张梁.png",
+      "sourceSha256": "91e1c4a1599019bf87f50de7ee7c017bb9b90a86f2ecdb120a88ff4c6d8e9b95",
+      "sha256": "8d32f35508cab525183a694cbcc76c70c6edeef669582643c06bb37496832633",
+      "size": [
+        246,
+        256
+      ],
+      "preparation": "One original-card texture with the simulator roster and detail viewports",
+      "sourceViewportXYSide": {
+        "roster": [
+          211.95000000000002,
+          273.85,
+          617.1
+        ],
+        "detail": [
+          102,
+          305,
+          810
+        ]
+      },
+      "sourceTextureLTRB": [
+        102,
+        273,
+        912,
+        1115
+      ],
+      "spriteFrameXYWH": {
+        "roster": [
+          33.3922,
+          0.2584,
+          187.4156,
+          187.6219
+        ],
+        "detail": [
+          0.0,
+          9.7292,
+          246.0,
+          246.2708
+        ]
+      }
+    },
+    "hero-portrait-高升.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/概念图汇总/英雄手牌-D02概念-v003/卡面/评级放大-v001/高升.png",
+      "sourceSha256": "f2d5e7d5eff6c0196957aa99fc94d5507a80a240aa931774d0c4c5df7ecd4a2c",
+      "sha256": "1734f30dbf8914d5e0f2d4660d1c6690fc9709fedbd70cf7f5c0d6e4b30cf55a",
+      "size": [
+        243,
+        256
+      ],
+      "preparation": "One original-card texture with the simulator roster and detail viewports",
+      "sourceViewportXYSide": {
+        "roster": [
+          211.12,
+          273.0,
+          617.76
+        ],
+        "detail": [
+          190,
+          309,
+          690
+        ]
+      },
+      "sourceTextureLTRB": [
+        190,
+        273,
+        880,
+        999
+      ],
+      "spriteFrameXYWH": {
+        "roster": [
+          7.4379,
+          0.0,
+          217.559,
+          217.8327
+        ],
+        "detail": [
+          0.0,
+          12.6942,
+          243.0,
+          243.3058
+        ]
+      }
+    },
+    "hero-portrait-波才.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/概念图汇总/英雄手牌-D02概念-v003/卡面/评级放大-v001/波才.png",
+      "sourceSha256": "937bd1b30588c7fda597b73a7c2992fc411c93dab3c7fa1686d10105816bb6c9",
+      "sha256": "30498a32249e4b075d8948c0d0d65d4d67a76d5fde5a3984f2dd8c6896f22d06",
+      "size": [
+        250,
+        256
+      ],
+      "preparation": "One original-card texture with the simulator roster and detail viewports",
+      "sourceViewportXYSide": {
+        "roster": [
+          211.12,
+          273.0,
+          617.76
+        ],
+        "detail": [
+          102,
+          147,
+          675
+        ]
+      },
+      "sourceTextureLTRB": [
+        102,
+        147,
+        829,
+        891
+      ],
+      "spriteFrameXYWH": {
+        "roster": [
+          37.5241,
+          43.3548,
+          212.4347,
+          212.5626
+        ],
+        "detail": [
+          0.0,
+          0.0,
+          232.1183,
+          232.2581
+        ]
+      }
+    },
+    "hero-portrait-张宝.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/概念图汇总/英雄手牌-D02概念-v003/卡面/评级放大-v001/张宝.png",
+      "sourceSha256": "207b1e493a326c0e620c53e72f0d2b879850d21247289c4f8d67b03a459453da",
+      "sha256": "7522cd7b8c27a629331caa1f26fcf3349c6a0af057e865847217141f94be103c",
+      "size": [
+        246,
+        256
+      ],
+      "preparation": "One original-card texture with the simulator roster and detail viewports",
+      "sourceViewportXYSide": {
+        "roster": [
+          209.63000000000002,
+          273.0,
+          619.74
+        ],
+        "detail": [
+          99,
+          306,
+          773
+        ]
+      },
+      "sourceTextureLTRB": [
+        99,
+        273,
+        872,
+        1079
+      ],
+      "spriteFrameXYWH": {
+        "roster": [
+          35.207,
+          0.0,
+          197.2264,
+          196.8405
+        ],
+        "detail": [
+          0.0,
+          10.4814,
+          246.0,
+          245.5186
+        ]
+      }
+    },
+    "hero-portrait-刘辟.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/概念图汇总/英雄手牌-D02概念-v003/卡面/评级放大-v001/刘辟.png",
+      "sourceSha256": "6afaa161c0f502e4e75285320aa8281a1b3f400f58e182492cc74c21809704f6",
+      "sha256": "9120317d47e42981f386959fc16fdf6dc8623249ab54f6daaec0d7de4576593f",
+      "size": [
+        245,
+        256
+      ],
+      "preparation": "One original-card texture with the simulator roster and detail viewports",
+      "sourceViewportXYSide": {
+        "roster": [
+          210.95000000000002,
+          272.85,
+          617.1
+        ],
+        "detail": [
+          118,
+          307,
+          762
+        ]
+      },
+      "sourceTextureLTRB": [
+        118,
+        272,
+        880,
+        1069
+      ],
+      "spriteFrameXYWH": {
+        "roster": [
+          29.8855,
+          0.273,
+          198.4114,
+          198.2153
+        ],
+        "detail": [
+          0.0,
+          11.2422,
+          245.0,
+          244.7578
+        ]
+      }
+    },
+    "hero-portrait-管亥.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/概念图汇总/英雄手牌-D02概念-v003/卡面/评级放大-v001/管亥.png",
+      "sourceSha256": "b00aca1d36d3df7dd862f368a95b92cfa72d8c13c7bf1a0dfe7b38b57de5937e",
+      "sha256": "c327dc3d6e23457b3221a0653d0dffbcfcb8d8323ebdbf2de239051f154d8ecd",
+      "size": [
+        245,
+        256
+      ],
+      "preparation": "One original-card texture with the simulator roster and detail viewports",
+      "sourceViewportXYSide": {
+        "roster": [
+          209.8,
+          273.0,
+          620.4
+        ],
+        "detail": [
+          164,
+          305,
+          720
+        ]
+      },
+      "sourceTextureLTRB": [
+        164,
+        273,
+        884,
+        1025
+      ],
+      "spriteFrameXYWH": {
+        "roster": [
+          15.5847,
+          0.0,
+          211.1083,
+          211.2
+        ],
+        "detail": [
+          0.0,
+          10.8936,
+          245.0,
+          245.1064
+        ]
+      }
+    },
+    "hero-portrait-张角.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/概念图汇总/英雄手牌-D02概念-v003/卡面/评级放大-v001/张角.png",
+      "sourceSha256": "bbe3171570ae6fb9026c407141eeef35e93d9950fcc37b5ecf877164b99d392f",
+      "sha256": "810d61549fae8691fa60cebbccff377c7e35f36b65749636a7d07c2de562e304",
+      "size": [
+        256,
+        245
+      ],
+      "preparation": "One original-card texture with the simulator roster and detail viewports",
+      "sourceViewportXYSide": {
+        "roster": [
+          211.78,
+          273.85,
+          616.44
+        ],
+        "detail": [
+          100,
+          194,
+          677
+        ]
+      },
+      "sourceTextureLTRB": [
+        100,
+        194,
+        829,
+        891
+      ],
+      "spriteFrameXYWH": {
+        "roster": [
+          39.2533,
+          28.0678,
+          216.4728,
+          216.6826
+        ],
+        "detail": [
+          0.0,
+          0.0,
+          237.7394,
+          237.9699
+        ]
+      }
+    },
+    "detail-faction-nameplate.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/battle-map-review/战场地块模拟器/战场详情-手绘原稿/faction-nameplate.webp",
+      "sourceSha256": "86ee880f5700cb9398578422d06cb5debf4d2db43b4ba23e4adfabafb0cc1591",
+      "sha256": "86ee880f5700cb9398578422d06cb5debf4d2db43b4ba23e4adfabafb0cc1591",
+      "size": [
+        320,
+        122
+      ],
+      "preparation": "original bytes"
+    },
+    "detail-merge-level.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/battle-map-review/战场地块模拟器/战场详情-手绘原稿/merge-level.webp",
+      "sourceSha256": "ce480aa1352259db702e904e0143a7fe5a7199d4f9a33825bc25fc554137ad42",
+      "sha256": "ce480aa1352259db702e904e0143a7fe5a7199d4f9a33825bc25fc554137ad42",
+      "size": [
+        128,
+        127
+      ],
+      "preparation": "original bytes"
+    },
+    "detail-star-filled.png": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/独立素材/图鉴共用详情-v013/PNG/detail-star-filled.png",
+      "sourceSha256": "4f459837ddf2edfa99489c34c3812de478c0f7a344ba9cfdf18467a47ab87056",
+      "sha256": "4f459837ddf2edfa99489c34c3812de478c0f7a344ba9cfdf18467a47ab87056",
+      "size": [
+        54,
+        52
+      ],
+      "preparation": "original bytes"
+    },
+    "recruit-flag-cream.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/招募网页模拟/assets/sprites/mini-flag-blank.png",
+      "sourceSha256": "6ecc21a550e0708659e1307a4098e7519164f989628c402b500cdcc5315b8c24",
+      "sha256": "07781cd36d102992890e0d9075dd14760370f3dcfd2cf819222e3ad3d5510c05",
+      "size": [
+        98,
+        89
+      ],
+      "preparation": "Existing simulator flag with its grayscale, sepia and brightness filters"
+    },
+    "recruit-paper.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/招募网页模拟/assets/ui/paper-light.png",
+      "sourceSha256": "3afde6185a2bb9ef4ef0c1d50cb58fc29230eb2fae5c7fc37fee9d4d3cee523f",
+      "sha256": "52d6661b5b37c7c43b5f76e363a2bd065bc7274a867ace50ac67dc435edd9a36",
+      "size": [
+        287,
+        90
+      ],
+      "preparation": "Existing simulator paper with its recruit button multiply color, cover and corner radius"
+    },
+    "close.png": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/招募网页模拟/assets/ui/icon-close.png",
+      "sourceSha256": "fa5600e18b753304e98a98678e6afed1b93ef42851cc9c7a308104d01303c34b",
+      "sha256": "fa5600e18b753304e98a98678e6afed1b93ef42851cc9c7a308104d01303c34b",
+      "size": [
+        64,
+        63
+      ],
+      "preparation": "original bytes"
+    },
+    "settings-music-icon.png": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/独立素材/图鉴页签与设置下载-v004/PNG/settings-music-icon.png",
+      "sourceSha256": "f0e4b576dbfff28405b101cd5c6b308fcc4ee734bcee51a86b78532a353a1701",
+      "sha256": "f0e4b576dbfff28405b101cd5c6b308fcc4ee734bcee51a86b78532a353a1701",
+      "size": [
+        93,
+        85
+      ],
+      "preparation": "original bytes"
+    },
+    "settings-sound-icon.png": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/独立素材/图鉴页签与设置下载-v004/PNG/settings-sound-icon.png",
+      "sourceSha256": "5e26ffe2358d2927583298e24b0b6dc718b3dac47b78b6c50207aefa28b7f8b9",
+      "sha256": "5e26ffe2358d2927583298e24b0b6dc718b3dac47b78b6c50207aefa28b7f8b9",
+      "size": [
+        124,
+        102
+      ],
+      "preparation": "original bytes"
+    },
+    "settings-vibrate-icon.png": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/独立素材/图鉴页签与设置下载-v004/PNG/settings-vibrate-icon.png",
+      "sourceSha256": "d34aa64ee4eccd94727059c84985f79e1eee4a72509b45853a40d92965119e39",
+      "sha256": "d34aa64ee4eccd94727059c84985f79e1eee4a72509b45853a40d92965119e39",
+      "size": [
+        122,
+        98
+      ],
+      "preparation": "original bytes"
+    },
+    "switch-on.png": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/独立素材/图鉴与设置-确认稿分层-v001/PNG/switch-on.png",
+      "sourceSha256": "824f76a7fa4e16ce392a0ff9dac5679d372b0f1239cfe44421882c24cb45926b",
+      "sha256": "824f76a7fa4e16ce392a0ff9dac5679d372b0f1239cfe44421882c24cb45926b",
+      "size": [
+        146,
+        75
+      ],
+      "preparation": "original bytes"
+    },
+    "switch-off.png": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/独立素材/图鉴与设置-确认稿分层-v001/PNG/switch-off.png",
+      "sourceSha256": "c769a85f24531f4fe490a349838da22b06280c10bf2b82657726f4ed138345e0",
+      "sha256": "c769a85f24531f4fe490a349838da22b06280c10bf2b82657726f4ed138345e0",
+      "size": [
+        146,
+        75
+      ],
+      "preparation": "original bytes"
+    },
+    "download-basic-icon.png": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/独立素材/图鉴与设置-确认稿分层-v001/PNG/download-basic-icon.png",
+      "sourceSha256": "b27f11a4c0c25a47e8289a5ae86cb4ea42c55a3414b687f67879c497ea2571ed",
+      "sha256": "b27f11a4c0c25a47e8289a5ae86cb4ea42c55a3414b687f67879c497ea2571ed",
+      "size": [
+        143,
+        116
+      ],
+      "preparation": "original bytes"
+    },
+    "cdk-voucher.png": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/独立素材/图鉴与设置-确认稿分层-v001/PNG/cdk-voucher.png",
+      "sourceSha256": "432bb506798fb2be60d072723c5c867ec25614937d9dd184fcd8df08c87694fd",
+      "sha256": "432bb506798fb2be60d072723c5c867ec25614937d9dd184fcd8df08c87694fd",
+      "size": [
+        308,
+        181
+      ],
+      "preparation": "original bytes"
+    },
+    "victory-banner.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/battle-map-review/战场地块模拟器/战斗概念图层/结算独立图层/victory-banner.webp",
+      "sourceSha256": "5d1077e5f86d6dc92465b14bf20808c845a229e6cdadf11e04f72d89cabbab09",
+      "sha256": "5d1077e5f86d6dc92465b14bf20808c845a229e6cdadf11e04f72d89cabbab09",
+      "size": [
+        620,
+        451
+      ],
+      "preparation": "original bytes"
+    },
+    "defeat-banner.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/battle-map-review/战场地块模拟器/战斗概念图层/结算独立图层/defeat-banner.webp",
+      "sourceSha256": "76fda65eb1d3e4c554cb98729730a25908602840eb54e98e0c530a060f3992cc",
+      "sha256": "76fda65eb1d3e4c554cb98729730a25908602840eb54e98e0c530a060f3992cc",
+      "size": [
+        620,
+        448
+      ],
+      "preparation": "original bytes"
+    },
+    "draw-banner.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/battle-map-review/战场地块模拟器/战斗概念图层/结算独立图层/draw-banner.webp",
+      "sourceSha256": "2e21dac5a02f9515d94fecb896c9b2662991df5135df045dc8291bfaad37a628",
+      "sha256": "2e21dac5a02f9515d94fecb896c9b2662991df5135df045dc8291bfaad37a628",
+      "size": [
+        620,
+        295
+      ],
+      "preparation": "original bytes"
+    },
+    "victory-title-v2.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/battle-map-review/战场地块模拟器/战斗概念图层/结算独立图层/victory-title-v2.webp",
+      "sourceSha256": "cf02589d2f90aa1f27a29d0670ca789586ed6b088c6381eb53a5a8686c0b69d7",
+      "sha256": "cf02589d2f90aa1f27a29d0670ca789586ed6b088c6381eb53a5a8686c0b69d7",
+      "size": [
+        625,
+        177
+      ],
+      "preparation": "original bytes"
+    },
+    "defeat-title-v2.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/battle-map-review/战场地块模拟器/战斗概念图层/结算独立图层/defeat-title-v2.webp",
+      "sourceSha256": "de172789fa81a51aac0027cbb219137d577dc2f3ecc2a91a46a13397663ebffd",
+      "sha256": "de172789fa81a51aac0027cbb219137d577dc2f3ecc2a91a46a13397663ebffd",
+      "size": [
+        687,
+        183
+      ],
+      "preparation": "original bytes"
+    },
+    "draw-title-v2.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/battle-map-review/战场地块模拟器/战斗概念图层/结算独立图层/draw-title-v2.webp",
+      "sourceSha256": "e2bcb01aa4ab6ed4c4817c865f64c499e015829d0c337f068217debb43c6d5d7",
+      "sha256": "e2bcb01aa4ab6ed4c4817c865f64c499e015829d0c337f068217debb43c6d5d7",
+      "size": [
+        413,
+        227
+      ],
+      "preparation": "original bytes"
+    },
+    "revive-title-v2.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/battle-map-review/战场地块模拟器/战斗概念图层/结算独立图层/revive-title-v2.webp",
+      "sourceSha256": "b62b1f89f78d9c45389e6b0da166f0a2723415c4ce3b15d4438c32d9f04114bc",
+      "sha256": "b62b1f89f78d9c45389e6b0da166f0a2723415c4ce3b15d4438c32d9f04114bc",
+      "size": [
+        649,
+        174
+      ],
+      "preparation": "original bytes"
+    },
+    "reward-title-v2.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/battle-map-review/战场地块模拟器/战斗概念图层/结算独立图层/reward-title-v2.webp",
+      "sourceSha256": "56156b43dcaf2f906b27d3ba57a753569d6804688061fba17142dc43ee8340a2",
+      "sha256": "56156b43dcaf2f906b27d3ba57a753569d6804688061fba17142dc43ee8340a2",
+      "size": [
+        652,
+        170
+      ],
+      "preparation": "original bytes"
+    },
+    "end-stats-title-v2.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/battle-map-review/战场地块模拟器/战斗概念图层/结算独立图层/end-stats-title-v2.webp",
+      "sourceSha256": "e15498c727e6c4d5447d62e0332e72915fe11ffde676683bffd8f4c38fb8f696",
+      "sha256": "e15498c727e6c4d5447d62e0332e72915fe11ffde676683bffd8f4c38fb8f696",
+      "size": [
+        663,
+        179
+      ],
+      "preparation": "original bytes"
+    },
+    "reward-chest-closed.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/battle-map-review/战场地块模拟器/战斗概念图层/结算独立图层/reward-chest-closed.webp",
+      "sourceSha256": "4ebb77de4f91682d5c1cbb37cb87b2d50697ed39fee8ae36a3d7acb8d2068c1e",
+      "sha256": "4ebb77de4f91682d5c1cbb37cb87b2d50697ed39fee8ae36a3d7acb8d2068c1e",
+      "size": [
+        620,
+        370
+      ],
+      "preparation": "original bytes"
+    },
+    "reward-chest-open.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/battle-map-review/战场地块模拟器/战斗概念图层/结算独立图层/reward-chest-open.webp",
+      "sourceSha256": "c70f4f1dec066e1278cb9012bf807dc32ae343ec1845d679c132799eff71a2e3",
+      "sha256": "c70f4f1dec066e1278cb9012bf807dc32ae343ec1845d679c132799eff71a2e3",
+      "size": [
+        620,
+        322
+      ],
+      "preparation": "original bytes"
+    },
+    "caption-paper-v2.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/battle-map-review/战场地块模拟器/战斗概念图层/结算独立图层/caption-paper-v2.webp",
+      "sourceSha256": "3bedbda026e268261c1c60c27f30430f71e55f5afd7e4d9f43aa9eb6808dd09d",
+      "sha256": "3bedbda026e268261c1c60c27f30430f71e55f5afd7e4d9f43aa9eb6808dd09d",
+      "size": [
+        800,
+        135
+      ],
+      "preparation": "original bytes"
+    },
+    "reward-paper-v2.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/battle-map-review/战场地块模拟器/战斗概念图层/结算独立图层/reward-paper-v2.webp",
+      "sourceSha256": "108b600814ffcec32f58c4aa117d22801ee83a23be94b87d7f82c8c3c1fe2694",
+      "sha256": "108b600814ffcec32f58c4aa117d22801ee83a23be94b87d7f82c8c3c1fe2694",
+      "size": [
+        505,
+        597
+      ],
+      "preparation": "original bytes"
+    },
+    "revive-paper-v2.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/battle-map-review/战场地块模拟器/战斗概念图层/结算独立图层/revive-paper-v2.webp",
+      "sourceSha256": "ac799da681236c24889b89519e5a53ff9b58f99db3b81b374bd490efb3832ca7",
+      "sha256": "ac799da681236c24889b89519e5a53ff9b58f99db3b81b374bd490efb3832ca7",
+      "size": [
+        772,
+        449
+      ],
+      "preparation": "original bytes"
+    },
+    "revive-emblem.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/battle-map-review/战场地块模拟器/战斗概念图层/结算独立图层/revive-emblem.webp",
+      "sourceSha256": "cce87f35ddca4e7d68306d215def08771f5ac03e39ee462b2262f9caa0a30477",
+      "sha256": "cce87f35ddca4e7d68306d215def08771f5ac03e39ee462b2262f9caa0a30477",
+      "size": [
+        620,
+        465
+      ],
+      "preparation": "original bytes"
+    },
+    "revive-play.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/battle-map-review/战场地块模拟器/战斗概念图层/结算独立图层/revive-play.webp",
+      "sourceSha256": "e19f1fb99df9fb7372eb281f80a66725a38af1015fe5b7f3f9ee955de5858e84",
+      "sha256": "e19f1fb99df9fb7372eb281f80a66725a38af1015fe5b7f3f9ee955de5858e84",
+      "size": [
+        200,
+        120
+      ],
+      "preparation": "original bytes"
+    },
+    "draw-clash.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/battle-map-review/战场地块模拟器/战斗概念图层/结算独立图层/draw-clash.webp",
+      "sourceSha256": "1ee71d51b269378983c8547c63491ab7713d6a92fad1db17c195427cc1d9be2a",
+      "sha256": "1ee71d51b269378983c8547c63491ab7713d6a92fad1db17c195427cc1d9be2a",
+      "size": [
+        188,
+        200
+      ],
+      "preparation": "original bytes"
+    },
+    "fall-castle.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/battle-map-review/战场地块模拟器/战斗概念图层/结算独立图层/fall-castle.webp",
+      "sourceSha256": "14f337da7231aee9db04a19ab78ae0b7d8cb1febb7edc79d7d39155b5e78edc9",
+      "sha256": "14f337da7231aee9db04a19ab78ae0b7d8cb1febb7edc79d7d39155b5e78edc9",
+      "size": [
+        620,
+        315
+      ],
+      "preparation": "original bytes"
+    },
+    "square-hole-coin.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/battle-map-review/战场地块模拟器/战斗概念图层/结算独立图层/square-hole-coin.webp",
+      "sourceSha256": "c08272a1f18f9eeab793183a3306bd13cd9b0525c6b452bd3e932a852a6ed2c7",
+      "sha256": "c08272a1f18f9eeab793183a3306bd13cd9b0525c6b452bd3e932a852a6ed2c7",
+      "size": [
+        198,
+        200
+      ],
+      "preparation": "original bytes"
+    },
+    "reward-merit-medal.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/battle-map-review/战场地块模拟器/战斗概念图层/结算独立图层/reward-merit-medal.webp",
+      "sourceSha256": "d13894168d6299873defddf31af8395b9b59a45a127e5e5a199b2f4035835efd",
+      "sha256": "d13894168d6299873defddf31af8395b9b59a45a127e5e5a199b2f4035835efd",
+      "size": [
+        154,
+        200
+      ],
+      "preparation": "original bytes"
+    },
+    "battle-settlement-stage-paper.png": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/独立素材/主公头像框与好友服务-v039/PNG/friends-notice-paper.png",
+      "sourceSha256": "81bd4762ba7f4ff0af7c26c91aedd470013146e91500702271685111f79d48b0",
+      "sha256": "81bd4762ba7f4ff0af7c26c91aedd470013146e91500702271685111f79d48b0",
+      "size": [
+        535,
+        83
+      ],
+      "preparation": "original bytes"
+    },
+    "camp-blade.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/概念图汇总/建筑-Krumit重设计-三座概念-v013-20261127/01-刀兵营.png",
+      "sourceSha256": "59f50dc94f463aaa17aa9b138bae94ef31d935d5a3f508b2bbd38e4ae40125b1",
+      "sha256": "6224d0ad7eaf2ec69bc6fd912526d35e9c40dd7930bd79bf05213e3f0f66664b",
+      "size": [
+        384,
+        337
+      ],
+      "preparation": "complete sprite, aspect-preserving runtime size"
+    },
+    "flag-blade.png": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/概念图汇总/第一章兵营与资源卡-v015-20261127/旗面图标替换-v018/flag-blade.png",
+      "sourceSha256": "bc87819c9ea8504f22e86d256fcd6bcdeccff6d2764978ed59dea228fdd59480",
+      "sha256": "bc87819c9ea8504f22e86d256fcd6bcdeccff6d2764978ed59dea228fdd59480",
+      "size": [
+        262,
+        443
+      ],
+      "preparation": "original bytes"
+    },
+    "camp-archer.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/概念图汇总/建筑-Krumit重设计-三座概念-v013-20261127/02-太平弓手营.png",
+      "sourceSha256": "857206c0ca59c79de9cc1d89a034aca676cfb716b588a4fac43edadec40891ed",
+      "sha256": "eec2871cd7574b563dc9623c86a8e0be009d3f7ccd033bb5ccad0d849189a8e7",
+      "size": [
+        384,
+        291
+      ],
+      "preparation": "complete sprite, aspect-preserving runtime size"
+    },
+    "flag-archer.png": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/概念图汇总/第一章兵营与资源卡-v015-20261127/旗面图标替换-v018/flag-archer.png",
+      "sourceSha256": "a3c01d9f5fdb7e2fbf9e7e48b3a8c7872fad958873d0bbe413a42c29050c5bf2",
+      "sha256": "a3c01d9f5fdb7e2fbf9e7e48b3a8c7872fad958873d0bbe413a42c29050c5bf2",
+      "size": [
+        262,
+        443
+      ],
+      "preparation": "original bytes"
+    },
+    "camp-zombie.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/概念图汇总/建筑-Krumit重设计-三座概念-v013-20261127/03-僵尸兵营.png",
+      "sourceSha256": "a5ace60f13a02f637c465d244df804bdae81fe6d04dd24a56d689ba417dcd969",
+      "sha256": "73acc5554c014e5bbcb492b82fe24f053f160af1d69c6ccb1d0b3e3148942302",
+      "size": [
+        384,
+        317
+      ],
+      "preparation": "complete sprite, aspect-preserving runtime size"
+    },
+    "flag-zombie.png": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/概念图汇总/第一章兵营与资源卡-v015-20261127/旗面图标替换-v018/flag-zombie.png",
+      "sourceSha256": "bdc601fc06112eab03b81f29dc61f03ba3e6da664c1423eb04c03011cabb070a",
+      "sha256": "bdc601fc06112eab03b81f29dc61f03ba3e6da664c1423eb04c03011cabb070a",
+      "size": [
+        262,
+        443
+      ],
+      "preparation": "original bytes"
+    },
+    "camp-spear.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/独立素材/第一章建筑与战场地图/01-建筑/枪兵营.png",
+      "sourceSha256": "c39d9e746ee56d86cc46101e817fc33d362bac70139e17527276046085d9d1d7",
+      "sha256": "793969051ee898dbe412bbfb359c6e72fd3a6e8e687db4981d0f66a96ec02a25",
+      "size": [
+        348,
+        384
+      ],
+      "preparation": "complete sprite, aspect-preserving runtime size"
+    },
+    "flag-spear.png": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/概念图汇总/第一章兵营与资源卡-v015-20261127/旗面图标替换-v018/flag-spear.png",
+      "sourceSha256": "b1d33bb4a136f3279edabd4141642cc3857f14e127d388302f9665d88911b67e",
+      "sha256": "b1d33bb4a136f3279edabd4141642cc3857f14e127d388302f9665d88911b67e",
+      "size": [
+        262,
+        443
+      ],
+      "preparation": "original bytes"
+    },
+    "camp-cavalry.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/独立素材/第一章建筑与战场地图/01-建筑/黄天骑营.png",
+      "sourceSha256": "9ddb5554db8ca024198e45e9b57b8324ab11d7c8694f971e803735c3a9e5c320",
+      "sha256": "f1c4681b2f2765a24d6905ba5a297472fdd44df24a42991741f89d700f757952",
+      "size": [
+        384,
+        315
+      ],
+      "preparation": "complete sprite, aspect-preserving runtime size"
+    },
+    "flag-cavalry.png": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/概念图汇总/第一章兵营与资源卡-v015-20261127/旗面图标替换-v018/flag-cavalry.png",
+      "sourceSha256": "0c0ef1967ffe7268e4f8ea98319b9e4186cb71412df7ac5605e27ae0acedf8ea",
+      "sha256": "0c0ef1967ffe7268e4f8ea98319b9e4186cb71412df7ac5605e27ae0acedf8ea",
+      "size": [
+        262,
+        443
+      ],
+      "preparation": "original bytes"
+    },
+    "camp-strongman.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/独立素材/第一章建筑与战场地图/01-建筑/黄巾力士营.png",
+      "sourceSha256": "6600b53040c90d95bfc6609d0e463315a5b94488ba3ae0a2293173430e171f57",
+      "sha256": "97dfa4d776ee0129dc76b1033a4663c138409aa28390ee11a94aee8c67a4fbb4",
+      "size": [
+        384,
+        316
+      ],
+      "preparation": "complete sprite, aspect-preserving runtime size"
+    },
+    "flag-strongman.png": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/概念图汇总/第一章兵营与资源卡-v015-20261127/旗面图标替换-v018/flag-strongman.png",
+      "sourceSha256": "409742464daed22c7ed0d0a9cc08cf2e1cfb564866381629c78202e082f470ee",
+      "sha256": "409742464daed22c7ed0d0a9cc08cf2e1cfb564866381629c78202e082f470ee",
+      "size": [
+        262,
+        443
+      ],
+      "preparation": "original bytes"
+    },
+    "camp-taoist.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/独立素材/第一章建筑与战场地图/01-建筑/太平道士营.png",
+      "sourceSha256": "e3d6c24012c7f45cb13999ea53f9d39c44e8f3cc64668fbb5d60f7aa5de42539",
+      "sha256": "87a4ac67352ef9dc0bfbf9bc609ce40ea110986e04f688fb255452c7b0fb066d",
+      "size": [
+        369,
+        384
+      ],
+      "preparation": "complete sprite, aspect-preserving runtime size"
+    },
+    "flag-taoist.png": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/概念图汇总/第一章兵营与资源卡-v015-20261127/旗面图标替换-v018/flag-taoist.png",
+      "sourceSha256": "cd6b487370c46c0fc4f245a24c40dab3c8e3a2c19662d4de7d1e20205a80979a",
+      "sha256": "cd6b487370c46c0fc4f245a24c40dab3c8e3a2c19662d4de7d1e20205a80979a",
+      "size": [
+        262,
+        443
+      ],
+      "preparation": "original bytes"
+    },
+    "camp-spirit.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/独立素材/第一章建筑与战场地图/01-建筑/鬼道师营.png",
+      "sourceSha256": "4dd0e69a14e16bde439aa1edefc4bdc86f851efa5b297801efbaa980f157e00a",
+      "sha256": "794bbadb0d213f18731786377d3d96180399414aae76aa3ed4f259125b9bba1c",
+      "size": [
+        364,
+        384
+      ],
+      "preparation": "complete sprite, aspect-preserving runtime size"
+    },
+    "flag-spirit.png": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/概念图汇总/第一章兵营与资源卡-v015-20261127/旗面图标替换-v018/flag-spirit.png",
+      "sourceSha256": "d87a0d75f79fbc5abc825e66fc402278df05ee4c835b4dce1eb7f86aed24d138",
+      "sha256": "d87a0d75f79fbc5abc825e66fc402278df05ee4c835b4dce1eb7f86aed24d138",
+      "size": [
+        262,
+        443
+      ],
+      "preparation": "original bytes"
+    },
+    "level-sign.png": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/概念图汇总/第一章兵营与资源卡-v015-20261127/旗帜与等级牌-v016/level-sign.png",
+      "sourceSha256": "e19b5cda865f4afcdba11ef24f52dc4f32450f40845c0425934bc38153d7defe",
+      "sha256": "e19b5cda865f4afcdba11ef24f52dc4f32450f40845c0425934bc38153d7defe",
+      "size": [
+        1172,
+        1041
+      ],
+      "preparation": "original bytes"
+    },
+    "camp-ground-A.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/独立素材/第一章建筑地块/兵营-A.png",
+      "sourceSha256": "5383768df644991193bf8c82bb193f16ebb3318a129645d997a26f7bef23d285",
+      "sha256": "03ae662a1ee520767abda57909099bf13c507cfda70280dacbc12341b464aa17",
+      "size": [
+        256,
+        256
+      ],
+      "preparation": "camp ground saturation 1.62 and brightness 0.90"
+    },
+    "camp-ground-B.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/独立素材/第一章建筑地块/兵营-B.png",
+      "sourceSha256": "ef06660ff42ddce0c99719333d8e7fab83d4347d747bae38c1323c9df35a69fb",
+      "sha256": "027ae9ad319c60a9376e23e0e022de5b2b757ed7bbc581c65443417dda55c3ea",
+      "size": [
+        256,
+        256
+      ],
+      "preparation": "camp ground saturation 1.62 and brightness 0.90"
+    },
+    "camp-ground-C.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/独立素材/第一章建筑地块/兵营-C.png",
+      "sourceSha256": "9c9553e85b1d86151dc86b5cd5a8cce0670fbe7982f34b259a6429b942d781bb",
+      "sha256": "f420cb582ee351e0ca09b0d486182d869441d498796c9e832542611e8089cb94",
+      "size": [
+        256,
+        256
+      ],
+      "preparation": "camp ground saturation 1.62 and brightness 0.90"
+    },
+    "soil-tile.png": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/概念图汇总/土块战场与手牌-v001-20261202/battle-soil-v004.png",
+      "sourceSha256": "e62fc944eeced207eb8299c662955de46b20a290f2f3195b29dbc8c09e4d8677",
+      "sha256": "e62fc944eeced207eb8299c662955de46b20a290f2f3195b29dbc8c09e4d8677",
+      "size": [
+        288,
+        288
+      ],
+      "preparation": "original bytes",
+      "assetId": "s1-battle-soil"
+    },
+    "paddy-ground.png": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/概念图汇总/土块战场与手牌-v001-20261202/paddy-ground-v002.png",
+      "sourceSha256": "7142b393bd931e815686ac80f5a349654f2a14200c031abd5f64a115378deb82",
+      "sha256": "7142b393bd931e815686ac80f5a349654f2a14200c031abd5f64a115378deb82",
+      "size": [
+        288,
+        288
+      ],
+      "preparation": "original bytes",
+      "assetId": "s1-battle-paddy-ground"
+    },
+    "paddy-tile-seed.png": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/概念图汇总/土块战场与手牌-v001-20261202/paddy-tile-seed-v005.png",
+      "sourceSha256": "3803a15c8ab2cdb6bb14ff33638dbb5495560dff05463c14c7b225e1878c17ce",
+      "sha256": "3803a15c8ab2cdb6bb14ff33638dbb5495560dff05463c14c7b225e1878c17ce",
+      "size": [
+        288,
+        288
+      ],
+      "preparation": "original bytes",
+      "assetId": "s1-battle-paddy-seed"
+    },
+    "paddy-tile-heading.png": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/概念图汇总/土块战场与手牌-v001-20261202/paddy-tile-heading-v005.png",
+      "sourceSha256": "90553ee4da16741b52e7d2550821309be5a2e2f7e15b15c3aaa11565d59c4c24",
+      "sha256": "90553ee4da16741b52e7d2550821309be5a2e2f7e15b15c3aaa11565d59c4c24",
+      "size": [
+        288,
+        288
+      ],
+      "preparation": "original bytes",
+      "assetId": "s1-battle-paddy-heading"
+    },
+    "paddy-tile-ripe.png": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/概念图汇总/土块战场与手牌-v001-20261202/paddy-tile-ripe-v005.png",
+      "sourceSha256": "de4c0f1e464a6feb1b36d71dc3261a5b0e98932b3851db00064bffcbed063bfc",
+      "sha256": "de4c0f1e464a6feb1b36d71dc3261a5b0e98932b3851db00064bffcbed063bfc",
+      "size": [
+        288,
+        288
+      ],
+      "preparation": "original bytes",
+      "assetId": "s1-battle-paddy-ripe"
+    },
+    "granary-ground.png": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/概念图汇总/土块战场与手牌-v001-20261202/granary-ground-v002.png",
+      "sourceSha256": "55ef8d138fe3477e151d3c449d5ad2766f8cf5e3eb233ecb20712dbd6f8ee8e7",
+      "sha256": "55ef8d138fe3477e151d3c449d5ad2766f8cf5e3eb233ecb20712dbd6f8ee8e7",
+      "size": [
+        256,
+        256
+      ],
+      "preparation": "original bytes",
+      "assetId": "s1-battle-granary-ground",
+      "cellWidth": 0.84,
+      "cellAnchor": [
+        0.5,
+        0.5
+      ],
+      "pngAnchor": [
+        128,
+        128
+      ]
+    },
+    "granary-building.png": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/独立素材/农田与粮仓-v001/粮仓-v008-仓.png",
+      "sourceSha256": "a49d41f4517f61ddc152016f6787422d2f0d0eabaeb7ca55c7153bad3ba871a9",
+      "sha256": "a49d41f4517f61ddc152016f6787422d2f0d0eabaeb7ca55c7153bad3ba871a9",
+      "size": [
+        1302,
+        1208
+      ],
+      "preparation": "original bytes",
+      "assetId": "s1-battle-granary-building",
+      "cellWidth": 0.84,
+      "cellAnchor": [
+        0.5,
+        0.68
+      ],
+      "pngAnchor": [
+        625,
+        1168
+      ]
+    },
+    "granary-sacks.png": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/独立素材/农田与粮仓-v001/粮袋物件-v001.png",
+      "sourceSha256": "45dd10f88eaaa0da111b1de2e9f99ab127d1f30bbd03b6e207f4d075938b5367",
+      "sha256": "45dd10f88eaaa0da111b1de2e9f99ab127d1f30bbd03b6e207f4d075938b5367",
+      "size": [
+        1484,
+        1060
+      ],
+      "preparation": "original bytes",
+      "assetId": "s1-battle-granary-sacks",
+      "cellWidth": 0.3,
+      "cellAnchor": [
+        0.22,
+        0.77
+      ],
+      "pngAnchor": [
+        741,
+        906
+      ]
+    },
+    "paddy-seed.webp": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/独立素材/农田与粮仓-v001/稻苗单株-v002.png",
+      "sourceSha256": "18433e1f6c809466260eeabe2f5e06f800b2123eed658a2d9b817ef608d32e06",
+      "sha256": "9a5f7d4c6d0e03c441ea23dca7d1e19da5e677afae1886e054fd6e0f982bab78",
+      "size": [
+        288,
+        278
+      ],
+      "preparation": "existing paddy detail icon, aspect-preserving size"
+    },
+    "troop-motion-blade.png": {
+      "source": "/Volumes/ORICO/CodexProjects/屯田战-S1-Krumit素材总控-20261117/dist/review/common-infantry-v003/motion-v003/blade-atlas.png",
+      "sourceSha256": "83ad8fe97dd824394597b7bf89a54d950dac52118e2c8ba59e03f389cfbea22d",
+      "sha256": "83ad8fe97dd824394597b7bf89a54d950dac52118e2c8ba59e03f389cfbea22d",
+      "size": [
+        1920,
+        760
+      ],
+      "preparation": "original bytes",
+      "itemId": "soldier:blade",
+      "groundAnchor": [
+        320,
+        315
+      ],
+      "facings": {
+        "right": {
+          "frame": [
+            0,
+            0,
+            640,
+            380,
+            190,
+            42,
+            480,
+            326
+          ],
+          "mirror": false
+        },
+        "left": {
+          "frame": [
+            0,
+            0,
+            640,
+            380,
+            190,
+            42,
+            480,
+            326
+          ],
+          "mirror": true
+        },
+        "down": {
+          "frame": [
+            0,
+            380,
+            640,
+            380,
+            168,
+            42,
+            449,
+            320
+          ],
+          "mirror": false
+        },
+        "up": {
+          "frame": [
+            640,
+            380,
+            640,
+            380,
+            188,
+            42,
+            471,
+            320
+          ],
+          "mirror": false
+        }
+      },
+      "attacks": {
+        "attack_windup": [
+          640,
+          0,
+          640,
+          380,
+          35,
+          44,
+          467,
+          339
+        ],
+        "attack": [
+          1280,
+          0,
+          640,
+          380,
+          206,
+          44,
+          565,
+          324
+        ]
+      }
+    },
+    "troop-motion-spear.png": {
+      "source": "/Volumes/ORICO/CodexProjects/屯田战-S1-Krumit素材总控-20261117/dist/review/common-infantry-v003/motion-v003/spear-atlas.png",
+      "sourceSha256": "9fa8206838480a4ec58aee56274afe391667ce07e18a640e8e5a302b7a5cab13",
+      "sha256": "9fa8206838480a4ec58aee56274afe391667ce07e18a640e8e5a302b7a5cab13",
+      "size": [
+        1920,
+        760
+      ],
+      "preparation": "original bytes",
+      "itemId": "soldier:spear",
+      "groundAnchor": [
+        320,
+        315
+      ],
+      "facings": {
+        "right": {
+          "frame": [
+            0,
+            0,
+            640,
+            380,
+            179,
+            42,
+            550,
+            339
+          ],
+          "mirror": false
+        },
+        "left": {
+          "frame": [
+            0,
+            0,
+            640,
+            380,
+            179,
+            42,
+            550,
+            339
+          ],
+          "mirror": true
+        },
+        "down": {
+          "frame": [
+            0,
+            380,
+            640,
+            380,
+            160,
+            42,
+            481,
+            326
+          ],
+          "mirror": false
+        },
+        "up": {
+          "frame": [
+            640,
+            380,
+            640,
+            380,
+            159,
+            42,
+            481,
+            327
+          ],
+          "mirror": false
+        }
+      },
+      "attacks": {
+        "attack_windup": [
+          640,
+          0,
+          640,
+          380,
+          99,
+          45,
+          470,
+          348
+        ],
+        "attack": [
+          1280,
+          0,
+          640,
+          380,
+          235,
+          40,
+          636,
+          322
+        ]
+      }
+    },
+    "troop-motion-b1_huangjin.png": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/概念图汇总/战场小兵-平底梯形-动作-v002/动作图集/五张动作图/bow.png",
+      "sourceSha256": "1215d5c869357a108f0008e44d1021017bd901feba4b138cff78d5abe2b6976f",
+      "sha256": "1215d5c869357a108f0008e44d1021017bd901feba4b138cff78d5abe2b6976f",
+      "size": [
+        1152,
+        768
+      ],
+      "preparation": "original bytes",
+      "itemId": "soldier:b1_huangjin",
+      "groundAnchor": [
+        192,
+        307.2
+      ],
+      "facings": {
+        "right": {
+          "frame": [
+            0,
+            0,
+            384,
+            384,
+            46,
+            55,
+            337,
+            353
+          ],
+          "mirror": false
+        },
+        "left": {
+          "frame": [
+            0,
+            0,
+            384,
+            384,
+            46,
+            55,
+            337,
+            353
+          ],
+          "mirror": true
+        },
+        "down": {
+          "frame": [
+            0,
+            384,
+            384,
+            384,
+            64,
+            58,
+            322,
+            351
+          ],
+          "mirror": false
+        },
+        "up": {
+          "frame": [
+            384,
+            384,
+            384,
+            384,
+            56,
+            56,
+            315,
+            352
+          ],
+          "mirror": false
+        }
+      },
+      "attacks": {
+        "attack_windup": [
+          384,
+          0,
+          384,
+          384,
+          36,
+          57,
+          357,
+          351
+        ],
+        "attack": [
+          768,
+          0,
+          384,
+          384,
+          35,
+          59,
+          324,
+          351
+        ]
+      }
+    },
+    "troop-motion-b2_huangjin.png": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/概念图汇总/战场小兵-平底梯形-动作-v002/动作图集/五张动作图/cavalry.png",
+      "sourceSha256": "2c434db3adbac5b7a7d2802598a0b01978f477860ae7f47cd81ffcc23c94ebd9",
+      "sha256": "2c434db3adbac5b7a7d2802598a0b01978f477860ae7f47cd81ffcc23c94ebd9",
+      "size": [
+        1152,
+        768
+      ],
+      "preparation": "original bytes",
+      "itemId": "soldier:b2_huangjin",
+      "groundAnchor": [
+        192,
+        307.2
+      ],
+      "facings": {
+        "right": {
+          "frame": [
+            0,
+            0,
+            384,
+            384,
+            43,
+            80,
+            341,
+            353
+          ],
+          "mirror": false
+        },
+        "left": {
+          "frame": [
+            0,
+            0,
+            384,
+            384,
+            43,
+            80,
+            341,
+            353
+          ],
+          "mirror": true
+        },
+        "down": {
+          "frame": [
+            0,
+            384,
+            384,
+            384,
+            111,
+            56,
+            271,
+            350
+          ],
+          "mirror": false
+        },
+        "up": {
+          "frame": [
+            384,
+            384,
+            384,
+            384,
+            107,
+            61,
+            285,
+            351
+          ],
+          "mirror": false
+        }
+      },
+      "attacks": {
+        "attack_windup": [
+          384,
+          0,
+          384,
+          384,
+          71,
+          83,
+          317,
+          351
+        ],
+        "attack": [
+          768,
+          0,
+          384,
+          384,
+          42,
+          84,
+          332,
+          351
+        ]
+      }
+    },
+    "troop-motion-b3_huangjin.png": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/概念图汇总/战场小兵-平底梯形-动作-v002/动作图集/五张动作图/guard.png",
+      "sourceSha256": "392d1fc2aee5ab6af8d565110cb750140d392e68efac874f00b759eed57e7dcc",
+      "sha256": "392d1fc2aee5ab6af8d565110cb750140d392e68efac874f00b759eed57e7dcc",
+      "size": [
+        1152,
+        768
+      ],
+      "preparation": "original bytes",
+      "itemId": "soldier:b3_huangjin",
+      "groundAnchor": [
+        192,
+        307.2
+      ],
+      "facings": {
+        "right": {
+          "frame": [
+            0,
+            0,
+            384,
+            384,
+            43,
+            57,
+            341,
+            353
+          ],
+          "mirror": false
+        },
+        "left": {
+          "frame": [
+            0,
+            0,
+            384,
+            384,
+            43,
+            57,
+            341,
+            353
+          ],
+          "mirror": true
+        },
+        "down": {
+          "frame": [
+            0,
+            384,
+            384,
+            384,
+            59,
+            56,
+            333,
+            351
+          ],
+          "mirror": false
+        },
+        "up": {
+          "frame": [
+            384,
+            384,
+            384,
+            384,
+            51,
+            56,
+            316,
+            351
+          ],
+          "mirror": false
+        }
+      },
+      "attacks": {
+        "attack_windup": [
+          384,
+          0,
+          384,
+          384,
+          35,
+          59,
+          335,
+          351
+        ],
+        "attack": [
+          768,
+          0,
+          384,
+          384,
+          29,
+          59,
+          350,
+          351
+        ]
+      }
+    },
+    "troop-motion-b5_huangjin.png": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/概念图汇总/战场小兵-平底梯形-动作-v002/动作图集/五张动作图/priest.png",
+      "sourceSha256": "b2b50bfcb75265c2dc0592c0753c96da8a438c31ba11aecef466f1ff464fd4b6",
+      "sha256": "b2b50bfcb75265c2dc0592c0753c96da8a438c31ba11aecef466f1ff464fd4b6",
+      "size": [
+        1152,
+        768
+      ],
+      "preparation": "original bytes",
+      "itemId": "soldier:b5_huangjin",
+      "groundAnchor": [
+        192,
+        307.2
+      ],
+      "facings": {
+        "right": {
+          "frame": [
+            0,
+            0,
+            384,
+            384,
+            73,
+            55,
+            311,
+            353
+          ],
+          "mirror": false
+        },
+        "left": {
+          "frame": [
+            0,
+            0,
+            384,
+            384,
+            73,
+            55,
+            311,
+            353
+          ],
+          "mirror": true
+        },
+        "down": {
+          "frame": [
+            0,
+            384,
+            384,
+            384,
+            89,
+            56,
+            318,
+            351
+          ],
+          "mirror": false
+        },
+        "up": {
+          "frame": [
+            384,
+            384,
+            384,
+            384,
+            53,
+            59,
+            284,
+            351
+          ],
+          "mirror": false
+        }
+      },
+      "attacks": {
+        "attack_windup": [
+          384,
+          0,
+          384,
+          384,
+          58,
+          81,
+          295,
+          351
+        ],
+        "attack": [
+          768,
+          0,
+          384,
+          384,
+          25,
+          81,
+          355,
+          351
+        ]
+      }
+    },
+    "troop-motion-c_huang_guidao.png": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/概念图汇总/战场小兵-平底梯形-动作-v002/动作图集/五张动作图/ghost.png",
+      "sourceSha256": "adadb8c1433c37c33e4bf3345b7943224d0583514e508a479e9cbde23082ca08",
+      "sha256": "adadb8c1433c37c33e4bf3345b7943224d0583514e508a479e9cbde23082ca08",
+      "size": [
+        1152,
+        768
+      ],
+      "preparation": "original bytes",
+      "itemId": "soldier:c_huang_guidao",
+      "groundAnchor": [
+        192,
+        307.2
+      ],
+      "facings": {
+        "right": {
+          "frame": [
+            0,
+            0,
+            384,
+            384,
+            71,
+            55,
+            312,
+            353
+          ],
+          "mirror": false
+        },
+        "left": {
+          "frame": [
+            0,
+            0,
+            384,
+            384,
+            71,
+            55,
+            312,
+            353
+          ],
+          "mirror": true
+        },
+        "down": {
+          "frame": [
+            0,
+            384,
+            384,
+            384,
+            78,
+            56,
+            322,
+            351
+          ],
+          "mirror": false
+        },
+        "up": {
+          "frame": [
+            384,
+            384,
+            384,
+            384,
+            59,
+            57,
+            304,
+            351
+          ],
+          "mirror": false
+        }
+      },
+      "attacks": {
+        "attack_windup": [
+          384,
+          0,
+          384,
+          384,
+          69,
+          84,
+          349,
+          351
+        ],
+        "attack": [
+          768,
+          0,
+          384,
+          384,
+          40,
+          51,
+          317,
+          351
+        ]
+      }
+    },
+    "troop-motion-c_huang_zombie.png": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/概念图汇总/战场小兵-平底梯形-动作-v002/动作图集/五张动作图/zombie.png",
+      "sourceSha256": "5ae8428a07686e36dfc7248df75cc4694c145fe8c7b61bd828e5c1fb46b0c0ff",
+      "sha256": "5ae8428a07686e36dfc7248df75cc4694c145fe8c7b61bd828e5c1fb46b0c0ff",
+      "size": [
+        1152,
+        768
+      ],
+      "preparation": "original bytes",
+      "itemId": "soldier:c_huang_zombie",
+      "groundAnchor": [
+        192,
+        307.2
+      ],
+      "facings": {
+        "right": {
+          "frame": [
+            0,
+            0,
+            384,
+            384,
+            67,
+            55,
+            318,
+            353
+          ],
+          "mirror": false
+        },
+        "left": {
+          "frame": [
+            0,
+            0,
+            384,
+            384,
+            67,
+            55,
+            318,
+            353
+          ],
+          "mirror": true
+        },
+        "down": {
+          "frame": [
+            0,
+            384,
+            384,
+            384,
+            84,
+            58,
+            315,
+            351
+          ],
+          "mirror": false
+        },
+        "up": {
+          "frame": [
+            384,
+            384,
+            384,
+            384,
+            67,
+            56,
+            301,
+            352
+          ],
+          "mirror": false
+        }
+      },
+      "attacks": {
+        "attack_windup": [
+          384,
+          0,
+          384,
+          384,
+          50,
+          53,
+          322,
+          351
+        ],
+        "attack": [
+          768,
+          0,
+          384,
+          384,
+          54,
+          79,
+          335,
+          351
+        ]
+      }
+    },
+    "troop-motion-s1_skeleton_warrior.png": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/概念图汇总/战场小兵-平底梯形-动作-v002/动作图集/五张动作图/skeleton.png",
+      "sourceSha256": "8d0710eebfe399ead1fda1307c30629500b9c0d64d0b305aa3d4016c35abd6fd",
+      "sha256": "8d0710eebfe399ead1fda1307c30629500b9c0d64d0b305aa3d4016c35abd6fd",
+      "size": [
+        1152,
+        768
+      ],
+      "preparation": "original bytes",
+      "itemId": "summon:skeleton-warrior",
+      "groundAnchor": [
+        192,
+        307.2
+      ],
+      "facings": {
+        "right": {
+          "frame": [
+            0,
+            0,
+            384,
+            384,
+            45,
+            55,
+            338,
+            353
+          ],
+          "mirror": false
+        },
+        "left": {
+          "frame": [
+            0,
+            0,
+            384,
+            384,
+            45,
+            55,
+            338,
+            353
+          ],
+          "mirror": true
+        },
+        "down": {
+          "frame": [
+            0,
+            384,
+            384,
+            384,
+            63,
+            64,
+            332,
+            351
+          ],
+          "mirror": false
+        },
+        "up": {
+          "frame": [
+            384,
+            384,
+            384,
+            384,
+            59,
+            64,
+            331,
+            352
+          ],
+          "mirror": false
+        }
+      },
+      "attacks": {
+        "attack_windup": [
+          384,
+          0,
+          384,
+          384,
+          45,
+          39,
+          304,
+          351
+        ],
+        "attack": [
+          768,
+          0,
+          384,
+          384,
+          36,
+          83,
+          348,
+          351
+        ]
+      }
+    },
+    "troop-motion-s1_skeleton_archer.png": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/概念图汇总/战场小兵-平底梯形-动作-v002/动作图集/五张动作图/bone-bow.png",
+      "sourceSha256": "98188d57b411883022af13a9cb3aba711d6c90c76349b5936d5804b24f496244",
+      "sha256": "98188d57b411883022af13a9cb3aba711d6c90c76349b5936d5804b24f496244",
+      "size": [
+        1152,
+        768
+      ],
+      "preparation": "original bytes",
+      "itemId": "summon:skeleton-archer",
+      "groundAnchor": [
+        192,
+        307.2
+      ],
+      "facings": {
+        "right": {
+          "frame": [
+            0,
+            0,
+            384,
+            384,
+            60,
+            55,
+            324,
+            353
+          ],
+          "mirror": false
+        },
+        "left": {
+          "frame": [
+            0,
+            0,
+            384,
+            384,
+            60,
+            55,
+            324,
+            353
+          ],
+          "mirror": true
+        },
+        "down": {
+          "frame": [
+            0,
+            384,
+            384,
+            384,
+            81,
+            60,
+            322,
+            351
+          ],
+          "mirror": false
+        },
+        "up": {
+          "frame": [
+            384,
+            384,
+            384,
+            384,
+            61,
+            61,
+            305,
+            351
+          ],
+          "mirror": false
+        }
+      },
+      "attacks": {
+        "attack_windup": [
+          384,
+          0,
+          384,
+          384,
+          46,
+          82,
+          339,
+          351
+        ],
+        "attack": [
+          768,
+          0,
+          384,
+          384,
+          16,
+          75,
+          259,
+          351
+        ]
+      }
+    },
+    "troop-motion-s1_soul_guard.png": {
+      "source": "/Volumes/ORICO/CodexProjects/新版抖音002/概念图汇总/战场小兵-平底梯形-动作-v002/动作图集/五张动作图/soul.png",
+      "sourceSha256": "c46969ed65f3016616b688bab3c8188b843fefcf5a2176f1ca0a94b843691ce2",
+      "sha256": "c46969ed65f3016616b688bab3c8188b843fefcf5a2176f1ca0a94b843691ce2",
+      "size": [
+        1152,
+        768
+      ],
+      "preparation": "original bytes",
+      "itemId": "summon:soul-general",
+      "groundAnchor": [
+        192,
+        307.2
+      ],
+      "facings": {
+        "right": {
+          "frame": [
+            0,
+            0,
+            384,
+            384,
+            60,
+            55,
+            324,
+            353
+          ],
+          "mirror": false
+        },
+        "left": {
+          "frame": [
+            0,
+            0,
+            384,
+            384,
+            60,
+            55,
+            324,
+            353
+          ],
+          "mirror": true
+        },
+        "down": {
+          "frame": [
+            0,
+            384,
+            384,
+            384,
+            63,
+            61,
+            336,
+            351
+          ],
+          "mirror": false
+        },
+        "up": {
+          "frame": [
+            384,
+            384,
+            384,
+            384,
+            49,
+            61,
+            324,
+            352
+          ],
+          "mirror": false
+        }
+      },
+      "attacks": {
+        "attack_windup": [
+          384,
+          0,
+          384,
+          384,
+          64,
+          39,
+          309,
+          351
+        ],
+        "attack": [
+          768,
+          0,
+          384,
+          384,
+          29,
+          71,
+          331,
+          351
+        ]
+      }
+    }
+  },
+  "terrainSource": "/Volumes/ORICO/CodexProjects/新版抖音002/battle-map-review/战场地块模拟器/simulator.js",
+  "passageReference": "/Volumes/ORICO/CodexProjects/新版抖音002/battle-map-review/验收/绿格即时传送-20261129"
+}

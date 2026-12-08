@@ -1,0 +1,84 @@
+{
+  "license": "SIL Open Font License 1.1",
+  "fonts": {
+    "TuntianSans-Medium.ttf": {
+      "family": "Tuntian Sans",
+      "style": "Medium",
+      "sha256": "f33cc686da27dffc2a8bfa880fc36dcf9c99866b1918168f3746585489fb999d",
+      "sourceUrl": "https://raw.githubusercontent.com/adobe-fonts/source-han-sans/2.004R/Variable/TTF/SourceHanSansSC-VF.ttf",
+      "sourceSha256": "60588aac481b5f7b3eb9700319a5a33eb7bf03f8424df7495933eaaad1a72b26",
+      "licenseFile": "OFL-Source-Han-Sans.txt",
+      "licenseUrl": "https://raw.githubusercontent.com/adobe-fonts/source-han-sans/2.004R/LICENSE.txt",
+      "licenseSha256": "f55c2d43dd905011515f5e46ba78d180027e314ef8ccaaf53a9e88fe316767cd",
+      "characters": 1293
+    },
+    "TuntianSans-Bold.ttf": {
+      "family": "Tuntian Sans",
+      "style": "Bold",
+      "sha256": "531bdf4070034b5081679e949afb2ecced21a6e64b354868f4e9bf22351f26f9",
+      "sourceUrl": "https://raw.githubusercontent.com/adobe-fonts/source-han-sans/2.004R/Variable/TTF/SourceHanSansSC-VF.ttf",
+      "sourceSha256": "60588aac481b5f7b3eb9700319a5a33eb7bf03f8424df7495933eaaad1a72b26",
+      "licenseFile": "OFL-Source-Han-Sans.txt",
+      "licenseUrl": "https://raw.githubusercontent.com/adobe-fonts/source-han-sans/2.004R/LICENSE.txt",
+      "licenseSha256": "f55c2d43dd905011515f5e46ba78d180027e314ef8ccaaf53a9e88fe316767cd",
+      "characters": 1293
+    },
+    "TuntianSans-Heavy.ttf": {
+      "family": "Tuntian Sans",
+      "style": "Heavy",
+      "sha256": "775af3a4e867021194b426aad6aaa7a17fe7fd9ea8fff48fd7ee892cde2349e2",
+      "sourceUrl": "https://raw.githubusercontent.com/adobe-fonts/source-han-sans/2.004R/Variable/TTF/SourceHanSansSC-VF.ttf",
+      "sourceSha256": "60588aac481b5f7b3eb9700319a5a33eb7bf03f8424df7495933eaaad1a72b26",
+      "licenseFile": "OFL-Source-Han-Sans.txt",
+      "licenseUrl": "https://raw.githubusercontent.com/adobe-fonts/source-han-sans/2.004R/LICENSE.txt",
+      "licenseSha256": "f55c2d43dd905011515f5e46ba78d180027e314ef8ccaaf53a9e88fe316767cd",
+      "characters": 1293
+    },
+    "TuntianSerif-Bold.ttf": {
+      "family": "Tuntian Serif",
+      "style": "Bold",
+      "sha256": "61855c1252fad341a8ddeedecec3b8be17497135e69672fc09dc5a7d409a43bb",
+      "sourceUrl": "https://raw.githubusercontent.com/adobe-fonts/source-han-serif/2.003R/Variable/TTF/SourceHanSerifSC-VF.ttf",
+      "sourceSha256": "04f163fb935acd9c0caa79e535a43d510a724d25e584d36212e494a9f9db64f4",
+      "licenseFile": "OFL-Source-Han-Serif.txt",
+      "licenseUrl": "https://raw.githubusercontent.com/adobe-fonts/source-han-serif/2.003R/LICENSE.txt",
+      "licenseSha256": "9ff5bb567e1b92c801fc1069e5fbf992ff8efccacb9db94e5959a5b3ba9bb903",
+      "characters": 1293
+    },
+    "TuntianSerif-Heavy.ttf": {
+      "family": "Tuntian Serif",
+      "style": "Heavy",
+      "sha256": "004d4df52971e7c97891bcdf562a68d6f3f8839f4cd98d53ad2b5892836e4b30",
+      "sourceUrl": "https://raw.githubusercontent.com/adobe-fonts/source-han-serif/2.003R/Variable/TTF/SourceHanSerifSC-VF.ttf",
+      "sourceSha256": "04f163fb935acd9c0caa79e535a43d510a724d25e584d36212e494a9f9db64f4",
+      "licenseFile": "OFL-Source-Han-Serif.txt",
+      "licenseUrl": "https://raw.githubusercontent.com/adobe-fonts/source-han-serif/2.003R/LICENSE.txt",
+      "licenseSha256": "9ff5bb567e1b92c801fc1069e5fbf992ff8efccacb9db94e5959a5b3ba9bb903",
+      "characters": 1293
+    },
+    "TuntianKai-Medium.ttf": {
+      "family": "Tuntian Kai",
+      "style": "Medium",
+      "sha256": "80b0394ac9c1b748fae318fd21338b9e6aeee22fa10b7caaa2b7ded64cea6b46",
+      "sourceUrl": "https://github.com/lxgw/LxgwWenKai-Lite/releases/download/v1.530/LXGWWenKaiLite-Medium.ttf",
+      "sourceSha256": "9282063131640c9558a102560cf6d6f8ecc4bb441e74f2bcff032ce4786238d0",
+      "licenseFile": "OFL-LXGW-WenKai-Lite.txt",
+      "licenseUrl": "https://raw.githubusercontent.com/lxgw/LxgwWenKai-Lite/v1.530/OFL.txt",
+      "licenseSha256": "0333a85fe077b6849f8e417acc44e8bd879442ceb681e271acf93e2d57fd4e2e",
+      "characters": 1293
+    }
+  },
+  "runtime": {
+    "shared_ui/native": {
+      "0c/0cd937bf-51b4-47b7-a466-f6140e44ce4f/ttgameS.ttf": "TuntianSerif-Bold.ttf",
+      "29/296800eb-3e3a-4424-b078-c362bb2e472c/ttgame.ttf": "TuntianSans-Medium.ttf",
+      "3a/3aeefe7b-d829-4f8d-892f-ea93b5ca6a91/ttgameB.ttf": "TuntianSans-Bold.ttf",
+      "06/06ad8659-c608-40c1-9424-8171eac1c8a5/ttgameSH.ttf": "TuntianSerif-Heavy.ttf",
+      "a0/a012fad3-3317-4203-9b35-db306d407f12/hero_name_hand_full.ttf": "TuntianKai-Medium.ttf",
+      "8c/8cba988b-3e3c-4845-b517-31ca6cda2738/ttgameH.ttf": "TuntianSans-Heavy.ttf"
+    },
+    "shared_cards/native": {
+      "f2/f25121fe-4118-4261-bd7c-8e0f825cffaf/paper-font.ttf": "TuntianKai-Medium.ttf"
+    }
+  }
+}

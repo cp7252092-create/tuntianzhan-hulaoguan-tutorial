@@ -1,0 +1,277 @@
+{
+  "id": "troop-effects.death-paper-burst.v011",
+  "version": "v011",
+  "schemaVersion": 2,
+  "conceptApproved": true,
+  "runtimeAcceptance": "pending",
+  "basis": {
+    "previousAtlas": "../交件-v010/manifest.json",
+    "previousAtlasManifestSha256": "437a2ccb1d034b4861b775d19fb6fe6d9702ea0524ee31f9e5cdb1a4ca9d6171",
+    "approvedReview": "../落纸规整简化概念-v011/index.html",
+    "drawingSource": "绘制源/paper-drawings.js",
+    "drawingSourceSha256": "c5f230e5012c2a2f66fd2d8fb947aaaeb0d7fde191c9eebdb9ec83348f84a893"
+  },
+  "coordinates": {
+    "space": "reference view units relative to victim foot; X right, Y down",
+    "impactFromVictimFoot": [
+      -13,
+      -29
+    ],
+    "referencePaddedTroopSpriteWidth": 126,
+    "footBelowSpriteCenterAtReference": 56,
+    "shadowNodeOffsetFromPaperCenter": [
+      -1,
+      2
+    ],
+    "mirrorWithAttackerSide": true,
+    "atlasFrameTrimmed": false,
+    "atlasFrameRotated": false
+  },
+  "timing": {
+    "deathEventMs": 0,
+    "flightEndMs": 390,
+    "groundHoldAfterFlightMs": 60000,
+    "fadeStartMs": 60390,
+    "fadeDurationMs": 360,
+    "fadeEasing": "1 - (3u² - 2u³)"
+  },
+  "arrangementSelection": "acceptedDeathSerial % arrangements.length; increment on unique accepted death event, reset each battle",
+  "factionFallback": "common",
+  "sharedFrames": {
+    "sheet": {
+      "rectPx": [
+        4,
+        4,
+        152,
+        152
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "slip": {
+      "rectPx": [
+        160,
+        4,
+        152,
+        152
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    }
+  },
+  "atlases": {
+    "paperByVictimFaction": {
+      "wei": {
+        "runtimeFaction": "wei",
+        "baseColor": "#b2cff2",
+        "file": "paper-wei.png",
+        "label": "魏",
+        "sizePx": [
+          316,
+          160
+        ],
+        "sha256": "962be3091dc44c6b28f6c8e287fc607b60d5b129bb7a62850750ca99fdcac04d"
+      },
+      "shu": {
+        "runtimeFaction": "shu",
+        "baseColor": "#a0dda8",
+        "file": "paper-shu.png",
+        "label": "蜀",
+        "sizePx": [
+          316,
+          160
+        ],
+        "sha256": "2484e433fdc251c27d2f80b9fe0159aec6bd92f982c79ad96a3df99223c6dbd0"
+      },
+      "wu": {
+        "runtimeFaction": "wu",
+        "baseColor": "#f2a4a4",
+        "file": "paper-wu.png",
+        "label": "吴",
+        "sizePx": [
+          316,
+          160
+        ],
+        "sha256": "fe754eb09dd881483c5a65a011fcba5bc80f2fa4eca6b7324f95ba7f1d193f79"
+      },
+      "qun": {
+        "runtimeFaction": "qun",
+        "baseColor": "#c6aacf",
+        "file": "paper-qun.png",
+        "label": "群雄",
+        "sizePx": [
+          316,
+          160
+        ],
+        "sha256": "7757ab703de19810a9f23bfe6ef21b17bf044f0f5ba565228d2cdab7cbb23b71"
+      },
+      "huangjin": {
+        "runtimeFaction": "huangjin",
+        "baseColor": "#dfa579",
+        "file": "paper-huangjin.png",
+        "label": "黄巾",
+        "sizePx": [
+          316,
+          160
+        ],
+        "sha256": "c73770480b69c38fb2ecf91b80379f2d2a7cfb46e1545f2d10683cc5cd5b89cc"
+      },
+      "common": {
+        "runtimeFaction": "common",
+        "baseColor": "#c9b57e",
+        "file": "paper-common.png",
+        "label": "通用",
+        "sizePx": [
+          316,
+          160
+        ],
+        "sha256": "e164ed764f35ded2031273c9516fab1082b717f8ca32075448689b4a25ffc798"
+      }
+    },
+    "shadow": {
+      "file": "shadow.png",
+      "sizePx": [
+        316,
+        160
+      ],
+      "sha256": "12e7509ba6a6747a40ec85399b1aa13d16a071889f2b7f945a763974162278d1"
+    }
+  },
+  "arrangements": [
+    {
+      "id": 0,
+      "name": "一张方纸",
+      "lastPieceSettleMs": 240,
+      "pieces": [
+        {
+          "frame": "sheet",
+          "sizeAtReference": [
+            30,
+            24
+          ],
+          "centerFromFoot": [
+            -1,
+            4
+          ],
+          "clockwiseDegrees": -7,
+          "delayMs": 0,
+          "durationMs": 240,
+          "twistDegrees": -34,
+          "role": "main"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "name": "短条带小纸",
+      "lastPieceSettleMs": 356,
+      "pieces": [
+        {
+          "frame": "slip",
+          "sizeAtReference": [
+            32,
+            20
+          ],
+          "centerFromFoot": [
+            -2,
+            5
+          ],
+          "clockwiseDegrees": 6,
+          "delayMs": 0,
+          "durationMs": 240,
+          "twistDegrees": -34,
+          "role": "main"
+        },
+        {
+          "frame": "sheet",
+          "sizeAtReference": [
+            17,
+            12
+          ],
+          "centerFromFoot": [
+            18,
+            -10
+          ],
+          "clockwiseDegrees": -11,
+          "delayMs": 14,
+          "durationMs": 342,
+          "twistDegrees": 62,
+          "role": "satellite"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "一张短条",
+      "lastPieceSettleMs": 240,
+      "pieces": [
+        {
+          "frame": "slip",
+          "sizeAtReference": [
+            31,
+            20
+          ],
+          "centerFromFoot": [
+            2,
+            4
+          ],
+          "clockwiseDegrees": -4,
+          "delayMs": 0,
+          "durationMs": 240,
+          "twistDegrees": -34,
+          "role": "main"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "方纸带小纸",
+      "lastPieceSettleMs": 356,
+      "pieces": [
+        {
+          "frame": "sheet",
+          "sizeAtReference": [
+            29,
+            23
+          ],
+          "centerFromFoot": [
+            2,
+            3
+          ],
+          "clockwiseDegrees": 8,
+          "delayMs": 0,
+          "durationMs": 240,
+          "twistDegrees": -34,
+          "role": "main"
+        },
+        {
+          "frame": "slip",
+          "sizeAtReference": [
+            17,
+            11
+          ],
+          "centerFromFoot": [
+            -17,
+            14
+          ],
+          "clockwiseDegrees": 9,
+          "delayMs": 14,
+          "durationMs": 342,
+          "twistDegrees": 62,
+          "role": "satellite"
+        }
+      ]
+    }
+  ],
+  "drawOrderBackToFront": [
+    "building wreck art",
+    "settled paper and piece shadows",
+    "battlefield shadows",
+    "units and buildings",
+    "air paper"
+  ]
+}
