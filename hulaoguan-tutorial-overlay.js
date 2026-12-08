@@ -379,9 +379,9 @@
   }
 
   function deckSlotRect(rect, slotIndex) {
-    // 实机底部 5 格：0=刷新, 1=土块, 2=稻田, 3=刀兵营, 4=将领
-    const centers = [0.065, 0.275, 0.50, 0.725, 0.935];
-    const w = rect.width * (slotIndex === 0 || slotIndex === 4 ? 0.145 : 0.185);
+    // 实机 1280x720 实测精准对齐：1=土块(0.20), 2=稻田(0.50), 3=刀兵营(0.80)
+    const centers = [-0.06, 0.20, 0.50, 0.80, 1.06];
+    const w = rect.width * (slotIndex === 0 || slotIndex === 4 ? 0.16 : 0.20);
     const h = rect.height * 0.132;
     const cx = rect.width * centers[slotIndex];
     const cy = rect.height * 0.92;
