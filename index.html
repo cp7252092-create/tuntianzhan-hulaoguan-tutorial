@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
-<title>屯田战｜序章 · 虎牢关三英战吕布（真实战场融合版）</title>
+<title>屯田战｜序章 · 虎牢关三英战吕布（真实战场对齐版）</title>
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; user-select: none; }
   html, body {
     width: 100%; height: 100%; overflow: hidden;
-    background: #130d09;
+    background: #140e09;
     font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
     display: flex; align-items: center; justify-content: center;
   }
@@ -17,339 +17,307 @@
     width: min(100vw, calc(100vh * 9 / 16));
     height: min(100vh, calc(100vw * 16 / 9));
     max-width: 460px; max-height: 920px;
-    background: #1a120c;
+    background: #1b130d;
     overflow: hidden;
-    box-shadow: 0 0 44px rgba(0,0,0,0.82);
+    box-shadow: 0 0 44px rgba(0,0,0,0.85);
   }
   #stage.shake { animation: screenShake 0.34s ease-out; }
   canvas#game {
     width: 100%; height: 100%; display: block; touch-action: none;
-    transition: transform 0.32s cubic-bezier(.22,1,.36,1), filter 0.28s;
+    transition: transform 0.28s cubic-bezier(.22,1,.36,1), filter 0.24s;
   }
-  canvas#game.paper-flip {
-    transform: scaleX(0.06) skewY(-4deg);
-    filter: brightness(1.35);
-  }
+  canvas#game.paper-flip { transform: scaleX(0.06) skewY(-3deg); filter: brightness(1.3); }
 
-  /* 顶部真实战场 HUD（羊皮纸粗墨线风格） */
+  /* 顶部真实《屯田战》暗褐 HUD（对齐实机截图） */
   .hud-top {
-    position: absolute; top: 0; left: 0; right: 0; z-index: 14;
-    padding: 7px 10px 4px; pointer-events: none;
-    background: linear-gradient(180deg, rgba(16,12,10,0.82) 0%, rgba(16,12,10,0.28) 78%, transparent 100%);
+    position: absolute; top: 0; left: 0; right: 0; z-index: 16;
+    background: linear-gradient(180deg, #1d140e 0%, #241810 82%, rgba(36,24,16,0.92) 100%);
+    border-bottom: 2px solid #3f2b1b;
+    padding: 6px 10px 7px;
   }
-  .hud-row1 {
-    display: flex; align-items: center; justify-content: space-between; margin-bottom: 5px;
+  .hud-r1 {
+    display: flex; align-items: center; justify-content: space-between; gap: 6px; margin-bottom: 6px;
   }
-  .stage-pill {
-    margin: 0 auto;
-    background: linear-gradient(180deg, #a8281c 0%, #74160e 100%);
-    color: #fff3d1; border: 2px solid #24150c; border-radius: 7px;
-    padding: 2px 14px; font-size: 12.5px; font-weight: 900; letter-spacing: 1.5px;
-    box-shadow: 0 2px 0 #24150c, inset 0 1px 0 rgba(255,232,168,0.45);
-  }
-  .hud-row2 {
-    display: flex; align-items: center; justify-content: space-between; gap: 8px;
-  }
-  .grain-box {
+  .grain-pill {
     display: flex; align-items: center; gap: 5px;
-    background: #fff4d8; border: 2.5px solid #24150c; border-radius: 999px;
-    padding: 2px 11px 2px 5px; color: #2a170a; font-weight: 900; font-size: 15px;
-    box-shadow: 2px 2px 0 #24150c;
+    background: #2f1f14; border: 2px solid #b58947; border-radius: 10px;
+    padding: 2px 10px 2px 5px; color: #ffe8a3; font-weight: 900; font-size: 16px;
+    box-shadow: inset 0 1px 0 rgba(255,235,175,0.25);
   }
-  .grain-box img { width: 20px; height: 20px; object-fit: contain; display: block; }
-  .btn-skip {
-    pointer-events: auto;
-    background: #2b1a10; color: #f6e7c5;
-    border: 2px solid #d4a657; border-radius: 999px;
-    padding: 3px 10px; font-size: 11px; font-weight: 800; cursor: pointer;
-    box-shadow: 0 2px 0 #140b06;
+  .grain-pill img { width: 26px; height: 20px; object-fit: contain; display: block; }
+  .stage-center {
+    display: flex; flex-direction: column; align-items: center; gap: 1px;
   }
-  .btn-skip:hover { background: #a8281c; }
+  .stage-badge {
+    background: linear-gradient(180deg, #a62b1f 0%, #781910 100%);
+    color: #fff3d1; border: 1.5px solid #d4a657; border-radius: 6px;
+    padding: 1px 11px; font-size: 11.5px; font-weight: 900; letter-spacing: 1px;
+  }
+  .timer-txt { font-size: 11px; font-weight: 800; color: #d8c39e; letter-spacing: 0.5px; }
+  .hud-actions { display: flex; align-items: center; gap: 5px; }
+  .hud-mini-btn {
+    background: #2e1f15; color: #f4e2bc; border: 1.5px solid #8a683f;
+    border-radius: 7px; padding: 3px 7px; font-size: 11px; font-weight: 800; cursor: pointer;
+  }
+  .hud-mini-btn:hover { background: #9c271c; border-color: #ffe07c; }
 
-  .hp-wrap {
-    margin-top: 6px; display: flex; align-items: center; gap: 6px;
+  /* 蓝红双色主城血条（中间嵌真实 clash.webp） */
+  .hp-bar-row {
+    display: flex; align-items: center; gap: 5px; position: relative;
   }
-  .hp-tag {
-    min-width: 34px; text-align: center; font-size: 12px; font-weight: 900;
-    border-radius: 6px; padding: 1px 5px; border: 2px solid #24150c;
-    box-shadow: 1.5px 1.5px 0 #24150c;
+  .hp-badge {
+    min-width: 30px; text-align: center; font-size: 12px; font-weight: 900;
+    border-radius: 5px; padding: 1px 4px; border: 1.5px solid #1a0f08;
   }
-  .hp-tag.ally { background: #2d8fd8; color: #fff; }
-  .hp-tag.enemy { background: #cf2f24; color: #fff; }
-  .hp-bar-bg {
-    flex: 1; height: 12px; background: #23140b; border: 2px solid #24150c;
-    border-radius: 999px; overflow: hidden; display: flex;
-    box-shadow: inset 0 2px 4px rgba(0,0,0,0.6);
+  .hp-badge.ally { background: #3693c9; color: #fff; }
+  .hp-badge.enemy { background: #cc3a2f; color: #fff; }
+  .hp-track {
+    flex: 1; height: 11px; background: #180f0a; border: 1.5px solid #3e2a1b;
+    border-radius: 999px; overflow: hidden; display: flex; position: relative;
   }
-  .hp-ally-fill { background: linear-gradient(90deg, #2781c7, #66c7ff); transition: width 0.25s; }
-  .hp-enemy-fill { background: linear-gradient(90deg, #ff6c57, #c42218); transition: width 0.25s; }
+  .hp-fill-ally { background: linear-gradient(90deg, #277eb2, #5bc0f8); transition: width 0.25s; }
+  .hp-fill-enemy { background: linear-gradient(90deg, #e85d4d, #b8251c); transition: width 0.25s; }
+  .hp-clash-icon {
+    position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+    width: 22px; height: 22px; object-fit: contain; pointer-events: none;
+    filter: drop-shadow(0 1px 2px rgba(0,0,0,0.8));
+  }
 
-  /* 顶部切换敌方地图卷轴按钮 */
+  /* 顶部真实「6 槽位将领阵位面板」（对齐 final_step_88.png，将领在此提供羁绊/全军光环，不下场单挑！） */
+  #generals-tray {
+    position: absolute; top: 10.6%; left: 3%; right: 3%; z-index: 22;
+    background: rgba(34, 23, 15, 0.96);
+    border: 2px solid #967247; border-radius: 12px;
+    padding: 7px 8px 8px;
+    box-shadow: 0 10px 26px rgba(0,0,0,0.68);
+    display: none;
+    animation: trayDrop 0.22s ease-out;
+  }
+  #generals-tray.open { display: block; }
+  .tray-head {
+    display: flex; align-items: center; justify-content: space-between; margin-bottom: 6px;
+  }
+  .tray-tabs { display: flex; gap: 6px; }
+  .tray-tab {
+    background: #2b1d13; color: #f2dfb8; border: 1.5px solid #8a683f;
+    border-radius: 6px; padding: 2px 9px; font-size: 11px; font-weight: 800;
+  }
+  .tray-tab.active { background: #a62b1f; border-color: #ffe07c; color: #fff6dc; }
+  .tray-close {
+    background: #3a2618; color: #f0d7a6; border: 1px solid #8a683f;
+    border-radius: 6px; padding: 2px 7px; font-size: 11px; font-weight: 800; cursor: pointer;
+  }
+  .tray-slots {
+    display: grid; grid-template-columns: repeat(6, 1fr); gap: 5px;
+  }
+  .gen-slot {
+    aspect-ratio: 3 / 3.8; border-radius: 7px;
+    background: #24170f; border: 1.5px dashed #6b4f33;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    overflow: hidden; position: relative;
+  }
+  .gen-slot.filled { border-style: solid; border-color: #e6ba63; background: #3b2617; }
+  .gen-slot img { width: 100%; height: 74%; object-fit: cover; display: block; }
+  .gen-slot .gn {
+    width: 100%; text-align: center; font-size: 10px; font-weight: 900;
+    background: #f4e2b8; color: #24150c; line-height: 1.35;
+  }
+  .gen-slot .plus { color: #7e5d3b; font-size: 16px; font-weight: 900; }
+
+  /* 待点将三英招募条（仅第 4 幕在将领面板底部出现，点选入驻 6 槽位！） */
+  .recruit-row {
+    margin-top: 7px; padding-top: 7px; border-top: 1px solid #4c3522;
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px;
+  }
+  .recruit-btn {
+    background: linear-gradient(180deg, #fff5dc, #e7cca0);
+    border: 2px solid #ffd44d; border-radius: 9px; padding: 5px 4px;
+    display: flex; flex-direction: column; align-items: center; gap: 2px;
+    cursor: pointer; box-shadow: 0 0 12px rgba(255,212,77,0.6), 0 2.5px 0 #24150c;
+    animation: cardReady 1s infinite;
+  }
+  .recruit-btn.done {
+    opacity: 0.42; filter: grayscale(0.75); animation: none; cursor: default;
+    border-color: #6b4f33; box-shadow: none;
+  }
+  .recruit-btn img { width: 42px; height: 42px; border-radius: 7px; border: 2px solid #24150c; object-fit: cover; }
+  .recruit-btn .rn { font-size: 12.5px; font-weight: 900; color: #24150c; }
+  .recruit-btn .rs { font-size: 9.5px; font-weight: 800; color: #a8281c; }
+
+  /* 地图切换按钮（我方视角在棋盘顶部居中，敌方视角在底部居中，1:1 对齐原版！） */
   #btn-switch-map {
-    position: absolute; top: 13.2%; left: 50%; transform: translateX(-50%);
-    z-index: 16; pointer-events: auto;
-    background: #fff3d6; color: #2b180b;
-    border: 2.5px solid #24150c; border-radius: 9px;
-    padding: 4px 16px; font-size: 12.5px; font-weight: 900; cursor: pointer;
-    box-shadow: 2.5px 3px 0 #24150c;
-    transition: transform 0.12s, background 0.15s;
+    position: absolute; top: 11.4%; left: 50%; transform: translateX(-50%);
+    z-index: 17; pointer-events: auto;
+    background: rgba(34, 24, 16, 0.92); color: #f6e7c5;
+    border: 1.5px solid #9c794c; border-radius: 8px;
+    padding: 4px 16px; font-size: 12px; font-weight: 800; cursor: pointer;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.45);
   }
+  #btn-switch-map.enemy-pos { top: auto; bottom: 2.8%; }
   #btn-switch-map.highlight {
-    background: linear-gradient(180deg, #ffe26a, #f2a922);
-    color: #24150c; border-color: #24150c;
-    box-shadow: 0 0 20px rgba(255, 224, 102, 0.95), 3px 3px 0 #24150c;
-    animation: pulseBounce 0.95s infinite;
-  }
-  #btn-switch-map:active { transform: translateX(-50%) scale(0.94); }
-
-  /* 风格 3：PvZ 2 破框大立绘喜剧吐槽气泡（左侧我方 / 右侧敌方对呛，绝不挡棋盘） */
-  #shout-bar {
-    position: absolute; top: 18.2%; left: 50%; transform: translateX(-50%);
-    width: 94%; z-index: 20; pointer-events: none;
-    display: flex; align-items: flex-end; gap: 10px;
-    transition: opacity 0.2s, transform 0.28s cubic-bezier(.22,1.25,.36,1);
-  }
-  #shout-bar.enemy { flex-direction: row-reverse; }
-  #shout-bar.pop { animation: shoutPop 0.36s cubic-bezier(.22,1.25,.36,1); }
-  #shout-bar.hidden { opacity: 0; pointer-events: none; transform: translateX(-50%) translateY(-12px); }
-  .shout-face {
-    position: relative; width: 82px; height: 82px; border-radius: 16px; flex-shrink: 0;
-    border: 3px solid #24150c; background: #d6a979;
-    margin: -24px 0 -4px -4px;
-    box-shadow: 3.5px 4px 0 #24150c, 0 8px 18px rgba(0,0,0,0.45);
-    transform: rotate(-3deg);
-    animation: bustBob 2.2s ease-in-out infinite;
-  }
-  #shout-bar.enemy .shout-face {
-    border-color: #ff4b3a; margin: -24px -4px -4px 0;
-    transform: rotate(3deg);
-    box-shadow: -3.5px 4px 0 #5b110c, 0 8px 18px rgba(0,0,0,0.55);
-  }
-  #shout-bar.rage .shout-face { animation: bustRage 0.38s ease-in-out 2; }
-  .shout-face img { width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 13px; }
-  .shout-mood {
-    position: absolute; top: -10px; right: -10px;
-    background: #d92b1e; color: #fff7d6;
-    border: 2.5px solid #24150c; border-radius: 9px;
-    padding: 1px 6px; font-size: 12px; font-weight: 900;
-    box-shadow: 2px 2px 0 #24150c;
-    transform: rotate(10deg);
-  }
-  #shout-bar.enemy .shout-mood { right: auto; left: -10px; background: #ffd43b; color: #24150c; transform: rotate(-10deg); }
-  .shout-body {
-    position: relative; flex: 1; min-width: 0;
-    background: #fff7e2; border: 2.5px solid #24150c; border-radius: 15px;
-    box-shadow: 3px 4px 0 #24150c, 0 8px 18px rgba(0,0,0,0.36);
-    padding: 7px 10px;
-  }
-  .shout-body::before {
-    content: ""; position: absolute; left: -9px; bottom: 14px;
-    width: 14px; height: 14px; background: #fff7e2;
-    border-left: 2.5px solid #24150c; border-bottom: 2.5px solid #24150c;
-    transform: rotate(45deg);
-  }
-  #shout-bar.enemy .shout-body {
-    background: #281414; border-color: #e64132; color: #fff0d6;
-    box-shadow: -3px 4px 0 #5b110c, 0 8px 18px rgba(0,0,0,0.5);
-  }
-  #shout-bar.enemy .shout-body::before {
-    left: auto; right: -9px; background: #281414;
-    border-left: none; border-bottom: none;
-    border-right: 2.5px solid #e64132; border-top: 2.5px solid #e64132;
-  }
-  .shout-head { display: flex; align-items: center; gap: 6px; margin-bottom: 2px; }
-  .shout-name { font-size: 13.5px; font-weight: 900; color: #24150c; }
-  #shout-bar.enemy .shout-name { color: #ff6e5a; }
-  .shout-step {
-    font-size: 10px; font-weight: 900; padding: 1px 6px; border-radius: 5px;
-    background: #a8281c; color: #fff6dc; border: 1.5px solid #24150c;
-  }
-  .shout-text { font-size: 12px; font-weight: 800; line-height: 1.34; color: #362011; }
-  #shout-bar.enemy .shout-text { color: #fcecd2; }
-  .shout-text em { font-style: normal; color: #b82317; font-weight: 900; }
-  #shout-bar.enemy .shout-text em { color: #ffe066; }
-  @keyframes bustBob {
-    0%, 100% { transform: rotate(-3deg) translateY(0); }
-    50% { transform: rotate(-1deg) translateY(-3px); }
-  }
-  @keyframes bustRage {
-    0%, 100% { transform: rotate(-3deg) scale(1); }
-    25% { transform: rotate(-8deg) scale(1.07); }
-    75% { transform: rotate(4deg) scale(1.07); }
+    background: linear-gradient(180deg, #ffe266, #eba01e);
+    color: #24150c; border: 2.5px solid #24150c; font-weight: 900;
+    box-shadow: 0 0 20px rgba(255,224,102,0.95), 0 3px 0 #24150c;
+    animation: pulseBounce 0.9s infinite;
   }
 
-  /* 底部纸艺手牌栏（风格 2：羊皮纸折纸牌 + 真实素材 + 零 Emoji） */
+  /* 全新原生风格对话框：底部紧贴式极简单行羊皮纸军令签（100% 不挡 7x8 棋盘！） */
+  #order-strip {
+    position: absolute; bottom: 15.8%; left: 50%; transform: translateX(-50%);
+    width: 94%; z-index: 19; pointer-events: none;
+    background: linear-gradient(180deg, #fbf0d5 0%, #ead3a4 100%);
+    border: 2.5px solid #2c1a0e; border-radius: 11px;
+    box-shadow: 0 3px 0 #2c1a0e, 0 6px 16px rgba(0,0,0,0.42);
+    padding: 6px 9px; display: flex; align-items: center; gap: 8px;
+  }
+  #order-strip.enemy-view { bottom: 10.2%; }
+  #order-strip.alert {
+    background: linear-gradient(180deg, #331a18 0%, #22100f 100%);
+    border-color: #d93b2c; color: #fff0d6;
+  }
+  .order-seal {
+    width: 34px; height: 34px; border-radius: 7px; flex-shrink: 0;
+    border: 2px solid #2c1a0e; overflow: hidden; background: #d6a979;
+  }
+  .order-seal img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .order-tag {
+    flex-shrink: 0; background: #a8281c; color: #fff6dc;
+    font-size: 10.5px; font-weight: 900; padding: 2px 6px; border-radius: 5px;
+    border: 1.5px solid #2c1a0e;
+  }
+  .order-txt {
+    flex: 1; font-size: 12px; font-weight: 800; line-height: 1.32; color: #2b180b;
+  }
+  #order-strip.alert .order-txt { color: #fcecd2; }
+  .order-txt em { font-style: normal; color: #b82317; font-weight: 900; }
+  #order-strip.alert .order-txt em { color: #ffe066; }
+
+  /* 底部真实 5 列功能栏（完全对齐 final_step_70.png：刷新10 | 土块 | 稻田 | 枪兵营 | 将领0/6） */
   .hand-dock {
-    position: absolute; bottom: 0; left: 0; right: 0; height: 16.5%;
-    background: linear-gradient(180deg, #27180f 0%, #160d08 100%);
-    border-top: 3px solid #3c2514;
-    display: flex; align-items: center; justify-content: center; gap: 10px;
-    padding: 8px 12px 10px; z-index: 16;
+    position: absolute; bottom: 0; left: 0; right: 0; height: 14.8%;
+    background: linear-gradient(180deg, #21150d 0%, #140c07 100%);
+    border-top: 2.5px solid #3e2817;
+    display: grid; grid-template-columns: 0.78fr 1fr 1fr 1fr 0.85fr; gap: 6px;
+    align-items: center; padding: 6px 8px 8px; z-index: 18;
   }
-  .hand-card {
-    position: relative; width: 29%; height: 92%;
-    background: linear-gradient(180deg, #fff6e0 0%, #ecd2a2 100%);
-    border: 2.5px solid #24150c; border-radius: 11px;
-    box-shadow: 0 4px 0 #24150c, inset 0 1px 0 rgba(255,255,255,0.7);
+  .hand-dock.hide-in-enemy { display: none; }
+  .side-slot {
+    height: 92%; border-radius: 9px;
+    background: linear-gradient(180deg, #342216, #21150d);
+    border: 2px solid #7d5d38; color: #f5e2ba;
     display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
-    cursor: grab; touch-action: none;
-    transition: transform 0.14s cubic-bezier(.22,1.25,.36,1), box-shadow 0.15s, opacity 0.2s;
+    cursor: pointer; font-weight: 900; font-size: 11.5px;
+    box-shadow: 0 3px 0 #120a05;
   }
-  /* 折纸右上角卷边 */
-  .hand-card::after {
-    content: ""; position: absolute; top: -1px; right: -1px;
-    width: 14px; height: 14px;
-    background: linear-gradient(225deg, #24150c 46%, #d9b882 50%, #fff6e0 100%);
-    border-bottom-left-radius: 4px;
-    pointer-events: none;
+  .side-slot.gen-btn {
+    background: linear-gradient(180deg, #8c231a, #5c130d);
+    border-color: #d4a44f; color: #fff2cc;
+  }
+  .side-slot.pulse {
+    border-color: #ffe066;
+    box-shadow: 0 0 18px rgba(255,218,77,0.95), 0 3px 0 #120a05;
+    animation: cardReady 0.95s infinite;
+  }
+  .side-slot .sub { font-size: 10px; color: #ffd875; font-weight: 800; }
+
+  .hand-card {
+    position: relative; height: 94%;
+    background: linear-gradient(180deg, #efe0be 0%, #d9be8d 100%);
+    border: 2.5px solid #24150c; border-radius: 9px;
+    box-shadow: 0 3.5px 0 #24150c;
+    display: flex; flex-direction: column; align-items: center; justify-content: space-between;
+    padding: 4px 3px 0; overflow: hidden; cursor: grab; touch-action: none;
+    transition: transform 0.14s, opacity 0.18s;
   }
   .hand-card.pulse {
-    border-color: #f5b922;
-    box-shadow: 0 0 18px rgba(255, 214, 72, 0.95), 0 4px 0 #24150c;
-    animation: cardReady 1.05s infinite;
+    border-color: #ffe066;
+    box-shadow: 0 0 16px rgba(255,216,77,0.95), 0 3.5px 0 #24150c;
+    animation: cardReady 1s infinite;
   }
-  .hand-card.selected {
-    transform: translateY(-9px) rotate(-2deg) scale(1.04);
-    box-shadow: 0 12px 20px rgba(0,0,0,0.45), 0 0 16px rgba(255,214,72,0.95);
-  }
-  .hand-card.dim { opacity: 0.42; filter: grayscale(0.35); }
+  .hand-card.selected { transform: translateY(-7px) rotate(-2deg); }
+  .hand-card.dim { opacity: 0.44; }
   .card-cost {
-    position: absolute; top: -7px; left: -7px; z-index: 2;
-    display: flex; align-items: center; gap: 2px;
-    background: #ffd44d; color: #24150c; border: 2px solid #24150c;
-    border-radius: 999px; font-size: 11px; font-weight: 900; padding: 0 6px 0 3px;
-    box-shadow: 1.5px 1.5px 0 #24150c;
+    position: absolute; top: 2px; left: 3px;
+    background: #24150c; color: #ffe066; border-radius: 5px;
+    font-size: 10px; font-weight: 900; padding: 0 4px;
   }
-  .card-cost img { width: 13px; height: 13px; object-fit: contain; }
-  .card-art {
-    width: 44px; height: 44px; object-fit: contain;
-    filter: drop-shadow(0 2px 0 rgba(36,21,12,0.45));
-    pointer-events: none;
+  .card-art { width: 42px; height: 42px; object-fit: contain; margin-top: 4px; pointer-events: none; }
+  .card-foot {
+    width: 100%; text-align: center; background: #ccb07c;
+    border-top: 1.5px solid #24150c; padding: 2px 0;
+    font-size: 11.5px; font-weight: 900; color: #24150c;
   }
-  .card-name { font-size: 13px; font-weight: 900; color: #24150c; line-height: 1.1; }
-  .card-sub { font-size: 10px; font-weight: 800; color: #7e4b1e; }
 
-  /* 拖拽折纸卡幽灵（带物理倾斜） */
+  /* 拖拽折纸卡幽灵 */
   #drag-ghost {
     position: fixed; z-index: 999; pointer-events: none; display: none;
-    width: 82px; padding: 6px 5px;
-    background: linear-gradient(180deg, #fff8e6, #eed5a6);
-    border: 2.5px solid #24150c; border-radius: 11px;
-    box-shadow: 4px 10px 22px rgba(0,0,0,0.52), 0 0 14px rgba(255,216,77,0.85);
-    display: none; flex-direction: column; align-items: center; gap: 2px;
-    transform-origin: center center;
+    width: 78px; padding: 5px;
+    background: linear-gradient(180deg, #fff6de, #e6cb99);
+    border: 2.5px solid #24150c; border-radius: 10px;
+    box-shadow: 4px 10px 22px rgba(0,0,0,0.5), 0 0 14px rgba(255,216,77,0.85);
+    flex-direction: column; align-items: center; gap: 2px;
   }
-  #drag-ghost img { width: 42px; height: 42px; object-fit: contain; }
-  #drag-ghost span { font-size: 12px; font-weight: 900; color: #24150c; }
+  #drag-ghost img { width: 40px; height: 40px; object-fit: contain; }
+  #drag-ghost span { font-size: 11.5px; font-weight: 900; color: #24150c; }
 
-  /* 第 4 幕：三英必杀合围触发按钮（悬浮于手牌栏上方，点击直接触发风格 4 斜切必杀！） */
-  #ult-dock {
-    position: absolute; bottom: 18%; left: 50%; transform: translateX(-50%);
-    width: 92%; z-index: 22; pointer-events: auto;
-    display: none;
-  }
-  .ult-btn {
-    width: 100%; border: 3px solid #24150c; border-radius: 14px;
-    background: linear-gradient(90deg, #8c1a13 0%, #cf2f21 50%, #8c1a13 100%);
-    box-shadow: 0 5px 0 #24150c, 0 0 26px rgba(255, 198, 56, 0.9);
-    padding: 9px 12px; cursor: pointer;
-    display: flex; align-items: center; justify-content: space-between; gap: 8px;
-    animation: ultPulse 0.9s infinite;
-  }
-  .ult-btn:active { transform: translateY(3px); }
-  .ult-faces { display: flex; align-items: center; }
-  .ult-faces img {
-    width: 40px; height: 40px; border-radius: 8px; object-fit: cover;
-    border: 2px solid #ffe07c; margin-left: -6px;
-    box-shadow: 1.5px 1.5px 0 #24150c;
-  }
-  .ult-faces img:first-child { margin-left: 0; }
-  .ult-copy { flex: 1; text-align: left; }
-  .ult-title { font-size: 16px; font-weight: 900; color: #fff6dc; text-shadow: 0 2px 0 #4f0e0a; }
-  .ult-sub { font-size: 11px; font-weight: 800; color: #ffe07c; }
-  .ult-go {
-    background: #ffe066; color: #24150c; border: 2px solid #24150c; border-radius: 8px;
-    padding: 5px 10px; font-size: 13px; font-weight: 900; box-shadow: 2px 2px 0 #24150c;
-  }
-
-  /* 风格 4：高能全屏斜切水墨 Cut-in 必杀层 */
+  /* 桃园羁绊 · 全屏斜切水墨 Cut-in（无英雄下场单挑，纯帅帐羁绊技爆发！） */
   #cutin-layer {
     position: absolute; inset: 0; z-index: 40; pointer-events: none;
     display: none; flex-direction: column; justify-content: center; gap: 8px;
-    background: radial-gradient(circle at 50% 50%, rgba(168,36,22,0.38), rgba(14,8,6,0.82));
+    background: radial-gradient(circle at 50% 50%, rgba(168,36,22,0.38), rgba(14,8,6,0.84));
     overflow: hidden;
   }
   #cutin-layer.active { display: flex; }
   .cutin-strip {
     display: flex; align-items: center; gap: 12px;
     padding: 8px 22px; margin: 0 -24px;
-    border-top: 3.5px solid #24150c; border-bottom: 3.5px solid #24150c;
-    box-shadow: 0 8px 22px rgba(0,0,0,0.55);
+    border-top: 3px solid #24150c; border-bottom: 3px solid #24150c;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.55);
   }
-  .cutin-strip.s1 {
-    background: linear-gradient(90deg, #24150c, #a8281c 35%, #d94626 100%);
-    animation: slideL 0.28s cubic-bezier(.16,1,.3,1) both;
-  }
-  .cutin-strip.s2 {
-    background: linear-gradient(90deg, #1b4d2e 0%, #2e7d47 65%, #24150c 100%);
-    flex-direction: row-reverse; text-align: right;
-    animation: slideR 0.28s cubic-bezier(.16,1,.3,1) 0.12s both;
-  }
-  .cutin-strip.s3 {
-    background: linear-gradient(90deg, #24150c, #b57b16 35%, #f0b832 100%);
-    animation: slideL 0.28s cubic-bezier(.16,1,.3,1) 0.24s both;
-  }
-  .cutin-strip img {
-    width: 68px; height: 68px; border-radius: 10px; object-fit: cover;
-    border: 3px solid #fff3c4; box-shadow: 3px 3px 0 #24150c;
-    transform: skewX(10deg);
-  }
+  .cutin-strip.s1 { background: linear-gradient(90deg, #24150c, #a8281c 35%, #d94626 100%); animation: slideL 0.28s cubic-bezier(.16,1,.3,1) both; }
+  .cutin-strip.s2 { background: linear-gradient(90deg, #1b4d2e 0%, #2e7d47 65%, #24150c 100%); flex-direction: row-reverse; text-align: right; animation: slideR 0.28s cubic-bezier(.16,1,.3,1) 0.12s both; }
+  .cutin-strip.s3 { background: linear-gradient(90deg, #24150c, #b57b16 35%, #f0b832 100%); animation: slideL 0.28s cubic-bezier(.16,1,.3,1) 0.24s both; }
+  .cutin-strip img { width: 64px; height: 64px; border-radius: 10px; object-fit: cover; border: 3px solid #fff3c4; box-shadow: 3px 3px 0 #24150c; transform: skewX(10deg); }
   .cutin-words { transform: skewX(10deg); }
-  .cutin-hero { font-size: 18px; font-weight: 900; color: #fff6dc; text-shadow: 2px 2px 0 #24150c; }
-  .cutin-line { font-size: 12px; font-weight: 800; color: #ffe699; margin-top: 2px; }
+  .cutin-hero { font-size: 17px; font-weight: 900; color: #fff6dc; text-shadow: 2px 2px 0 #24150c; }
+  .cutin-line { font-size: 11.5px; font-weight: 800; color: #ffe699; margin-top: 2px; }
   .cutin-seal {
     align-self: center; margin-top: 4px;
     background: linear-gradient(180deg, #ffe266, #eba01e);
-    color: #24150c; border: 3.5px solid #24150c; border-radius: 10px;
-    padding: 6px 20px; font-size: 24px; font-weight: 900; letter-spacing: 3px;
-    box-shadow: 5px 5px 0 #24150c, 0 0 28px rgba(255,216,77,0.95);
+    color: #24150c; border: 3px solid #24150c; border-radius: 10px;
+    padding: 6px 18px; font-size: 21px; font-weight: 900; letter-spacing: 2px;
+    box-shadow: 5px 5px 0 #24150c, 0 0 26px rgba(255,216,77,0.95);
     animation: stampSlam 0.34s cubic-bezier(.22,1.25,.36,1) 0.36s both;
   }
 
-  /* 结算层（使用原版 victory-banner.webp 战旗） */
+  /* 结算层 */
   #finale-layer {
     position: absolute; inset: 0; z-index: 45; display: none;
-    background: rgba(14,9,6,0.72);
-    align-items: center; justify-content: center; padding: 16px;
+    background: rgba(14,9,6,0.74); align-items: center; justify-content: center; padding: 16px;
   }
   #finale-layer.active { display: flex; }
   .finale-card {
-    width: 94%; background: linear-gradient(180deg, #fff5dc, #ebd2a2);
+    width: 92%; background: linear-gradient(180deg, #fff5dc, #ebd2a2);
     border: 3px solid #24150c; border-radius: 16px; padding: 16px; text-align: center;
     box-shadow: 0 7px 0 #24150c, 0 18px 40px rgba(0,0,0,0.7);
-    animation: cardPop 0.32s cubic-bezier(.22,1.25,.36,1);
+    animation: cardPop 0.3s cubic-bezier(.22,1.25,.36,1);
   }
-  .finale-banner { width: 88%; max-width: 280px; margin: -36px auto 6px; display: block; filter: drop-shadow(0 5px 8px rgba(0,0,0,0.45)); }
+  .finale-banner { width: 86%; max-width: 270px; margin: -34px auto 6px; display: block; filter: drop-shadow(0 5px 8px rgba(0,0,0,0.45)); }
   .finale-faces { display: flex; justify-content: center; gap: 10px; margin: 8px 0 10px; }
-  .finale-faces img { width: 58px; height: 58px; border-radius: 10px; border: 2.5px solid #24150c; box-shadow: 2px 2px 0 #24150c; object-fit: cover; }
-  .finale-title { font-size: 24px; font-weight: 900; color: #a8281c; }
-  .finale-desc { margin-top: 6px; font-size: 13px; font-weight: 800; line-height: 1.55; color: #362011; }
+  .finale-faces img { width: 54px; height: 54px; border-radius: 9px; border: 2.5px solid #24150c; box-shadow: 2px 2px 0 #24150c; object-fit: cover; }
+  .finale-title { font-size: 22px; font-weight: 900; color: #a8281c; }
+  .finale-desc { margin-top: 6px; font-size: 12.5px; font-weight: 800; line-height: 1.55; color: #362011; }
   .finale-btn {
-    margin-top: 14px; width: 100%;
+    margin-top: 13px; width: 100%;
     background: linear-gradient(180deg, #ffe066, #e59c1d);
     color: #24150c; border: 2.5px solid #24150c; border-radius: 10px; padding: 10px;
-    font-size: 15px; font-weight: 900; cursor: pointer; box-shadow: 0 4px 0 #24150c;
+    font-size: 14.5px; font-weight: 900; cursor: pointer; box-shadow: 0 4px 0 #24150c;
   }
-  .finale-btn:active { transform: translateY(2px); }
 
-  /* 闪白层 */
   #flash { position: absolute; inset: 0; background: #fff8df; opacity: 0; pointer-events: none; z-index: 50; transition: opacity 0.2s; }
 
-  /* 左上角隔离调试面板 */
-  #dbg-dock {
-    position: fixed; top: 8px; left: 8px; z-index: 9999;
-    display: flex; flex-direction: column; gap: 6px;
-  }
+  /* 隔离调试条 */
+  #dbg-dock { position: fixed; top: 8px; left: 8px; z-index: 9999; display: flex; flex-direction: column; gap: 6px; }
   #dbg-toggle {
     background: rgba(24,15,10,0.92); color: #ffe07c; border: 1.5px solid #d4a44f;
     border-radius: 8px; padding: 5px 9px; font-size: 11px; font-weight: 800; cursor: pointer;
@@ -367,171 +335,154 @@
   }
   .dbg-btn:hover { background: #a8281c; }
 
-  @keyframes shoutPop {
-    0% { opacity: 0; transform: translateX(-50%) translateY(-14px) scale(0.92); }
-    100% { opacity: 1; transform: translateX(-50%) translateY(0) scale(1); }
-  }
-  @keyframes pulseBounce {
-    0%, 100% { transform: translateX(-50%) scale(1); }
-    50% { transform: translateX(-50%) scale(1.045); }
-  }
-  @keyframes ultPulse {
-    0%, 100% { transform: scale(1); }
-    50% { transform: scale(1.035); }
-  }
-  @keyframes cardPop {
-    0% { opacity: 0; transform: translateY(16px) scale(0.92); }
-    100% { opacity: 1; transform: translateY(0) scale(1); }
-  }
-  @keyframes cardReady {
-    0%, 100% { transform: translateY(0); }
-    50% { transform: translateY(-4px); }
-  }
-  @keyframes slideL {
-    0% { transform: translateX(-110%) skewX(-10deg); opacity: 0; }
-    100% { transform: translateX(0) skewX(-10deg); opacity: 1; }
-  }
-  @keyframes slideR {
-    0% { transform: translateX(110%) skewX(-10deg); opacity: 0; }
-    100% { transform: translateX(0) skewX(-10deg); opacity: 1; }
-  }
-  @keyframes stampSlam {
-    0% { transform: scale(2.3) rotate(-14deg); opacity: 0; }
-    72% { transform: scale(0.94) rotate(-3deg); opacity: 1; }
-    100% { transform: scale(1) rotate(-5deg); opacity: 1; }
-  }
-  @keyframes screenShake {
-    0%, 100% { transform: translate(0, 0); }
-    20% { transform: translate(-6px, 4px); }
-    40% { transform: translate(6px, -4px); }
-    60% { transform: translate(-4px, -3px); }
-    80% { transform: translate(4px, 3px); }
-  }
+  @keyframes trayDrop { 0% { opacity: 0; transform: translateY(-8px); } 100% { opacity: 1; transform: translateY(0); } }
+  @keyframes pulseBounce { 0%, 100% { transform: translateX(-50%) scale(1); } 50% { transform: translateX(-50%) scale(1.045); } }
+  @keyframes cardReady { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
+  @keyframes cardPop { 0% { opacity: 0; transform: translateY(16px) scale(0.92); } 100% { opacity: 1; transform: translateY(0) scale(1); } }
+  @keyframes slideL { 0% { transform: translateX(-110%) skewX(-10deg); opacity: 0; } 100% { transform: translateX(0) skewX(-10deg); opacity: 1; } }
+  @keyframes slideR { 0% { transform: translateX(110%) skewX(-10deg); opacity: 0; } 100% { transform: translateX(0) skewX(-10deg); opacity: 1; } }
+  @keyframes stampSlam { 0% { transform: scale(2.2) rotate(-14deg); opacity: 0; } 72% { transform: scale(0.94) rotate(-3deg); opacity: 1; } 100% { transform: scale(1) rotate(-5deg); opacity: 1; } }
+  @keyframes screenShake { 0%,100% { transform: translate(0,0); } 25% { transform: translate(-5px,3px); } 50% { transform: translate(5px,-3px); } 75% { transform: translate(-3px,-2px); } }
 </style>
 </head>
 <body>
 <div id="stage">
   <canvas id="game"></canvas>
 
-  <!-- 顶部 HUD -->
+  <!-- 顶部真实《屯田战》HUD -->
   <div class="hud-top">
-    <div class="hud-row1">
-      <div class="stage-pill" id="stage-pill">序章 · 虎牢关 · 三英战吕布</div>
-    </div>
-    <div class="hud-row2">
-      <div class="grain-box">
-        <img src="tutorial-art/grain-coin.webp" alt="粮">
-        <span id="grain-val">420</span>
+    <div class="hud-r1">
+      <div class="grain-pill">
+        <img src="tutorial-art/granary-sack.webp" alt="粮">
+        <span id="grain-val">260</span>
       </div>
-      <button class="btn-skip" id="btn-skip">跳过序章</button>
-    </div>
-    <div class="hp-wrap">
-      <div class="hp-tag ally" id="hp-ally-txt">100</div>
-      <div class="hp-bar-bg">
-        <div class="hp-ally-fill" id="hp-ally-bar" style="width:50%"></div>
-        <div class="hp-enemy-fill" id="hp-enemy-bar" style="width:50%"></div>
+      <div class="stage-center">
+        <div class="stage-badge" id="stage-pill">序章 · 虎牢关</div>
+        <div class="timer-txt" id="timer-txt">00:00</div>
       </div>
-      <div class="hp-tag enemy" id="hp-enemy-txt">100</div>
+      <div class="hud-actions">
+        <button class="hud-mini-btn" id="btn-speed">1×</button>
+        <button class="hud-mini-btn" id="btn-skip">跳过</button>
+      </div>
+    </div>
+    <div class="hp-bar-row">
+      <div class="hp-badge ally" id="hp-ally-txt">100</div>
+      <div class="hp-track">
+        <div class="hp-fill-ally" id="hp-ally-bar" style="width:50%"></div>
+        <div class="hp-fill-enemy" id="hp-enemy-bar" style="width:50%"></div>
+      </div>
+      <img class="hp-clash-icon" src="tutorial-art/clash.webp" alt="">
+      <div class="hp-badge enemy" id="hp-enemy-txt">100</div>
     </div>
   </div>
 
-  <!-- 真实《屯田战》顶部敌我地图切换卷轴 -->
+  <!-- 顶部真实「6 槽位将领阵位面板」（无英雄下场单挑，靠将领位提供全军技能与桃园羁绊！） -->
+  <div id="generals-tray">
+    <div class="tray-head">
+      <div class="tray-tabs">
+        <span class="tray-tab active">技能</span>
+        <span class="tray-tab" id="bond-tab">羁绊 (0/3)</span>
+      </div>
+      <button class="tray-close" id="btn-close-tray">收起</button>
+    </div>
+    <div class="tray-slots" id="tray-slots"></div>
+    <div class="recruit-row" id="recruit-row" style="display:none;">
+      <button class="recruit-btn" data-hero="zhangfei">
+        <img src="tutorial-art/zhangfei.webp" alt="张飞">
+        <span class="rn">张飞</span>
+        <span class="rs">全军攻速+35%</span>
+      </button>
+      <button class="recruit-btn" data-hero="guanyu">
+        <img src="tutorial-art/guanyu.webp" alt="关羽">
+        <span class="rn">关羽</span>
+        <span class="rs">刀枪破甲暴击</span>
+      </button>
+      <button class="recruit-btn" data-hero="liubei">
+        <img src="tutorial-art/liubei.webp" alt="刘备">
+        <span class="rn">刘备</span>
+        <span class="rs">激活桃园羁绊</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- 地图切换卷轴（我方在顶部，敌方在底部，1:1 对齐真实《屯田战》） -->
   <button id="btn-switch-map">^ 进入敌方地图</button>
 
-  <!-- 风格 3：破框大立绘喜剧吐槽气泡 -->
-  <div id="shout-bar" class="pop">
-    <div class="shout-face">
-      <img id="shout-img" src="tutorial-art/zhangfei.webp" alt="">
-      <span class="shout-mood" id="shout-mood">怒!</span>
-    </div>
-    <div class="shout-body">
-      <div class="shout-head">
-        <span class="shout-name" id="shout-name">张飞</span>
-        <span class="shout-step" id="shout-step">1/5 垦地屯粮</span>
-      </div>
-      <div class="shout-text" id="shout-text">大哥别喝茶了！俺独斗吕布五十合快饿晕了——快拖<em>【垦地】</em>再种<em>【良田】</em>！</div>
-    </div>
+  <!-- 原生极简底部羊皮纸军令签（贴紧手牌栏上方，100% 不遮挡 7x8 棋盘！） -->
+  <div id="order-strip">
+    <div class="order-seal"><img id="order-img" src="tutorial-art/zhangfei.webp" alt=""></div>
+    <span class="order-tag" id="order-tag">一·垦地</span>
+    <div class="order-txt" id="order-txt">西凉铁骑压境！拖<em>【土块】</em>开荒，再拍<em>【稻田】</em>囤粮！</div>
   </div>
 
-  <!-- 第 4 幕：三英合围必杀触发按钮 -->
-  <div id="ult-dock">
-    <button class="ult-btn" id="btn-trigger-ult">
-      <div class="ult-faces">
-        <img src="tutorial-art/zhangfei.webp" alt="张飞">
-        <img src="tutorial-art/guanyu.webp" alt="关羽">
-        <img src="tutorial-art/liubei.webp" alt="刘备">
-      </div>
-      <div class="ult-copy">
-        <div class="ult-title">刘备双剑压轴 · 三英合围!</div>
-        <div class="ult-sub">点击释放斜切必杀 · 震退吕布</div>
-      </div>
-      <div class="ult-go">破敌!</div>
+  <!-- 底部真实 5 列功能栏（刷新10 | 土块5 | 稻田50 | 枪兵营50 | 将领0/6） -->
+  <div class="hand-dock" id="hand-dock">
+    <button class="side-slot" id="btn-refresh">
+      <span>刷新</span>
+      <span class="sub">10粮</span>
+    </button>
+    <div class="hand-card" data-card="soil">
+      <span class="card-cost">5</span>
+      <img class="card-art" src="tutorial-art/ground-cultivated.webp" alt="土块">
+      <div class="card-foot">土块</div>
+    </div>
+    <div class="hand-card" data-card="farm">
+      <span class="card-cost">50</span>
+      <img class="card-art" src="tutorial-art/paddy-ripe.webp" alt="稻田">
+      <div class="card-foot">稻田</div>
+    </div>
+    <div class="hand-card" data-card="camp">
+      <span class="card-cost">50</span>
+      <img class="card-art" src="tutorial-art/camp-spear.webp" alt="枪兵营">
+      <div class="card-foot">枪兵营</div>
+    </div>
+    <button class="side-slot gen-btn" id="btn-generals">
+      <span>将领</span>
+      <span class="sub" id="gen-count">0/6</span>
     </button>
   </div>
 
-  <!-- 底部纸艺手牌栏（100% 真实素材，零 Emoji） -->
-  <div class="hand-dock" id="hand-dock">
-    <div class="hand-card" data-card="soil">
-      <span class="card-cost"><img src="tutorial-art/grain-coin.webp" alt="">0</span>
-      <img class="card-art" src="tutorial-art/ground-cultivated.webp" alt="垦地">
-      <div class="card-name">垦地</div>
-      <div class="card-sub">开荒肥土</div>
-    </div>
-    <div class="hand-card" data-card="farm">
-      <span class="card-cost"><img src="tutorial-art/grain-coin.webp" alt="">60</span>
-      <img class="card-art" src="tutorial-art/paddy-ripe.webp" alt="良田">
-      <div class="card-name">良田</div>
-      <div class="card-sub">速熟滚粮</div>
-    </div>
-    <div class="hand-card" data-card="camp">
-      <span class="card-cost"><img src="tutorial-art/grain-coin.webp" alt="">150</span>
-      <img class="card-art" src="tutorial-art/camp-spear.webp" alt="兵营">
-      <div class="card-name">兵营</div>
-      <div class="card-sub">征兵挡锋</div>
-    </div>
-  </div>
-
-  <!-- 风格 4：高能斜切水墨 Cut-in 层 -->
+  <!-- 桃园羁绊爆发 · 全屏斜切水墨 Cut-in（触发全营免费齐出！） -->
   <div id="cutin-layer">
     <div class="cutin-strip s1">
       <img src="tutorial-art/zhangfei.webp" alt="张飞">
       <div class="cutin-words">
-        <div class="cutin-hero">燕人张翼德 · 丈八蛇矛</div>
-        <div class="cutin-line">「五十合打不垮你，俺兄弟一块上！」</div>
+        <div class="cutin-hero">张飞入阵 · 燕人咆哮</div>
+        <div class="cutin-line">全军枪兵攻速暴涨，正面顶住西凉铁骑！</div>
       </div>
     </div>
     <div class="cutin-strip s2">
       <img src="tutorial-art/guanyu.webp" alt="关羽">
       <div class="cutin-words">
-        <div class="cutin-hero">武圣关云长 · 青龙偃月</div>
-        <div class="cutin-line">「三弟让开，看某劈开他的方天画戟！」</div>
+        <div class="cutin-hero">关羽入阵 · 青龙破甲</div>
+        <div class="cutin-line">全军附加破甲斩击，撕开敌阵防线！</div>
       </div>
     </div>
     <div class="cutin-strip s3">
       <img src="tutorial-art/liubei.webp" alt="刘备">
       <div class="cutin-words">
-        <div class="cutin-hero">昭烈刘玄德 · 雌雄双股剑</div>
-        <div class="cutin-line">「双剑架戟！三英齐心，破阵！」</div>
+        <div class="cutin-hero">刘备入阵 · 桃园结义</div>
+        <div class="cutin-line">三英羁绊齐聚！全营免费齐出，全军反攻！</div>
       </div>
     </div>
-    <div class="cutin-seal">三英战吕布 · 破！</div>
+    <div class="cutin-seal">桃园羁绊 · 全军齐出！</div>
   </div>
 
   <!-- 结算层 -->
   <div id="finale-layer">
     <div class="finale-card">
-      <img class="finale-banner" src="tutorial-art/victory-banner.webp" alt="胜利战旗">
+      <img class="finale-banner" src="tutorial-art/victory-banner.webp" alt="虎牢关大捷">
       <div class="finale-faces">
         <img src="tutorial-art/liubei.webp" alt="刘备">
         <img src="tutorial-art/guanyu.webp" alt="关羽">
         <img src="tutorial-art/zhangfei.webp" alt="张飞">
       </div>
-      <div class="finale-title">虎牢关破 · 新手演武完成！</div>
+      <div class="finale-title">虎牢关破 · 演武完成！</div>
       <div class="finale-desc">
-        已掌握《屯田战》全部核心机制：<br>
-        <strong>垦地种田滚粮 → 拍营挡锋 → 同级合兵升星 → 切敌图破门</strong>
+        已掌握《屯田战》真实核心循环：<br>
+        <strong>土块开荒 → 稻田滚粮 → 拍营出兵 → 合兵升星 → 将领羁绊 → 切图破门</strong>
       </div>
-      <button class="finale-btn" id="btn-replay">再战一次虎牢关</button>
+      <button class="finale-btn" id="btn-replay">再玩一遍序章</button>
     </div>
   </div>
 
@@ -541,7 +492,7 @@
 <!-- 拖拽折纸幽灵 -->
 <div id="drag-ghost">
   <img id="drag-ghost-img" src="tutorial-art/ground-cultivated.webp" alt="">
-  <span id="drag-ghost-txt">垦地</span>
+  <span id="drag-ghost-txt">土块</span>
 </div>
 
 <!-- 左上角隔离调试悬浮栏 -->
@@ -550,12 +501,12 @@
   <div id="dbg-panel" class="hide">
     <div id="dbg-stat" style="color:#ffd875;font-weight:800;line-height:1.35;">准备就绪</div>
     <div class="dbg-grid">
-      <button class="dbg-btn" data-jump="1">1.垦地种田</button>
-      <button class="dbg-btn" data-jump="2">2.关羽拍营</button>
+      <button class="dbg-btn" data-jump="1">1.土块稻田</button>
+      <button class="dbg-btn" data-jump="2">2.拍营挡锋</button>
       <button class="dbg-btn" data-jump="3">3.合兵升星</button>
-      <button class="dbg-btn" data-jump="4">4.三英必杀</button>
+      <button class="dbg-btn" data-jump="4">4.将领羁绊</button>
       <button class="dbg-btn" data-jump="5">5.切图破门</button>
-      <button class="dbg-btn" id="dbg-ult">⚡预览必杀</button>
+      <button class="dbg-btn" id="dbg-ult">⚡预览羁绊</button>
       <button class="dbg-btn" id="dbg-fin">结算大捷</button>
       <button class="dbg-btn" id="dbg-rst">从头重来</button>
     </div>
@@ -568,9 +519,7 @@
   const qs = new URLSearchParams(location.search);
   if (qs.get("debug") === "0") document.getElementById("dbg-dock").style.display = "none";
 
-  // =========================================================================
-  // 预加载全部真实《屯田战》素材与手绘立绘（总计 ~200 KB，秒开）
-  // =========================================================================
+  // 全部真实《屯田战》战场素材
   const ASSET_PATHS = {
     groundPlayer: "tutorial-art/ground-player.webp",
     groundEnemy:  "tutorial-art/ground-enemy.webp",
@@ -578,9 +527,10 @@
     paddy:        "tutorial-art/paddy-ripe.webp",
     campSpear:    "tutorial-art/camp-spear.webp",
     campArcher:   "tutorial-art/camp-archer.webp",
+    troopBlade:   "tutorial-art/troop-blade.webp",
+    troopSpear:   "tutorial-art/troop-spear.webp",
+    troopCav:     "tutorial-art/troop-cav.webp",
     clash:        "tutorial-art/clash.webp",
-    grainCoin:    "tutorial-art/grain-coin.webp",
-    star:         "tutorial-art/star-filled.webp",
     paperShu:     "tutorial-art/paper-shu.webp",
     paperQun:     "tutorial-art/paper-qun.webp",
     liubei:       "tutorial-art/liubei.webp",
@@ -590,39 +540,35 @@
   };
   const IMG = {};
   Object.entries(ASSET_PATHS).forEach(([k, src]) => {
-    const im = new Image();
-    im.src = src;
-    IMG[k] = im;
+    const im = new Image(); im.src = src; IMG[k] = im;
   });
+  const imgReady = (im) => !!(im && im.complete && im.naturalWidth > 0);
 
-  // 轻量 WebAudio 战鼓/折纸/合兵/斩击音效
+  // WebAudio 轻量音效
   let ac = null;
   function sfx(type) {
     try {
       ac = ac || new (window.AudioContext || window.webkitAudioContext)();
       if (ac.state === "suspended") ac.resume();
       const t = ac.currentTime;
-      const tone = (f0, f1, dur, wave = "triangle", gain = 0.14) => {
+      const tone = (f0, f1, dur, wave = "triangle", gain = 0.13) => {
         const o = ac.createOscillator(), g = ac.createGain();
         o.type = wave; o.frequency.setValueAtTime(f0, t);
         o.frequency.exponentialRampToValueAtTime(Math.max(30, f1), t + dur);
         g.gain.setValueAtTime(gain, t);
         g.gain.exponentialRampToValueAtTime(0.001, t + dur);
-        o.connect(g); g.connect(ac.destination);
-        o.start(t); o.stop(t + dur);
+        o.connect(g); g.connect(ac.destination); o.start(t); o.stop(t + dur);
       };
-      if (type === "place") tone(210, 420, 0.11, "triangle", 0.16);
-      else if (type === "harvest") { tone(520, 880, 0.14, "sine", 0.14); setTimeout(() => tone(780, 1240, 0.16, "sine", 0.12), 70); }
-      else if (type === "merge") { tone(330, 660, 0.18, "sawtooth", 0.12); setTimeout(() => tone(660, 1180, 0.24, "triangle", 0.15), 90); }
-      else if (type === "clash") tone(190, 72, 0.12, "square", 0.08);
-      else if (type === "ult") { tone(130, 42, 0.45, "sawtooth", 0.24); setTimeout(() => tone(520, 1040, 0.35, "triangle", 0.18), 110); }
-      else if (type === "flip") tone(380, 210, 0.16, "sine", 0.12);
+      if (type === "place") tone(210, 420, 0.1, "triangle", 0.15);
+      else if (type === "harvest") { tone(520, 880, 0.13, "sine", 0.13); setTimeout(() => tone(780, 1240, 0.15, "sine", 0.11), 65); }
+      else if (type === "merge") { tone(330, 660, 0.16, "sawtooth", 0.11); setTimeout(() => tone(660, 1180, 0.22, "triangle", 0.14), 85); }
+      else if (type === "clash") tone(190, 72, 0.1, "square", 0.07);
+      else if (type === "ult") { tone(130, 42, 0.42, "sawtooth", 0.22); setTimeout(() => tone(520, 1040, 0.34, "triangle", 0.16), 100); }
+      else if (type === "flip") tone(380, 210, 0.15, "sine", 0.11);
     } catch (_) {}
   }
 
-  // =========================================================================
-  // 画布与 7x8 真实《屯田战》棋盘布局
-  // =========================================================================
+  // 7x8 真实棋盘布局（上下紧贴真实 HUD 与底部军令签，绝无浪费或遮挡）
   const stage = document.getElementById("stage");
   const canvas = document.getElementById("game");
   const ctx = canvas.getContext("2d");
@@ -636,9 +582,9 @@
     canvas.width = Math.round(cw * dpr);
     canvas.height = Math.round(ch * dpr);
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    const padX = Math.round(cw * 0.045);
-    const topY = Math.round(ch * 0.275);
-    const botY = Math.round(ch * 0.822);
+    const padX = Math.round(cw * 0.032);
+    const topY = Math.round(ch * 0.165);
+    const botY = Math.round(ch * 0.775);
     cellW = (cw - padX * 2) / COLS;
     cellH = (botY - topY) / ROWS;
     gridX = padX;
@@ -658,57 +604,86 @@
   }
 
   // =========================================================================
-  // 核心状态（零弹窗直入战场 + 弹性打击 + 纸片战损）
+  // 核心状态（100% 纯兵海对推 + 将领 0/6 羁绊系统，绝无英雄棋盘单挑！）
   // =========================================================================
+  const HERO_INFO = {
+    zhangfei: { name: "张飞", img: ASSET_PATHS.zhangfei },
+    guanyu:   { name: "关羽", img: ASSET_PATHS.guanyu },
+    liubei:   { name: "刘备", img: ASSET_PATHS.liubei },
+  };
+
   const S = {
     act: 1,
     viewingEnemy: false,
     paused: false,
+    speed: 1,
     hitStop: 0,
-    grain: 420,
+    elapsed: 0,
+    grain: 260,
     hpAlly: 100,
     hpEnemy: 100,
     cells: {},      // "c,r" -> { type:'soil'|'farm'|'camp', lv, growth, spawnCd, pop }
-    units: [],      // { x,y, side, hp, maxHp, atk, spd, cd, boss, heroKey, name, lv, flash, recoil, hopPhase }
+    units: [],      // 纯兵种单位：side 1(枪兵/刀兵) vs side -1(吕布麾下西凉铁骑)
     enemyCamps: [],
-    floats: [],
-    rings: [],
-    beams: [],
-    scraps: [],     // 真实纸艺战损碎片 (paper-shu / paper-qun)
-    sparks: [],     // 真实交锋火花 (clash.webp)
+    enemyWaveCd: 1.2,
+    generals: [],   // 已入驻顶部 6 槽位将领栏的将领 key 列表 ['zhangfei', 'guanyu', 'liubei']
+    bondActive: false,
+    floats: [], rings: [], beams: [], scraps: [], sparks: [],
     highlightBox: null,
-    handGuide: null, // { fromX, fromY, toX, toY, mode:'card'|'cell', cardType, fromCell, toCell }
-    selectedCard: null,
-    draggingCard: null,
-    dragCampOrigin: null,
-    lastDragX: 0,
-    dragTilt: 0,
-    ultFired: false,
-    lvbuThreat: false,
-    t: 0,
-    finaleTimer: null,
+    handGuide: null,
+    selectedCard: null, draggingCard: null, dragCampOrigin: null,
+    lastDragX: 0, dragTilt: 0,
+    t: 0, finaleTimer: null,
   };
 
   // DOM 缓存
   const grainEl = document.getElementById("grain-val");
+  const timerEl = document.getElementById("timer-txt");
   const hpAllyTxt = document.getElementById("hp-ally-txt");
   const hpEnemyTxt = document.getElementById("hp-enemy-txt");
   const hpAllyBar = document.getElementById("hp-ally-bar");
   const hpEnemyBar = document.getElementById("hp-enemy-bar");
   const switchBtn = document.getElementById("btn-switch-map");
   const stagePill = document.getElementById("stage-pill");
-  const shoutBar = document.getElementById("shout-bar");
-  const shoutImg = document.getElementById("shout-img");
-  const shoutName = document.getElementById("shout-name");
-  const shoutStep = document.getElementById("shout-step");
-  const shoutText = document.getElementById("shout-text");
-  const ultDock = document.getElementById("ult-dock");
+  const orderStrip = document.getElementById("order-strip");
+  const orderImg = document.getElementById("order-img");
+  const orderTag = document.getElementById("order-tag");
+  const orderTxt = document.getElementById("order-txt");
+  const handDock = document.getElementById("hand-dock");
+  const genBtn = document.getElementById("btn-generals");
+  const genCountEl = document.getElementById("gen-count");
+  const genTray = document.getElementById("generals-tray");
+  const traySlots = document.getElementById("tray-slots");
+  const bondTab = document.getElementById("bond-tab");
+  const recruitRow = document.getElementById("recruit-row");
   const cutinLayer = document.getElementById("cutin-layer");
   const finaleLayer = document.getElementById("finale-layer");
   const flashEl = document.getElementById("flash");
   const dragGhost = document.getElementById("drag-ghost");
   const dragGhostImg = document.getElementById("drag-ghost-img");
   const dragGhostTxt = document.getElementById("drag-ghost-txt");
+
+  function renderGeneralsTray() {
+    genCountEl.textContent = `${S.generals.length}/6`;
+    bondTab.textContent = S.bondActive ? "桃园羁绊 · 已激活!" : `羁绊 (${S.generals.length}/3)`;
+    bondTab.classList.toggle("active", S.bondActive);
+    traySlots.innerHTML = "";
+    for (let i = 0; i < 6; i++) {
+      const key = S.generals[i];
+      const div = document.createElement("div");
+      div.className = "gen-slot" + (key ? " filled" : "");
+      if (key) {
+        div.innerHTML = `<img src="${HERO_INFO[key].img}" alt=""><div class="gn">${HERO_INFO[key].name}</div>`;
+      } else {
+        div.innerHTML = `<span class="plus">+</span>`;
+      }
+      traySlots.appendChild(div);
+    }
+    document.querySelectorAll(".recruit-btn").forEach(b => {
+      const h = b.dataset.hero;
+      b.classList.toggle("done", S.generals.includes(h));
+    });
+  }
 
   function updateHud() {
     grainEl.textContent = Math.round(S.grain);
@@ -717,55 +692,33 @@
     const tot = Math.max(1, S.hpAlly + S.hpEnemy);
     hpAllyBar.style.width = `${(S.hpAlly / tot) * 100}%`;
     hpEnemyBar.style.width = `${(S.hpEnemy / tot) * 100}%`;
-    switchBtn.textContent = S.viewingEnemy ? "v 返回我方战场" : "^ 进入敌方地图";
-    stagePill.textContent = S.viewingEnemy ? "敌营 · 虎牢关城门" : "序章 · 虎牢关 · 三英战吕布";
+    switchBtn.textContent = S.viewingEnemy ? "v 返回我方地图" : "^ 进入敌方地图";
+    switchBtn.classList.toggle("enemy-pos", S.viewingEnemy);
+    handDock.classList.toggle("hide-in-enemy", S.viewingEnemy);
+    orderStrip.classList.toggle("enemy-view", S.viewingEnemy);
+    stagePill.textContent = S.viewingEnemy ? "敌营 · 虎牢关" : "序章 · 虎牢关";
+    renderGeneralsTray();
     updateDbgStat();
   }
 
-  const shoutMood = document.getElementById("shout-mood");
-
-  function showShout(whoKey, name, stepLabel, html, isEnemy = false, mood = "燃!", rage = false) {
-    shoutImg.src = ASSET_PATHS[whoKey];
-    shoutName.textContent = name;
-    shoutStep.textContent = stepLabel;
-    shoutText.innerHTML = html;
-    if (shoutMood) shoutMood.textContent = mood;
-    shoutBar.classList.toggle("enemy", isEnemy);
-    shoutBar.classList.toggle("rage", rage);
-    shoutBar.classList.remove("hidden", "pop");
-    void shoutBar.offsetWidth;
-    shoutBar.classList.add("pop");
+  function setOrder(whoKey, tag, html, isAlert = false) {
+    orderImg.src = ASSET_PATHS[whoKey];
+    orderTag.textContent = tag;
+    orderTxt.innerHTML = html;
+    orderStrip.classList.toggle("alert", isAlert);
   }
 
-  function flashScreen(alpha = 0.82) {
-    flashEl.style.opacity = String(alpha);
-    setTimeout(() => { flashEl.style.opacity = "0"; }, 180);
-  }
-  function shakeStage() {
-    stage.classList.remove("shake");
-    void stage.offsetWidth;
-    stage.classList.add("shake");
-  }
-
-  function addFloat(x, y, text, col = "#ffe066", big = false) {
-    S.floats.push({ x, y, text, col, big, life: 1.05 });
-  }
-  function addRing(x, y, maxR, col = "#ffe066") {
-    S.rings.push({ x, y, r: 8, maxR, col, life: 1 });
-  }
-  function addSpark(x, y) {
-    S.sparks.push({ x, y, life: 0.34, rot: (Math.random() - 0.5) * 0.8 });
-  }
+  function flashScreen(a = 0.8) { flashEl.style.opacity = String(a); setTimeout(() => { flashEl.style.opacity = "0"; }, 180); }
+  function shakeStage() { stage.classList.remove("shake"); void stage.offsetWidth; stage.classList.add("shake"); }
+  function addFloat(x, y, text, col = "#ffe066", big = false) { S.floats.push({ x, y, text, col, big, life: 1.05 }); }
+  function addRing(x, y, maxR, col = "#ffe066") { S.rings.push({ x, y, r: 8, maxR, col, life: 1 }); }
+  function addSpark(x, y) { S.sparks.push({ x, y, life: 0.3, rot: (Math.random() - 0.5) * 0.8 }); }
   function addPaperScraps(x, y, side, count = 4) {
     for (let i = 0; i < count; i++) {
       S.scraps.push({
-        x, y,
-        vx: (Math.random() - 0.5) * 130,
-        vy: -55 - Math.random() * 85,
-        rot: Math.random() * Math.PI * 2,
-        vrot: (Math.random() - 0.5) * 9,
-        side,
-        life: 0.95 + Math.random() * 0.35
+        x, y, vx: (Math.random() - 0.5) * 120, vy: -50 - Math.random() * 75,
+        rot: Math.random() * Math.PI * 2, vrot: (Math.random() - 0.5) * 9,
+        side, life: 0.9 + Math.random() * 0.3
       });
     }
   }
@@ -785,43 +738,47 @@
     Object.values(S.cells).forEach(v => { if (v.type === "camp") m = Math.max(m, v.lv); });
     return m;
   };
-  function findHero(key) { return S.units.find(u => u.heroKey === key && u.hp > 0); }
-
-  function spawnHero(key, name, c, r, side, opts = {}) {
-    const p = cellCenter(c, r);
-    const u = {
-      x: p.x, y: p.y, side,
-      hp: opts.hp || 900, maxHp: opts.hp || 900,
-      atk: opts.atk || 26, spd: opts.spd || 46,
-      cd: 0.2, boss: !!opts.boss, heroKey: key, name,
-      lv: opts.lv || 3, flash: 0, recoil: 0, hopPhase: Math.random() * 6
-    };
-    S.units.push(u);
-    addRing(p.x, p.y, opts.boss ? 58 : 42, side === 1 ? "#ffe066" : "#ff4b3e");
-    return u;
+  function getCampCoords() {
+    const out = [];
+    Object.entries(S.cells).forEach(([k, v]) => {
+      if (v.type === "camp") { const [c, r] = k.split(",").map(Number); out.push({ c, r, lv: v.lv }); }
+    });
+    return out;
   }
 
-  function spawnTroopFromCamp(c, r, camp) {
+  // 生成真实《屯田战》兵种（绝无武将模型下场单挑！）
+  function spawnAllyTroop(c, r, lv = 1, kind = "spear") {
+    const p = cellCenter(c, r);
+    const dmgMult = S.bondActive ? 1.85 : (S.generals.includes("guanyu") ? 1.35 : 1);
+    const spdMult = S.bondActive ? 1.35 : (S.generals.includes("zhangfei") ? 1.2 : 1);
+    S.units.push({
+      x: p.x + (Math.random() - 0.5) * 16,
+      y: p.y - 8,
+      side: 1, kind, lv,
+      hp: Math.round((lv >= 2 ? 175 : 92) * (S.bondActive ? 1.5 : 1)),
+      maxHp: Math.round((lv >= 2 ? 175 : 92) * (S.bondActive ? 1.5 : 1)),
+      atk: Math.round((lv >= 2 ? 26 : 13) * dmgMult),
+      spd: Math.round((lv >= 2 ? 58 : 46) * spdMult),
+      cd: 0.2, flash: 0, recoil: 0, hopPhase: Math.random() * 6
+    });
+  }
+
+  function spawnEnemyCav(c, r, lv = 1) {
     const p = cellCenter(c, r);
     S.units.push({
-      x: p.x + (Math.random() - 0.5) * 14,
-      y: p.y - 10,
-      side: 1,
-      hp: camp.lv >= 2 ? 150 : 75,
-      maxHp: camp.lv >= 2 ? 150 : 75,
-      atk: camp.lv >= 2 ? 22 : 11,
-      spd: camp.lv >= 2 ? 64 : 50,
-      cd: 0.25,
-      boss: false,
-      heroKey: null,
-      name: camp.lv >= 2 ? "精锐" : "枪兵",
-      lv: camp.lv,
-      flash: 0, recoil: 0, hopPhase: Math.random() * 6
+      x: p.x + (Math.random() - 0.5) * 18,
+      y: p.y,
+      side: -1, kind: "cav", lv,
+      hp: lv >= 2 ? 160 : 88,
+      maxHp: lv >= 2 ? 160 : 88,
+      atk: lv >= 2 ? 16 : 9,
+      spd: 34,
+      cd: 0.3, flash: 0, recoil: 0, hopPhase: Math.random() * 6
     });
   }
 
   // =========================================================================
-  // 5 幕剧情 + 新手引导融合（完全零弹窗阻塞，直入战场）
+  // 5 幕真实《屯田战》剧情 + 新手引导
   // =========================================================================
   function resetBoard(targetAct = 1) {
     if (S.finaleTimer) { clearTimeout(S.finaleTimer); S.finaleTimer = null; }
@@ -829,52 +786,52 @@
     S.viewingEnemy = false;
     S.paused = false;
     S.hitStop = 0;
-    S.grain = targetAct === 1 ? 420 : 960;
+    S.elapsed = 0;
+    S.grain = targetAct === 1 ? 260 : 680;
     S.hpAlly = 100;
     S.hpEnemy = 100;
     S.cells = {};
     S.units = [];
+    S.generals = targetAct >= 5 ? ["zhangfei", "guanyu", "liubei"] : [];
+    S.bondActive = targetAct >= 5;
     S.floats = []; S.rings = []; S.beams = []; S.scraps = []; S.sparks = [];
-    S.highlightBox = null;
-    S.handGuide = null;
-    S.selectedCard = null;
-    S.ultFired = false;
-    S.lvbuThreat = false;
-    ultDock.style.display = "none";
+    S.highlightBox = null; S.handGuide = null; S.selectedCard = null;
+    genTray.classList.remove("open");
+    recruitRow.style.display = "none";
+    genBtn.classList.remove("pulse");
+    switchBtn.classList.remove("highlight");
     cutinLayer.classList.remove("active");
     finaleLayer.classList.remove("active");
-    switchBtn.classList.remove("highlight");
     document.querySelectorAll(".hand-card").forEach(x => x.classList.remove("selected", "pulse", "dim"));
 
-    // 预置虎牢关敌方城门守营
+    // 敌方虎牢关城门兵营
     S.enemyCamps = [
-      { c: 1, r: 2, lv: 2, hp: 160, maxHp: 160 },
-      { c: 3, r: 1, lv: 3, hp: 240, maxHp: 240 },
-      { c: 5, r: 2, lv: 2, hp: 160, maxHp: 160 },
+      { c: 1, r: 2, lv: 1, hp: 150, maxHp: 150 },
+      { c: 3, r: 1, lv: 2, hp: 230, maxHp: 230 },
+      { c: 5, r: 2, lv: 1, hp: 150, maxHp: 150 },
     ];
 
-    // 吕布 Boss 与先阵单挑的张飞直接已在战场上交锋！（零弹窗直入战场！）
-    spawnHero("lvbu", "吕布", 3, 1.3, -1, { boss: true, hp: 4800, atk: 24, spd: 32 });
-    spawnHero("zhangfei", "张飞", 3, 3.0, 1, { hp: 2400, atk: 24, spd: 44 });
+    // 开局敌方西凉铁骑前锋压境（纯兵海，无吕布单挑模型）
+    spawnEnemyCav(2, 1, 1);
+    spawnEnemyCav(4, 1, 1);
 
-    // 按跳幕预置进度
     if (targetAct >= 2) {
-      S.cells["1,6"] = { type: "farm", lv: 1, growth: 0.7, spawnCd: 0, pop: 1 };
-      S.cells["2,6"] = { type: "farm", lv: 1, growth: 0.4, spawnCd: 0, pop: 1 };
+      S.cells["1,6"] = { type: "farm", lv: 1, growth: 0.65, spawnCd: 0, pop: 1 };
+      S.cells["2,6"] = { type: "farm", lv: 1, growth: 0.35, spawnCd: 0, pop: 1 };
     }
     if (targetAct >= 3) {
-      S.cells["2,4"] = { type: "camp", lv: 1, growth: 0, spawnCd: 1.0, pop: 1 };
-      S.cells["4,4"] = { type: "camp", lv: 1, growth: 0, spawnCd: 1.4, pop: 1 };
-      spawnHero("guanyu", "关羽", 4.4, 2.7, 1, { hp: 2400, atk: 28, spd: 48 });
+      S.cells["2,4"] = { type: "camp", lv: 1, growth: 0, spawnCd: 0.8, pop: 1 };
+      S.cells["4,4"] = { type: "camp", lv: 1, growth: 0, spawnCd: 1.1, pop: 1 };
+      spawnAllyTroop(2, 3, 1, "spear");
+      spawnAllyTroop(4, 3, 1, "blade");
     }
     if (targetAct >= 4) {
       delete S.cells["2,4"];
-      S.cells["4,4"] = { type: "camp", lv: 2, growth: 0, spawnCd: 0.8, pop: 1 };
+      S.cells["4,4"] = { type: "camp", lv: 2, growth: 0, spawnCd: 0.6, pop: 1 };
+      spawnAllyTroop(3, 3, 2, "spear");
     }
     if (targetAct >= 5) {
-      spawnHero("liubei", "刘备", 1.7, 2.8, 1, { hp: 2400, atk: 26, spd: 46 });
-      S.units = S.units.filter(u => !u.boss);
-      S.hpEnemy = 62;
+      S.hpEnemy = 66;
     }
 
     updateHud();
@@ -884,161 +841,113 @@
   function enterAct(act) {
     S.act = act;
     S.handGuide = null;
-    ultDock.style.display = "none";
+    genBtn.classList.remove("pulse");
     switchBtn.classList.remove("highlight");
+    recruitRow.style.display = "none";
 
     if (act === 1) {
-      // 第一幕：张飞先上单挑五十合 → 破框暴躁喊饿吐槽 + 引导垦地种田
-      S.highlightBox = { c0: 1, r0: 6, c1: 2, r1: 6, label: "先拖【垦地】再拖【良田】" };
+      S.highlightBox = { c0: 1, r0: 6, c1: 2, r1: 6, label: "拖【土块】开荒再拍【稻田】" };
       refreshAct1Guide();
-      showShout("zhangfei", "张飞", "1/5 垦地屯粮",
-        "大哥别光站着喝茶！俺独斗吕布五十合快饿晕了——快拖<em>【垦地】</em>再种<em>【良田】</em>！", false, "怒!", true);
+      setOrder("zhangfei", "一·垦地", "吕布麾下西凉铁骑压境！先拖<em>【土块】</em>开荒，再拍<em>【稻田】</em>囤粮！");
     } else if (act === 2) {
-      // 第二幕：粮草爆仓 + 关羽杀入二打一 → 傲气破框吐槽 + 拍兵营
-      if (!findHero("guanyu")) {
-        spawnHero("guanyu", "关羽", 5, 3.2, 1, { hp: 2400, atk: 28, spd: 52 });
-        addFloat(cellCenter(5, 3).x, cellCenter(5, 3).y - 26, "关羽杀入 · 二打一!", "#67f28b", true);
-        sfx("merge");
-      }
-      S.highlightBox = { c0: 2, r0: 4, c1: 4, r1: 4, label: "拖【兵营】压住中线（2座）" };
+      S.highlightBox = { c0: 2, r0: 4, c1: 4, r1: 4, label: "拖两座【枪兵营】挡住铁骑" };
       setCardFocus(["camp"]);
       S.handGuide = { mode: "card", cardType: "camp", toCell: { c: 2, r: 4 } };
-      showShout("guanyu", "关羽", "2/5 拍营挡锋",
-        "三弟莫嚎，两亩麦子就够吃啦！快拖两座<em>【兵营】</em>上阵，看某二打一斩他落马！", false, "傲!", false);
+      setOrder("guanyu", "二·拍营", "粮草已足！快拖两座<em>【枪兵营】</em>上中线出兵，结阵迎击西凉铁骑！");
     } else if (act === 3) {
-      // 第三幕：三十合僵持 + 吕布右侧破框狂笑 → 拖拽兵营二合一升星
-      S.lvbuThreat = true;
-      shakeStage();
-      sfx("clash");
+      spawnEnemyCav(2, 0.8, 2);
+      spawnEnemyCav(4, 0.8, 2);
       const camps = getCampCoords();
       const cA = camps[0] || { c: 2, r: 4 }, cB = camps[1] || { c: 4, r: 4 };
       S.highlightBox = {
         c0: Math.min(cA.c, cB.c), r0: Math.min(cA.r, cB.r),
         c1: Math.max(cA.c, cB.c), r1: Math.max(cA.r, cB.r),
-        label: "按住一座兵营 拖到另一座合星!"
+        label: "按住1级兵营 拖到另一座合星!"
       };
       setCardFocus([]);
       S.handGuide = { mode: "cell", fromCell: cA, toCell: cB };
-      showShout("lvbu", "吕布", "3/5 同级合兵",
-        "哈哈哈！关张加一块也就挠痒痒！——快<em>把两座兵营拖一起合星</em>，别真被掀翻了！", true, "狂!", true);
+      setOrder("lvbu", "三·合兵", "吕布增派 2 级西凉精骑！快<em>把两座兵营拖到一起合星</em>升级兵营！", true);
     } else if (act === 4) {
-      // 第四幕：2★ 精锐营顶住 + 刘备破框亮双剑压轴 → 斜切必杀
-      S.lvbuThreat = false;
       S.highlightBox = null;
       setCardFocus([]);
-      if (!findHero("liubei")) {
-        spawnHero("liubei", "刘备", 1.5, 3.3, 1, { hp: 2400, atk: 28, spd: 52 });
-        addFloat(cellCenter(1.5, 3).x, cellCenter(1.5, 3).y - 26, "刘备双剑压轴!", "#ffe066", true);
-      }
-      ultDock.style.display = "block";
-      showShout("liubei", "刘备", "4/5 三英齐聚",
-        "行了种田结束！看我提双股剑架住大戟——点下方<em>【破敌!】</em>给吕布上点强度！", false, "燃!", false);
+      genTray.classList.add("open");
+      recruitRow.style.display = "grid";
+      genBtn.classList.add("pulse");
+      setOrder("liubei", "四·点将", "在上方<em>【将领阵位】</em>依次点选上阵<strong>张飞、关羽、刘备</strong>，激活桃园羁绊！");
     } else if (act === 5) {
-      // 第五幕：吕布右侧破防逃回虎牢关 → 顶部高亮切敌图破门
       S.highlightBox = null;
       setCardFocus([]);
+      genTray.classList.remove("open");
       switchBtn.classList.add("highlight");
-      showShout("lvbu", "吕布", "5/5 切图破门",
-        "这卖草鞋的怎么力气这么大？！先溜回关内！——快点顶部<em>【^ 进入敌方地图】</em>破门！", true, "惊!", true);
+      setOrder("liubei", "五·破门", "桃园羁绊已成、西凉铁骑溃败！快点顶部<em>【^ 进入敌方地图】</em>攻破虎牢关！");
     }
     updateHud();
   }
 
   function refreshAct1Guide() {
-    const soilCount = countType("soil");
-    const farmCount = countType("farm");
+    const soilCount = countType("soil"), farmCount = countType("farm");
     if (farmCount >= 2) return;
     if (soilCount === 0 && farmCount === 0) {
       setCardFocus(["soil"]);
       S.handGuide = { mode: "card", cardType: "soil", toCell: { c: 1, r: 6 } };
     } else if (soilCount > 0) {
-      const firstSoil = Object.keys(S.cells).find(k => S.cells[k].type === "soil");
-      const [c, r] = firstSoil.split(",").map(Number);
+      const k = Object.keys(S.cells).find(x => S.cells[x].type === "soil");
+      const [c, r] = k.split(",").map(Number);
       setCardFocus(["farm"]);
       S.handGuide = { mode: "card", cardType: "farm", toCell: { c, r } };
     } else {
-      const targetC = S.cells["1,6"] ? 2 : 1;
+      const nextC = S.cells["1,6"] ? 2 : 1;
       setCardFocus(["soil"]);
-      S.handGuide = { mode: "card", cardType: "soil", toCell: { c: targetC, r: 6 } };
+      S.handGuide = { mode: "card", cardType: "soil", toCell: { c: nextC, r: 6 } };
     }
   }
 
-  function getCampCoords() {
-    const out = [];
-    Object.entries(S.cells).forEach(([k, v]) => {
-      if (v.type === "camp") {
-        const [c, r] = k.split(",").map(Number);
-        out.push({ c, r, lv: v.lv });
-      }
-    });
-    return out;
-  }
-
   // =========================================================================
-  // 真实《屯田战》放牌与同级合兵逻辑（带折纸弹性 squash-and-stretch）
+  // 真实《屯田战》放牌（土块5粮 / 稻田50粮 / 枪兵营50粮）与同级合兵
   // =========================================================================
   function tryPlaceCard(type, c, r) {
     if (S.viewingEnemy || S.paused) return false;
-    const key = `${c},${r}`;
-    const cur = S.cells[key];
-    const p = cellCenter(c, r);
+    const key = `${c},${r}`, cur = S.cells[key], p = cellCenter(c, r);
 
     if (type === "soil") {
       if (cur) { addFloat(p.x, p.y - 10, "该格已有地块", "#ff9e7c"); return false; }
+      if (S.grain < 5) { addFloat(p.x, p.y - 10, "粮草不足", "#ff6b57"); return false; }
+      S.grain -= 5;
       S.cells[key] = { type: "soil", lv: 1, growth: 0, spawnCd: 0, pop: 0 };
-      sfx("place");
-      addRing(p.x, p.y, 30, "#d4a657");
-      addFloat(p.x, p.y - 12, "开荒成功!", "#ffe066");
+      sfx("place"); addRing(p.x, p.y, 28, "#d4a657"); addFloat(p.x, p.y - 10, "开荒 -5粮", "#ffe066");
       if (S.act === 1) refreshAct1Guide();
-      updateHud();
-      return true;
+      updateHud(); return true;
     }
 
     if (type === "farm") {
-      if (!cur || cur.type !== "soil") {
-        // 容错：第 1 幕若直接拖良田到空地，提示先垦地
-        addFloat(p.x, p.y - 12, "需种在【垦地】上", "#ffb366");
-        return false;
-      }
-      if (S.grain < 60) { addFloat(p.x, p.y - 12, "粮草不足", "#ff6b57"); return false; }
-      S.grain -= 60;
-      S.cells[key] = { type: "farm", lv: 1, growth: 0.2, spawnCd: 0, pop: 0 };
-      sfx("place");
-      addRing(p.x, p.y, 34, "#ffe066");
-      addFloat(p.x, p.y - 12, "良田播种!", "#9ff77a");
+      if (!cur || cur.type !== "soil") { addFloat(p.x, p.y - 10, "需种在【土块】上", "#ffb366"); return false; }
+      if (S.grain < 50) { addFloat(p.x, p.y - 10, "粮草不足", "#ff6b57"); return false; }
+      S.grain -= 50;
+      S.cells[key] = { type: "farm", lv: 1, growth: 0.25, spawnCd: 0, pop: 0 };
+      sfx("place"); addRing(p.x, p.y, 32, "#ffe066"); addFloat(p.x, p.y - 10, "稻田落成", "#9ff77a");
       checkProgress();
       if (S.act === 1) refreshAct1Guide();
-      updateHud();
-      return true;
+      updateHud(); return true;
     }
 
     if (type === "camp") {
       if (cur && cur.type === "camp") {
-        // 直接把兵营牌拍在同级兵营上也支持快捷合星！
         cur.lv += 1; cur.pop = 0;
         sfx("merge"); shakeStage();
-        addRing(p.x, p.y, 48, "#ffe066");
-        addFloat(p.x, p.y - 16, `升星 Lv.${cur.lv}!`, "#ffe066", true);
-        spawnTroopFromCamp(c, r, cur);
-        checkProgress();
-        updateHud();
-        return true;
+        addRing(p.x, p.y, 46, "#ffe066"); addFloat(p.x, p.y - 14, `合兵升星 Lv.${cur.lv}!`, "#ffe066", true);
+        spawnAllyTroop(c, r, cur.lv, "spear");
+        checkProgress(); updateHud(); return true;
       }
-      if (cur) { addFloat(p.x, p.y - 12, "请放空地前线", "#ffb366"); return false; }
-      if (S.grain < 150) { addFloat(p.x, p.y - 12, "粮草不足", "#ff6b57"); return false; }
-      S.grain -= 150;
-      S.cells[key] = { type: "camp", lv: 1, growth: 0, spawnCd: 0.4, pop: 0 };
-      sfx("place");
-      addRing(p.x, p.y, 38, "#66c7ff");
-      addFloat(p.x, p.y - 14, "枪兵营落成!", "#85d4ff");
-      spawnTroopFromCamp(c, r, S.cells[key]);
+      if (cur) { addFloat(p.x, p.y - 10, "请拍在空地前线", "#ffb366"); return false; }
+      if (S.grain < 50) { addFloat(p.x, p.y - 10, "粮草不足", "#ff6b57"); return false; }
+      S.grain -= 50;
+      S.cells[key] = { type: "camp", lv: 1, growth: 0, spawnCd: 0.3, pop: 0 };
+      sfx("place"); addRing(p.x, p.y, 34, "#66c7ff"); addFloat(p.x, p.y - 12, "枪兵营落成", "#85d4ff");
+      spawnAllyTroop(c, r, 1, "spear");
       if (S.act === 2 && countType("camp") === 1) {
-        const nextC = c === 2 ? 4 : 2;
-        S.handGuide = { mode: "card", cardType: "camp", toCell: { c: nextC, r: 4 } };
+        S.handGuide = { mode: "card", cardType: "camp", toCell: { c: c === 2 ? 4 : 2, r: 4 } };
       }
-      checkProgress();
-      updateHud();
-      return true;
+      checkProgress(); updateHud(); return true;
     }
     return false;
   }
@@ -1050,86 +959,85 @@
     if (!a || !b || a.type !== "camp" || b.type !== "camp" || a.lv !== b.lv) return false;
     const p0 = cellCenter(c0, r0), p1 = cellCenter(c1, r1);
     delete S.cells[k0];
-    b.lv += 1;
-    b.pop = 0;
-    b.spawnCd = 0.2;
+    b.lv += 1; b.pop = 0; b.spawnCd = 0.2;
     S.beams.push({ x0: p0.x, y0: p0.y, x1: p1.x, y1: p1.y, col: "#ffe066", life: 1 });
-    addRing(p1.x, p1.y, 54, "#ffe066");
-    addFloat(p1.x, p1.y - 18, `合兵升星 ★Lv.${b.lv}!`, "#ffe066", true);
-    sfx("merge");
-    shakeStage();
-    spawnTroopFromCamp(c1, r1, b);
-    spawnTroopFromCamp(c1, r1, b);
-    checkProgress();
-    updateHud();
-    return true;
+    addRing(p1.x, p1.y, 50, "#ffe066");
+    addFloat(p1.x, p1.y - 16, `兵营升星 Lv.${b.lv}!`, "#ffe066", true);
+    sfx("merge"); shakeStage();
+    spawnAllyTroop(c1, r1, b.lv, "spear");
+    spawnAllyTroop(c1, r1, b.lv, "blade");
+    checkProgress(); updateHud(); return true;
   }
 
   function checkProgress() {
     if (S.act === 1 && countType("farm") >= 2) {
       S.highlightBox = null; S.handGuide = null; setCardFocus([]);
-      // 速熟爆发丰收！
       Object.entries(S.cells).forEach(([k, v]) => {
         if (v.type === "farm") {
           v.growth = 1; v.pop = 0;
           const [c, r] = k.split(",").map(Number);
           const p = cellCenter(c, r);
-          addFloat(p.x, p.y - 14, "+320 粮!", "#ffe066", true);
-          addRing(p.x, p.y, 44, "#ffe066");
+          addFloat(p.x, p.y - 12, "+220粮", "#ffe066", true);
+          addRing(p.x, p.y, 40, "#ffe066");
         }
       });
-      S.grain = Math.max(S.grain, 880);
+      S.grain = Math.max(S.grain, 640);
       sfx("harvest"); updateHud();
-      setTimeout(() => enterAct(2), 620);
+      setTimeout(() => enterAct(2), 580);
     } else if (S.act === 2 && countType("camp") >= 2) {
       S.highlightBox = null; S.handGuide = null; setCardFocus([]);
-      setTimeout(() => enterAct(3), 580);
+      setTimeout(() => enterAct(3), 550);
     } else if (S.act === 3 && maxCampLv() >= 2) {
       S.highlightBox = null; S.handGuide = null; setCardFocus([]);
-      setTimeout(() => enterAct(4), 560);
+      setTimeout(() => enterAct(4), 520);
     }
   }
 
-  // =========================================================================
-  // 风格 4：高能全屏斜切水墨 Cut-in「三英战吕布 · 破！」
-  // =========================================================================
-  function fireThreeHeroesUlt() {
-    if (S.ultFired && S.act === 4) return;
-    S.ultFired = true;
-    ultDock.style.display = "none";
-    S.hitStop = 0.25;
-    sfx("ult");
-    flashScreen(0.9);
-    shakeStage();
+  // 第 4 幕：真实将领入驻 6 槽位 -> 激活「桃园羁绊 · 全军齐出」斜切 Cut-in！
+  document.querySelectorAll(".recruit-btn").forEach(btn => {
+    btn.onclick = () => {
+      const h = btn.dataset.hero;
+      if (S.generals.includes(h)) return;
+      S.generals.push(h);
+      sfx("place");
+      renderGeneralsTray();
+      // 每入驻一位将领，全营立即刷出一波强化兵种！
+      getCampCoords().forEach(cp => spawnAllyTroop(cp.c, cp.r, cp.lv, h === "guanyu" ? "blade" : "spear"));
+      if (S.generals.length === 3) {
+        triggerTaoyuanBond();
+      }
+    };
+  });
 
-    // 重新触发斜切 Cut-in 动画
+  function triggerTaoyuanBond() {
+    S.bondActive = true;
+    S.hitStop = 0.22;
+    genTray.classList.remove("open");
+    sfx("ult"); flashScreen(0.88); shakeStage();
+
     cutinLayer.classList.remove("active");
     void cutinLayer.offsetWidth;
     cutinLayer.classList.add("active");
 
     setTimeout(() => {
       cutinLayer.classList.remove("active");
-      flashScreen(0.75);
-      shakeStage();
-      // 冲击波轰退吕布，突围逃回虎牢关！
-      const lvbu = S.units.find(u => u.boss);
-      if (lvbu) {
-        addRing(lvbu.x, lvbu.y, 92, "#ffe066");
-        addRing(lvbu.x, lvbu.y, 64, "#ff4738");
-        addPaperScraps(lvbu.x, lvbu.y, -1, 10);
-        addFloat(lvbu.x, lvbu.y - 24, "-2400 破防!", "#ff5c4d", true);
-        S.units = S.units.filter(u => !u.boss);
-      }
-      S.hpEnemy = 60;
+      flashScreen(0.7); shakeStage();
+      // 真实《屯田战》全营免费齐出 + 击退敌军！
+      S.units.forEach(u => {
+        if (u.side === -1) {
+          addPaperScraps(u.x, u.y, -1, 5);
+          addFloat(u.x, u.y - 12, "破阵!", "#ff6b57", true);
+          u.hp = 0;
+        }
+      });
+      for (let c = 1; c <= 5; c += 2) spawnAllyTroop(c, 4, 2, c === 3 ? "blade" : "spear");
+      S.hpEnemy = 66;
       updateHud();
       if (S.act === 4) enterAct(5);
-    }, 1550);
+    }, 1500);
   }
-  document.getElementById("btn-trigger-ult").onclick = fireThreeHeroesUlt;
 
-  // =========================================================================
-  // 第 5 幕：折纸翻页切入敌方虎牢关城门战场 + 三英破门大捷
-  // =========================================================================
+  // 第 5 幕：切入真实敌方虎牢关地图（兵海破营破门）
   function toggleEnemyMap() {
     sfx("flip");
     canvas.classList.add("paper-flip");
@@ -1139,22 +1047,14 @@
       if (S.viewingEnemy && S.act === 5) {
         switchBtn.classList.remove("highlight");
         S.units = [];
-        spawnHero("zhangfei", "张飞", 2, 6.4, 1, { hp: 2400, atk: 55, spd: 86 });
-        spawnHero("guanyu",   "关羽", 3, 6.2, 1, { hp: 2400, atk: 65, spd: 90 });
-        spawnHero("liubei",   "刘备", 4, 6.4, 1, { hp: 2400, atk: 58, spd: 86 });
-        for (let i = 0; i < 4; i++) {
-          S.units.push({
-            x: cellCenter(1.5 + i * 1.3, 7).x, y: cellCenter(3, 7).y,
-            side: 1, hp: 220, maxHp: 220, atk: 34, spd: 82, cd: 0.1,
-            boss: false, heroKey: null, name: "精锐", lv: 2, flash: 0, recoil: 0, hopPhase: i
-          });
+        for (let i = 0; i < 6; i++) {
+          spawnAllyTroop(1 + i * 1.0, 6.6, 2, i % 2 === 0 ? "spear" : "blade");
         }
-        showShout("liubei", "刘备", "破门决战",
-          "全军听令！趁吕布退守关内，随我三兄弟<em>一举砸破虎牢关城门</em>！");
-        S.finaleTimer = setTimeout(showFinale, 4400);
+        setOrder("liubei", "终幕", "桃园羁绊加持！我方精锐兵海正在<em>攻破虎牢关城门</em>！");
+        S.finaleTimer = setTimeout(showFinale, 4300);
       }
       updateHud();
-    }, 170);
+    }, 160);
   }
   switchBtn.onclick = toggleEnemyMap;
 
@@ -1164,32 +1064,40 @@
     sfx("harvest");
     finaleLayer.classList.add("active");
   }
-  document.getElementById("btn-replay").onclick = () => resetBoard(1);
-  document.getElementById("btn-skip").onclick = showFinale;
 
-  // =========================================================================
-  // 折纸手牌拖拽（带速度微倾）+ 点击放置 + 兵营拖拽二合一
-  // =========================================================================
-  const CARD_META = {
-    soil: { img: ASSET_PATHS.soil,      name: "垦地" },
-    farm: { img: ASSET_PATHS.paddy,     name: "良田" },
-    camp: { img: ASSET_PATHS.campSpear, name: "兵营" },
+  // 按钮绑定
+  genBtn.onclick = () => {
+    genTray.classList.toggle("open");
+    if (S.act === 4) recruitRow.style.display = "grid";
   };
+  document.getElementById("btn-close-tray").onclick = () => genTray.classList.remove("open");
+  document.getElementById("btn-refresh").onclick = () => {
+    if (S.grain >= 10) { S.grain -= 10; sfx("flip"); updateHud(); }
+  };
+  document.getElementById("btn-speed").onclick = (e) => {
+    S.speed = S.speed === 1 ? 2 : 1;
+    e.target.textContent = `${S.speed}×`;
+  };
+  document.getElementById("btn-skip").onclick = showFinale;
+  document.getElementById("btn-replay").onclick = () => resetBoard(1);
 
+  // 手牌拖拽与兵营合星交互
+  const CARD_META = {
+    soil: { img: ASSET_PATHS.soil, name: "土块" },
+    farm: { img: ASSET_PATHS.paddy, name: "稻田" },
+    camp: { img: ASSET_PATHS.campSpear, name: "枪兵营" },
+  };
   document.querySelectorAll(".hand-card").forEach(el => {
     el.addEventListener("pointerdown", (e) => {
       if (S.paused || S.viewingEnemy) return;
       const type = el.dataset.card;
-      S.draggingCard = type;
-      S.selectedCard = type;
-      S.lastDragX = e.clientX;
-      S.dragTilt = 0;
+      S.draggingCard = type; S.selectedCard = type;
+      S.lastDragX = e.clientX; S.dragTilt = 0;
       document.querySelectorAll(".hand-card").forEach(x => x.classList.toggle("selected", x === el));
       dragGhostImg.src = CARD_META[type].img;
       dragGhostTxt.textContent = CARD_META[type].name;
-      dragGhost.style.left = e.clientX + "px";
-      dragGhost.style.top = e.clientY + "px";
-      dragGhost.style.transform = "translate(-50%, -50%) scale(1.08) rotate(0deg)";
+      dragGhost.style.left = e.clientX + "px"; dragGhost.style.top = e.clientY + "px";
+      dragGhost.style.transform = "translate(-50%, -50%) scale(1.08)";
       dragGhost.style.display = "flex";
     });
   });
@@ -1200,31 +1108,24 @@
     if (!hit) return;
     const cur = S.cells[`${hit.c},${hit.r}`];
     if (cur && cur.type === "camp" && !S.selectedCard) {
-      S.dragCampOrigin = hit;
-      S.lastDragX = e.clientX;
+      S.dragCampOrigin = hit; S.lastDragX = e.clientX;
       dragGhostImg.src = ASSET_PATHS.campSpear;
       dragGhostTxt.textContent = `Lv.${cur.lv} 拖去合星`;
-      dragGhost.style.left = e.clientX + "px";
-      dragGhost.style.top = e.clientY + "px";
-      dragGhost.style.transform = "translate(-50%, -50%) scale(1.08)";
+      dragGhost.style.left = e.clientX + "px"; dragGhost.style.top = e.clientY + "px";
       dragGhost.style.display = "flex";
       return;
     }
-    if (S.selectedCard) {
-      if (tryPlaceCard(S.selectedCard, hit.c, hit.r)) {
-        S.selectedCard = null;
-        document.querySelectorAll(".hand-card").forEach(x => x.classList.remove("selected"));
-      }
+    if (S.selectedCard && tryPlaceCard(S.selectedCard, hit.c, hit.r)) {
+      S.selectedCard = null;
+      document.querySelectorAll(".hand-card").forEach(x => x.classList.remove("selected"));
     }
   });
 
   window.addEventListener("pointermove", (e) => {
     if (!S.draggingCard && !S.dragCampOrigin) return;
-    const vx = e.clientX - S.lastDragX;
-    S.lastDragX = e.clientX;
-    S.dragTilt = Math.max(-18, Math.min(18, S.dragTilt * 0.65 + vx * 0.55));
-    dragGhost.style.left = e.clientX + "px";
-    dragGhost.style.top = e.clientY + "px";
+    const vx = e.clientX - S.lastDragX; S.lastDragX = e.clientX;
+    S.dragTilt = Math.max(-16, Math.min(16, S.dragTilt * 0.65 + vx * 0.5));
+    dragGhost.style.left = e.clientX + "px"; dragGhost.style.top = e.clientY + "px";
     dragGhost.style.transform = `translate(-50%, -50%) scale(1.1) rotate(${S.dragTilt.toFixed(1)}deg)`;
   });
 
@@ -1235,39 +1136,33 @@
         S.selectedCard = null;
         document.querySelectorAll(".hand-card").forEach(x => x.classList.remove("selected"));
       }
-      S.draggingCard = null;
-      dragGhost.style.display = "none";
+      S.draggingCard = null; dragGhost.style.display = "none";
     }
     if (S.dragCampOrigin) {
       const hit = screenToCell(e.clientX, e.clientY);
       if (hit) tryMergeCamps(S.dragCampOrigin.c, S.dragCampOrigin.r, hit.c, hit.r);
-      S.dragCampOrigin = null;
-      dragGhost.style.display = "none";
+      S.dragCampOrigin = null; dragGhost.style.display = "none";
     }
   });
 
-  // 调试面板
+  // 调试条
   const dbgPanel = document.getElementById("dbg-panel");
   document.getElementById("dbg-toggle").onclick = () => dbgPanel.classList.toggle("hide");
-  document.querySelectorAll("[data-jump]").forEach(b => {
-    b.onclick = () => resetBoard(Number(b.dataset.jump));
-  });
-  document.getElementById("dbg-ult").onclick = () => fireThreeHeroesUlt();
-  document.getElementById("dbg-fin").onclick = () => showFinale();
+  document.querySelectorAll("[data-jump]").forEach(b => { b.onclick = () => resetBoard(Number(b.dataset.jump)); });
+  document.getElementById("dbg-ult").onclick = () => { S.generals = ["zhangfei","guanyu","liubei"]; triggerTaoyuanBond(); };
+  document.getElementById("dbg-fin").onclick = showFinale;
   document.getElementById("dbg-rst").onclick = () => resetBoard(1);
   document.getElementById("dbg-hide").onclick = () => { document.getElementById("dbg-dock").style.display = "none"; };
 
   function updateDbgStat() {
     const el = document.getElementById("dbg-stat");
     if (!el) return;
-    el.innerHTML = `第${S.act}幕 | ${S.viewingEnemy ? "敌营虎牢关" : "我方战场"}<br>粮:${Math.round(S.grain)} 田:${countType("farm")} 营:${countType("camp")}(Lv.${maxCampLv()})`;
+    el.innerHTML = `第${S.act}幕 | ${S.viewingEnemy ? "敌营虎牢关" : "我方地图"}<br>粮:${Math.round(S.grain)} 田:${countType("farm")} 营:${countType("camp")}(Lv.${maxCampLv()}) 将:${S.generals.length}/6`;
   }
 
   // =========================================================================
-  // 60FPS 真实战场模拟 + Krumit 风格纸艺弹性打击渲染
+  // 60FPS 真实兵海模拟与渲染（对齐实机截图：橄榄绿草地 + 菱形等级标 + 真实小兵）
   // =========================================================================
-  const imgReady = (im) => !!(im && im.complete && im.naturalWidth > 0);
-
   let lastTs = performance.now();
   function tick(now) {
     requestAnimationFrame(tick);
@@ -1280,63 +1175,72 @@
       try { draw(); } catch (_) {}
       return;
     }
-    const dt = S.paused ? 0 : rawDt;
+    const dt = S.paused ? 0 : rawDt * S.speed;
 
-    // 地块弹性 pop 动画 & 稻田产粮 & 兵营出兵
+    if (dt > 0) {
+      S.elapsed += dt;
+      const mm = String(Math.floor(S.elapsed / 60)).padStart(2, "0");
+      const ss = String(Math.floor(S.elapsed % 60)).padStart(2, "0");
+      timerEl.textContent = `${mm}:${ss}`;
+
+      // 敌方西凉铁骑持续小波施压（前 4 幕）
+      if (!S.viewingEnemy && S.act <= 4) {
+        S.enemyWaveCd -= dt;
+        if (S.enemyWaveCd <= 0 && S.units.filter(u => u.side === -1).length < 5) {
+          S.enemyWaveCd = S.act >= 3 ? 2.8 : 4.2;
+          spawnEnemyCav(1 + Math.floor(Math.random() * 5), 0.6, S.act >= 3 ? 2 : 1);
+        }
+      }
+    }
+
+    // 稻田产粮 & 兵营刷兵
     Object.entries(S.cells).forEach(([k, v]) => {
       if (v.pop < 1) v.pop = Math.min(1, v.pop + rawDt * 4.5);
       if (dt <= 0) return;
       if (v.type === "farm") {
-        v.growth += dt * 0.24;
+        v.growth += dt * 0.22;
         if (v.growth >= 1) {
-          v.growth = 0; v.pop = 0.55;
-          S.grain += 120;
+          v.growth = 0; v.pop = 0.55; S.grain += 90;
           const [c, r] = k.split(",").map(Number);
-          const p = cellCenter(c, r);
-          addFloat(p.x, p.y - 10, "+120", "#ffe066");
+          addFloat(cellCenter(c, r).x, cellCenter(c, r).y - 10, "+90", "#ffe066");
           updateHud();
         }
       } else if (v.type === "camp" && !S.viewingEnemy) {
         v.spawnCd -= dt;
-        if (v.spawnCd <= 0 && S.units.filter(u => u.side === 1 && !u.heroKey).length < 10) {
-          v.spawnCd = v.lv >= 2 ? 1.8 : 2.8;
+        if (v.spawnCd <= 0 && S.units.filter(u => u.side === 1).length < 14) {
+          v.spawnCd = v.lv >= 2 ? 2.0 : 3.0;
           v.pop = 0.72;
           const [c, r] = k.split(",").map(Number);
-          spawnTroopFromCamp(c, r, v);
+          spawnAllyTroop(c, r, v.lv, Math.random() > 0.4 ? "spear" : "blade");
         }
       }
     });
 
-    // 单位移动 + Krumit 受击白闪/后仰/纸片战损
+    // 兵海移动与交锋
     if (dt > 0) {
       for (const u of S.units) {
         if (u.hp <= 0) continue;
         u.cd = Math.max(0, u.cd - dt);
         u.flash = Math.max(0, u.flash - dt * 5.5);
         u.recoil *= Math.pow(0.04, dt);
-        u.hopPhase += dt * (u.boss ? 7 : 10);
+        u.hopPhase += dt * 10;
 
         if (S.viewingEnemy) {
           const target = S.enemyCamps.find(ec => ec.hp > 0);
           if (target) {
             const tp = cellCenter(target.c, target.r);
             const dx = tp.x - u.x, dy = tp.y - u.y, d = Math.hypot(dx, dy);
-            if (d > 26) { u.x += (dx / d) * u.spd * dt; u.y += (dy / d) * u.spd * dt; }
+            if (d > 24) { u.x += (dx / d) * u.spd * 1.4 * dt; u.y += (dy / d) * u.spd * 1.4 * dt; }
             else if (u.cd <= 0) {
-              u.cd = 0.42; target.hp -= u.atk; u.recoil = -0.22;
-              S.hpEnemy = Math.max(0, S.hpEnemy - 7);
+              u.cd = 0.42; target.hp -= u.atk; u.recoil = -0.2;
+              S.hpEnemy = Math.max(0, S.hpEnemy - 6);
               addSpark(tp.x, tp.y);
-              addFloat(tp.x + (Math.random() - 0.5) * 16, tp.y - 14, `-${u.atk}`, "#ff6b57");
-              if (target.hp <= 0) {
-                addPaperScraps(tp.x, tp.y, -1, 7);
-                addRing(tp.x, tp.y, 48, "#ff9e4a");
-                sfx("clash"); shakeStage();
-              }
+              addFloat(tp.x + (Math.random() - 0.5) * 14, tp.y - 12, `-${u.atk}`, "#ff6b57");
+              if (target.hp <= 0) { addPaperScraps(tp.x, tp.y, -1, 7); addRing(tp.x, tp.y, 44, "#ff9e4a"); sfx("clash"); shakeStage(); }
               updateHud();
             }
           } else {
-            S.hpEnemy = Math.max(0, S.hpEnemy - 38 * dt);
-            updateHud();
+            S.hpEnemy = Math.max(0, S.hpEnemy - 35 * dt); updateHud();
           }
         } else {
           let foe = null, bestD = 9999;
@@ -1346,27 +1250,23 @@
               if (d < bestD) { bestD = d; foe = o; }
             }
           }
-          if (foe && bestD < 30) {
+          if (foe && bestD < 26) {
             if (u.cd <= 0) {
-              u.cd = u.boss ? 0.62 : 0.56;
-              let dmg = u.atk;
-              if (foe.boss && foe.hp < 1200) dmg = 8;
-              if (foe.heroKey && foe.hp < 600) dmg = 6;
-              foe.hp -= dmg;
-              foe.flash = 1;
-              foe.recoil = u.side === 1 ? -0.32 : 0.32;
-              u.recoil = u.side === 1 ? 0.2 : -0.2;
+              u.cd = 0.55;
+              foe.hp -= u.atk; foe.flash = 1;
+              foe.recoil = u.side === 1 ? -0.28 : 0.28;
+              u.recoil = u.side === 1 ? 0.18 : -0.18;
               addSpark((u.x + foe.x) * 0.5, (u.y + foe.y) * 0.5);
-              addFloat(foe.x, foe.y - 16, `-${dmg}`, u.side === 1 ? "#ffe066" : "#ff6b57");
-              if (foe.hp <= 0) addPaperScraps(foe.x, foe.y, foe.side, 5);
+              addFloat(foe.x, foe.y - 14, `-${u.atk}`, u.side === 1 ? "#ffe066" : "#ff6b57");
+              if (foe.hp <= 0) addPaperScraps(foe.x, foe.y, foe.side, 4);
             }
-          } else if (foe && bestD < 190) {
+          } else if (foe && bestD < 170) {
             u.x += ((foe.x - u.x) / bestD) * u.spd * dt;
             u.y += ((foe.y - u.y) / bestD) * u.spd * dt;
           } else {
-            const minY = gridY + 14, maxY = gridY + (u.boss ? 2.4 : 4.2) * cellH;
+            const minY = gridY + 12, maxY = gridY + 3.4 * cellH;
             u.y += (u.side === 1 ? -1 : 1) * u.spd * dt;
-            if (u.side === -1 && u.y > maxY) u.y = maxY;
+            if (u.side === -1 && u.y > maxY) u.y = maxY; // 新手保护：前4幕西凉铁骑稳在中线施压不偷家
             if (u.side === 1 && u.y < minY) u.hp = 0;
           }
         }
@@ -1374,268 +1274,199 @@
       S.units = S.units.filter(u => u.hp > 0);
     }
 
-    // 粒子更新
-    S.floats.forEach(f => { f.y -= 28 * rawDt; f.life -= rawDt * 1.15; });
-    S.floats = S.floats.filter(f => f.life > 0);
-    S.rings.forEach(r => { r.r += (r.maxR - r.r) * Math.min(1, rawDt * 8); r.life -= rawDt * 2.2; });
-    S.rings = S.rings.filter(r => r.life > 0);
-    S.beams.forEach(b => { b.life -= rawDt * 2.4; });
-    S.beams = S.beams.filter(b => b.life > 0);
-    S.sparks.forEach(sp => { sp.life -= rawDt; });
-    S.sparks = S.sparks.filter(sp => sp.life > 0);
-    S.scraps.forEach(sc => {
-      sc.x += sc.vx * rawDt; sc.y += sc.vy * rawDt; sc.vy += 260 * rawDt;
-      sc.rot += sc.vrot * rawDt; sc.life -= rawDt;
-    });
-    S.scraps = S.scraps.filter(sc => sc.life > 0);
+    S.floats.forEach(f => { f.y -= 26 * rawDt; f.life -= rawDt * 1.15; }); S.floats = S.floats.filter(f => f.life > 0);
+    S.rings.forEach(r => { r.r += (r.maxR - r.r) * Math.min(1, rawDt * 8); r.life -= rawDt * 2.2; }); S.rings = S.rings.filter(r => r.life > 0);
+    S.beams.forEach(b => { b.life -= rawDt * 2.4; }); S.beams = S.beams.filter(b => b.life > 0);
+    S.sparks.forEach(sp => { sp.life -= rawDt; }); S.sparks = S.sparks.filter(sp => sp.life > 0);
+    S.scraps.forEach(sc => { sc.x += sc.vx * rawDt; sc.y += sc.vy * rawDt; sc.vy += 260 * rawDt; sc.rot += sc.vrot * rawDt; sc.life -= rawDt; }); S.scraps = S.scraps.filter(sc => sc.life > 0);
 
     try { draw(); } catch (_) {}
   }
 
   function draw() {
-    // 1. 真实《屯田战》羊皮纸战场底图（我方 / 敌方）
+    ctx.fillStyle = "#1b130d";
+    ctx.fillRect(0, 0, cw, ch);
+
+    // 1. 1:1 对齐真实《屯田战》棋盘地表（我方：上2排暗灰过境+下6排橄榄绿草地；敌方：枯黄土色+顶部黄黑警戒线）
     const bgImg = S.viewingEnemy ? IMG.groundEnemy : IMG.groundPlayer;
     if (imgReady(bgImg)) {
-      ctx.drawImage(bgImg, 0, 0, cw, ch);
-    } else {
-      ctx.fillStyle = "#c9a472";
-      ctx.fillRect(0, 0, cw, ch);
+      ctx.save();
+      ctx.beginPath(); ctx.rect(gridX, gridY, COLS * cellW, ROWS * cellH); ctx.clip();
+      ctx.drawImage(bgImg, gridX, gridY, COLS * cellW, ROWS * cellH);
+      ctx.restore();
     }
 
-    // 冷峻虎牢关顶部氛围微暗（致敬视频冷雾青灰城头氛围）
-    const fog = ctx.createLinearGradient(0, 0, 0, gridY + cellH * 2.4);
-    fog.addColorStop(0, "rgba(18, 28, 38, 0.56)");
-    fog.addColorStop(0.55, "rgba(24, 34, 44, 0.22)");
-    fog.addColorStop(1, "rgba(24, 34, 44, 0)");
-    ctx.fillStyle = fog;
-    ctx.fillRect(0, 0, cw, gridY + cellH * 2.4);
-
-    // 2. 7x8 羊皮纸棋盘格线
-    ctx.save();
     for (let r = 0; r < ROWS; r++) {
       for (let c = 0; c < COLS; c++) {
         const x = gridX + c * cellW, y = gridY + r * cellH;
-        ctx.fillStyle = (r + c) % 2 === 0 ? "rgba(255,244,218,0.08)" : "rgba(42,24,12,0.06)";
+        const alt = (r + c) % 2 === 0;
+        if (S.viewingEnemy) {
+          ctx.fillStyle = alt ? "rgba(198,186,138,0.42)" : "rgba(182,170,124,0.46)";
+        } else if (r === 0) {
+          ctx.fillStyle = alt ? "rgba(74,78,66,0.72)" : "rgba(64,68,56,0.75)";
+        } else if (r === 1) {
+          ctx.fillStyle = alt ? "rgba(164,154,116,0.52)" : "rgba(150,140,104,0.55)";
+        } else {
+          ctx.fillStyle = alt ? "rgba(104,136,70,0.44)" : "rgba(92,124,60,0.48)";
+        }
         ctx.fillRect(x, y, cellW, cellH);
-        ctx.strokeStyle = "rgba(42,24,12,0.22)";
-        ctx.lineWidth = 1;
+        ctx.strokeStyle = "rgba(38,28,16,0.28)"; ctx.lineWidth = 1;
         ctx.strokeRect(x, y, cellW, cellH);
       }
     }
+
+    // 敌方顶部 / 我方底部 黄黑斜纹警戒线（1:1 对齐 final_step_88.png）
+    const stripeY = S.viewingEnemy ? gridY - 7 : gridY + ROWS * cellH;
+    ctx.save();
+    ctx.fillStyle = "#22160c";
+    ctx.fillRect(gridX, stripeY, COLS * cellW, 7);
+    ctx.fillStyle = "#d99f2b";
+    for (let i = 0; i < 18; i++) {
+      ctx.fillRect(gridX + i * (COLS * cellW / 18), stripeY, 10, 7);
+    }
     ctx.restore();
 
-    // 3. 高亮目标引导框
+    // 2. 高亮引导框
     if (S.highlightBox && !S.viewingEnemy) {
       const hb = S.highlightBox;
       const x = gridX + hb.c0 * cellW, y = gridY + hb.r0 * cellH;
       const w = (hb.c1 - hb.c0 + 1) * cellW, h = (hb.r1 - hb.r0 + 1) * cellH;
       ctx.save();
-      ctx.strokeStyle = "#ffe066";
-      ctx.lineWidth = 3;
-      ctx.setLineDash([7, 5]);
+      ctx.strokeStyle = "#ffe066"; ctx.lineWidth = 3; ctx.setLineDash([7, 5]);
       ctx.fillStyle = `rgba(255, 224, 102, ${0.18 + 0.1 * Math.sin(S.t * 6)})`;
-      ctx.fillRect(x + 2, y + 2, w - 4, h - 4);
-      ctx.strokeRect(x + 2, y + 2, w - 4, h - 4);
+      ctx.fillRect(x + 2, y + 2, w - 4, h - 4); ctx.strokeRect(x + 2, y + 2, w - 4, h - 4);
       ctx.setLineDash([]);
-      ctx.font = "900 11.5px sans-serif";
-      const tw = ctx.measureText(hb.label).width + 18;
+      ctx.font = "900 11px sans-serif";
+      const tw = ctx.measureText(hb.label).width + 16;
       const lx = Math.max(8, Math.min(cw - tw - 8, x + w / 2 - tw / 2));
       ctx.fillStyle = "#a8281c";
-      ctx.beginPath(); ctx.roundRect(lx, y - 24, tw, 20, 9); ctx.fill();
-      ctx.strokeStyle = "#24150c"; ctx.lineWidth = 2; ctx.stroke();
+      ctx.beginPath(); ctx.roundRect(lx, y - 22, tw, 19, 7); ctx.fill();
+      ctx.strokeStyle = "#24150c"; ctx.lineWidth = 1.8; ctx.stroke();
       ctx.fillStyle = "#fff8e1"; ctx.textAlign = "center";
-      ctx.fillText(hb.label, lx + tw / 2, y - 10);
+      ctx.fillText(hb.label, lx + tw / 2, y - 9);
       ctx.restore();
     }
 
-    // 4. 真实素材建筑绘制（垦地 / 良田 / 兵营 / 敌营）
+    // 3. 建筑绘制（带真实右下角蓝/红方框等级标 [1]/[2]，对齐 final_step_88.png！）
     if (S.viewingEnemy) {
       for (const ec of S.enemyCamps) {
         if (ec.hp <= 0) continue;
         const p = cellCenter(ec.c, ec.r);
-        drawRealCamp(p.x, p.y, ec.lv, true, 1);
-        ctx.fillStyle = "#22120a"; ctx.fillRect(p.x - 20, p.y - cellH * 0.48, 40, 5);
-        ctx.fillStyle = "#e84135"; ctx.fillRect(p.x - 20, p.y - cellH * 0.48, 40 * Math.max(0, ec.hp / ec.maxHp), 5);
+        drawCamp(p.x, p.y, ec.lv, true, 1);
+        ctx.fillStyle = "#1c1008"; ctx.fillRect(p.x - 18, p.y - cellH * 0.48, 36, 4.5);
+        ctx.fillStyle = "#e84135"; ctx.fillRect(p.x - 18, p.y - cellH * 0.48, 36 * Math.max(0, ec.hp / ec.maxHp), 4.5);
       }
     } else {
       Object.entries(S.cells).forEach(([k, v]) => {
         const [c, r] = k.split(",").map(Number);
         const p = cellCenter(c, r);
-        const elastic = v.pop < 1 ? 1 + Math.sin(v.pop * Math.PI) * 0.24 : 1;
+        const elastic = v.pop < 1 ? 1 + Math.sin(v.pop * Math.PI) * 0.22 : 1;
         if (v.type === "soil" || v.type === "farm") {
-          ctx.save();
-          ctx.translate(p.x, p.y);
-          ctx.scale(elastic, 2 - elastic);
-          if (imgReady(IMG.soil)) {
-            ctx.drawImage(IMG.soil, -cellW * 0.46, -cellH * 0.44, cellW * 0.92, cellH * 0.88);
-          } else {
-            ctx.fillStyle = "#6c4629"; ctx.strokeStyle = "#24150c"; ctx.lineWidth = 2;
-            ctx.beginPath(); ctx.roundRect(-cellW * 0.42, -cellH * 0.4, cellW * 0.84, cellH * 0.8, 6); ctx.fill(); ctx.stroke();
-          }
+          ctx.save(); ctx.translate(p.x, p.y); ctx.scale(elastic, 2 - elastic);
+          if (imgReady(IMG.soil)) ctx.drawImage(IMG.soil, -cellW * 0.46, -cellH * 0.44, cellW * 0.92, cellH * 0.88);
+          else { ctx.fillStyle = "#6c4629"; ctx.fillRect(-cellW * 0.42, -cellH * 0.4, cellW * 0.84, cellH * 0.8); }
           if (v.type === "farm") {
-            const sway = Math.sin(S.t * 3.5 + c) * 1.6;
-            if (imgReady(IMG.paddy)) {
-              ctx.drawImage(IMG.paddy, -cellW * 0.45 + sway, -cellH * 0.46, cellW * 0.9, cellH * 0.88);
-            } else {
-              ctx.fillStyle = "#f4c430";
-              ctx.beginPath(); ctx.arc(sway, 0, cellW * 0.25, 0, Math.PI * 2); ctx.fill();
-            }
-            ctx.fillStyle = "#24140a"; ctx.fillRect(-16, -cellH * 0.44, 32, 4.5);
-            ctx.fillStyle = "#62d6ff"; ctx.fillRect(-16, -cellH * 0.44, 32 * Math.min(1, v.growth), 4.5);
+            const sway = Math.sin(S.t * 3.5 + c) * 1.4;
+            if (imgReady(IMG.paddy)) ctx.drawImage(IMG.paddy, -cellW * 0.45 + sway, -cellH * 0.45, cellW * 0.9, cellH * 0.88);
+            ctx.fillStyle = "#24140a"; ctx.fillRect(-15, -cellH * 0.42, 30, 4);
+            ctx.fillStyle = "#5bc0f8"; ctx.fillRect(-15, -cellH * 0.42, 30 * Math.min(1, v.growth), 4);
           }
           ctx.restore();
         } else if (v.type === "camp") {
-          drawRealCamp(p.x, p.y, v.lv, false, elastic);
+          drawCamp(p.x, p.y, v.lv, false, elastic);
         }
       });
     }
 
-    // 5. 合兵光弧
+    // 4. 合兵光弧
     for (const b of S.beams) {
-      ctx.save();
-      ctx.strokeStyle = b.col; ctx.lineWidth = 7 * b.life; ctx.globalAlpha = b.life;
-      ctx.beginPath(); ctx.moveTo(b.x0, b.y0); ctx.lineTo(b.x1, b.y1); ctx.stroke();
-      ctx.restore();
+      ctx.save(); ctx.strokeStyle = b.col; ctx.lineWidth = 6 * b.life; ctx.globalAlpha = b.life;
+      ctx.beginPath(); ctx.moveTo(b.x0, b.y0); ctx.lineTo(b.x1, b.y1); ctx.stroke(); ctx.restore();
     }
 
-    // 6. 纸艺立牌单位 & 武将 & 吕布 Boss（Krumit 风格白边 + 粗墨线 + 受击白闪）
-    const sortedUnits = [...S.units].sort((a, b) => a.y - b.y);
-    for (const u of sortedUnits) {
-      drawStandeeUnit(u);
-    }
+    // 5. 真实小兵对推（带斜影 + 真实兵种图 + 蓝/红菱形等级标 + 绿血条，绝无英雄模型！）
+    [...S.units].sort((a, b) => a.y - b.y).forEach(drawTroop);
 
-    // 7. 真实交锋火花 (clash.webp)
+    // 6. 交锋火花 + 纸艺战损碎片 + 冲击波
     for (const sp of S.sparks) {
       if (!imgReady(IMG.clash)) continue;
-      ctx.save();
-      ctx.translate(sp.x, sp.y);
-      ctx.rotate(sp.rot);
-      const sc = 0.7 + (0.34 - sp.life) * 2.2;
+      ctx.save(); ctx.translate(sp.x, sp.y); ctx.rotate(sp.rot);
+      const sc = 0.7 + (0.3 - sp.life) * 2.2;
       ctx.globalAlpha = Math.min(1, sp.life * 3.5);
-      ctx.drawImage(IMG.clash, -16 * sc, -16 * sc, 32 * sc, 32 * sc);
-      ctx.restore();
+      ctx.drawImage(IMG.clash, -14 * sc, -14 * sc, 28 * sc, 28 * sc); ctx.restore();
     }
-
-    // 8. 真实纸艺战损碎片 (paper-shu / paper-qun)
     for (const sc of S.scraps) {
       const pim = sc.side === 1 ? IMG.paperShu : IMG.paperQun;
       if (!imgReady(pim)) continue;
-      ctx.save();
-      ctx.translate(sc.x, sc.y);
-      ctx.rotate(sc.rot);
+      ctx.save(); ctx.translate(sc.x, sc.y); ctx.rotate(sc.rot);
       ctx.globalAlpha = Math.min(1, sc.life * 1.3);
-      ctx.drawImage(pim, -14, -8, 28, 16);
-      ctx.restore();
+      ctx.drawImage(pim, -13, -7, 26, 14); ctx.restore();
     }
-
-    // 9. 冲击波
     for (const r of S.rings) {
-      ctx.save();
-      ctx.strokeStyle = r.col; ctx.lineWidth = 3.5 * r.life; ctx.globalAlpha = r.life;
-      ctx.beginPath(); ctx.arc(r.x, r.y, r.r, 0, Math.PI * 2); ctx.stroke();
-      ctx.restore();
+      ctx.save(); ctx.strokeStyle = r.col; ctx.lineWidth = 3 * r.life; ctx.globalAlpha = r.life;
+      ctx.beginPath(); ctx.arc(r.x, r.y, r.r, 0, Math.PI * 2); ctx.stroke(); ctx.restore();
     }
 
-    // 10. 活手势拖拽轨迹引导（风格 4 零文字也能秒懂）
-    if (S.handGuide && !S.viewingEnemy && !S.draggingCard && !S.dragCampOrigin) {
-      drawHandGuide(S.handGuide);
-    }
+    // 7. 卡通白手套活手势引导
+    if (S.handGuide && !S.viewingEnemy && !S.draggingCard && !S.dragCampOrigin) drawHandGuide(S.handGuide);
 
-    // 11. 飘字
+    // 8. 飘字
     for (const f of S.floats) {
-      ctx.save();
-      ctx.globalAlpha = Math.min(1, f.life * 1.4);
-      ctx.font = f.big ? "900 15px sans-serif" : "900 12.5px sans-serif";
-      ctx.textAlign = "center";
-      ctx.strokeStyle = "#1c0f08"; ctx.lineWidth = 3.8;
-      ctx.strokeText(f.text, f.x, f.y);
-      ctx.fillStyle = f.col;
-      ctx.fillText(f.text, f.x, f.y);
+      ctx.save(); ctx.globalAlpha = Math.min(1, f.life * 1.4);
+      ctx.font = f.big ? "900 14px sans-serif" : "900 12px sans-serif";
+      ctx.textAlign = "center"; ctx.strokeStyle = "#1c0f08"; ctx.lineWidth = 3.5;
+      ctx.strokeText(f.text, f.x, f.y); ctx.fillStyle = f.col; ctx.fillText(f.text, f.x, f.y);
       ctx.restore();
     }
   }
 
-  function drawRealCamp(x, y, lv, isEnemy, elastic) {
+  function drawCamp(x, y, lv, isEnemy, elastic) {
     const im = isEnemy ? IMG.campArcher : IMG.campSpear;
-    ctx.save();
-    ctx.translate(x, y);
-    ctx.scale(elastic, 2 - elastic);
-    ctx.fillStyle = "rgba(24,14,8,0.34)";
-    ctx.beginPath(); ctx.ellipse(0, cellH * 0.32, cellW * 0.36, 7, 0, 0, Math.PI * 2); ctx.fill();
-    if (imgReady(im)) {
-      ctx.drawImage(im, -cellW * 0.48, -cellH * 0.5, cellW * 0.96, cellH * 0.96);
-    } else {
-      ctx.fillStyle = isEnemy ? "#99241b" : "#c74434"; ctx.strokeStyle = "#24150c"; ctx.lineWidth = 2.5;
-      ctx.beginPath(); ctx.roundRect(-cellW * 0.36, -cellH * 0.32, cellW * 0.72, cellH * 0.64, 6); ctx.fill(); ctx.stroke();
-    }
-    const stars = Math.min(3, lv);
-    for (let i = 0; i < stars; i++) {
-      const sx = (i - (stars - 1) / 2) * 14 - 7;
-      if (imgReady(IMG.star)) ctx.drawImage(IMG.star, sx, cellH * 0.18, 14, 14);
-    }
+    ctx.save(); ctx.translate(x, y); ctx.scale(elastic, 2 - elastic);
+    ctx.fillStyle = "rgba(20,12,6,0.34)";
+    ctx.beginPath(); ctx.ellipse(0, cellH * 0.3, cellW * 0.36, 6, 0, 0, Math.PI * 2); ctx.fill();
+    if (imgReady(im)) ctx.drawImage(im, -cellW * 0.46, -cellH * 0.48, cellW * 0.92, cellH * 0.92);
+    // 右下角真实《屯田战》等级方框标 [1] / [2]
+    ctx.fillStyle = isEnemy ? "#e85c4a" : "#b8dbff";
+    ctx.strokeStyle = "#1f1209"; ctx.lineWidth = 2;
+    ctx.beginPath(); ctx.roundRect(cellW * 0.14, cellH * 0.1, 16, 16, 3); ctx.fill(); ctx.stroke();
+    ctx.fillStyle = "#1f1209"; ctx.font = "900 11px sans-serif"; ctx.textAlign = "center";
+    ctx.fillText(String(lv), cellW * 0.14 + 8, cellH * 0.1 + 12);
     ctx.restore();
   }
 
-  function drawStandeeUnit(u) {
-    const hop = Math.abs(Math.sin(u.hopPhase)) * (u.boss ? 4 : 3.2);
-    ctx.save();
-    ctx.translate(u.x, u.y - hop);
-    ctx.rotate(u.recoil || 0);
+  function drawTroop(u) {
+    const hop = Math.abs(Math.sin(u.hopPhase)) * 2.6;
+    ctx.save(); ctx.translate(u.x, u.y - hop); ctx.rotate(u.recoil || 0);
+    // 斜向地面投影（对齐实机截图）
+    ctx.fillStyle = "rgba(18,12,6,0.42)";
+    ctx.beginPath(); ctx.ellipse(5, hop + 11, 12, 4.5, 0.25, 0, Math.PI * 2); ctx.fill();
 
-    ctx.fillStyle = "rgba(20,12,6,0.38)";
-    ctx.beginPath(); ctx.ellipse(0, hop + (u.boss ? 16 : 11), u.boss ? 18 : 11, 5, 0, 0, Math.PI * 2); ctx.fill();
-
-    if (u.boss && S.lvbuThreat) {
-      ctx.strokeStyle = `rgba(235, 45, 35, ${0.55 + 0.35 * Math.sin(S.t * 9)})`;
-      ctx.fillStyle = "rgba(235, 45, 35, 0.18)";
-      ctx.lineWidth = 3;
-      ctx.beginPath(); ctx.arc(0, 0, 42 + 7 * Math.sin(S.t * 7), 0, Math.PI * 2); ctx.fill(); ctx.stroke();
-    }
-
-    if (u.heroKey) {
-      const rad = u.boss ? 21 : 16;
-      if (u.boss) {
-        ctx.strokeStyle = "#ff2e22"; ctx.lineWidth = 3;
-        ctx.beginPath(); ctx.moveTo(-6, -rad + 2); ctx.quadraticCurveTo(-24, -rad - 24, -30, -4); ctx.stroke();
-        ctx.beginPath(); ctx.moveTo(6, -rad + 2); ctx.quadraticCurveTo(24, -rad - 24, 30, -4); ctx.stroke();
-      }
-      ctx.beginPath(); ctx.arc(0, 0, rad + 3, 0, Math.PI * 2);
-      ctx.fillStyle = u.flash > 0.25 ? "#ffffff" : (u.side === 1 ? "#fff4d6" : "#ff4b3e");
-      ctx.fill();
-      ctx.lineWidth = 2.5; ctx.strokeStyle = "#24150c"; ctx.stroke();
-
-      if (imgReady(IMG[u.heroKey])) {
-        ctx.save();
-        ctx.beginPath(); ctx.arc(0, 0, rad, 0, Math.PI * 2); ctx.clip();
-        ctx.drawImage(IMG[u.heroKey], -rad, -rad, rad * 2, rad * 2);
-        if (u.flash > 0.25) {
-          ctx.fillStyle = `rgba(255,255,255,${u.flash * 0.72})`;
-          ctx.fillRect(-rad, -rad, rad * 2, rad * 2);
-        }
-        ctx.restore();
-      } else {
-        ctx.beginPath(); ctx.arc(0, 0, rad, 0, Math.PI * 2);
-        ctx.fillStyle = u.boss ? "#9e1c14" : "#2f6c3d"; ctx.fill();
-      }
-
-      ctx.fillStyle = u.boss ? "#991b1b" : "#24150c";
-      ctx.beginPath(); ctx.roundRect(-16, rad - 4, 32, 13, 4); ctx.fill();
-      ctx.fillStyle = "#ffe07c"; ctx.font = "900 9.5px sans-serif"; ctx.textAlign = "center";
-      ctx.fillText(u.name, 0, rad + 5.5);
+    const im = u.side === -1 ? IMG.troopCav : (u.kind === "blade" ? IMG.troopBlade : IMG.troopSpear);
+    if (imgReady(im)) {
+      const h = u.side === -1 ? 34 : 30;
+      const w = (im.naturalWidth / im.naturalHeight) * h;
+      if (u.flash > 0.25) ctx.filter = "brightness(2.4)";
+      ctx.drawImage(im, -w / 2, -h * 0.62, w, h);
+      ctx.filter = "none";
     } else {
-      const rad = u.lv >= 2 ? 12 : 9.5;
-      ctx.fillStyle = u.flash > 0.25 ? "#ffffff" : (u.lv >= 2 ? "#f5b82e" : "#2d8fd8");
-      ctx.strokeStyle = "#24150c"; ctx.lineWidth = 2.5;
-      ctx.beginPath(); ctx.arc(0, 0, rad, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
-      ctx.fillStyle = "#fff"; ctx.font = "900 9px sans-serif"; ctx.textAlign = "center";
-      ctx.fillText(u.lv >= 2 ? "精" : "枪", 0, 3);
+      ctx.fillStyle = u.side === 1 ? "#3693c9" : "#cc3a2f";
+      ctx.beginPath(); ctx.arc(0, 0, 9, 0, Math.PI * 2); ctx.fill();
     }
 
-    const bw = u.boss ? 36 : 24;
-    const by = u.boss ? -29 : -22;
-    ctx.fillStyle = "#1c1008"; ctx.fillRect(-bw / 2, by, bw, 4);
-    ctx.fillStyle = u.side === 1 ? "#59e368" : "#ff4b3e";
-    ctx.fillRect(-bw / 2, by, bw * Math.max(0, u.hp / u.maxHp), 4);
+    // 顶部细绿血条
+    ctx.fillStyle = "#1b1109"; ctx.fillRect(-12, -23, 24, 3.5);
+    ctx.fillStyle = u.side === 1 ? "#67eb6e" : "#ff5247";
+    ctx.fillRect(-12, -23, 24 * Math.max(0, u.hp / u.maxHp), 3.5);
+
+    // 左侧真实蓝/红菱形等级标（对齐 final_step_88.png）
+    ctx.save(); ctx.translate(-14, -14); ctx.rotate(Math.PI / 4);
+    ctx.fillStyle = u.side === 1 ? "#246bc2" : "#b8251c";
+    ctx.strokeStyle = "#fff6dc"; ctx.lineWidth = 1.2;
+    ctx.fillRect(-5.5, -5.5, 11, 11); ctx.strokeRect(-5.5, -5.5, 11, 11);
+    ctx.restore();
+    ctx.fillStyle = "#fff"; ctx.font = "900 8.5px sans-serif"; ctx.textAlign = "center";
+    ctx.fillText(String(u.lv), -14, -11);
     ctx.restore();
   }
 
@@ -1643,69 +1474,36 @@
     let sx, sy, ex, ey;
     if (g.mode === "card") {
       const idx = g.cardType === "soil" ? 0 : g.cardType === "farm" ? 1 : 2;
-      sx = cw * (0.2 + idx * 0.3);
-      sy = ch * 0.90;
-      const tp = cellCenter(g.toCell.c, g.toCell.r);
-      ex = tp.x; ey = tp.y;
+      sx = cw * (0.28 + idx * 0.22); sy = ch * 0.91;
+      const tp = cellCenter(g.toCell.c, g.toCell.r); ex = tp.x; ey = tp.y;
     } else {
-      const fp = cellCenter(g.fromCell.c, g.fromCell.r);
-      const tp = cellCenter(g.toCell.c, g.toCell.r);
+      const fp = cellCenter(g.fromCell.c, g.fromCell.r), tp = cellCenter(g.toCell.c, g.toCell.r);
       sx = fp.x; sy = fp.y; ex = tp.x; ey = tp.y;
     }
     const p = (S.t * 0.72) % 1;
     const ease = p < 0.72 ? (p / 0.72) : 1;
     const cx = sx + (ex - sx) * ease;
-    const cy = sy + (ey - sy) * ease - Math.sin(ease * Math.PI) * 32;
-    const pinch = (p < 0.14 || p > 0.72) ? 0.9 : 1.04;
+    const cy = sy + (ey - sy) * ease - Math.sin(ease * Math.PI) * 30;
 
     ctx.save();
-    // 目标落点脉冲波纹圈（PvZ 2 引导感）
-    const rippleR = 10 + ((S.t * 28) % 18);
-    ctx.strokeStyle = `rgba(255, 224, 102, ${1 - (rippleR - 10) / 18})`;
-    ctx.lineWidth = 3;
+    const rippleR = 9 + ((S.t * 26) % 16);
+    ctx.strokeStyle = `rgba(255, 224, 102, ${1 - (rippleR - 9) / 16})`; ctx.lineWidth = 2.8;
     ctx.beginPath(); ctx.arc(ex, ey, rippleR, 0, Math.PI * 2); ctx.stroke();
 
-    // 粗虚线弧形拖拽轨迹
-    ctx.strokeStyle = "rgba(255, 224, 102, 0.9)";
-    ctx.lineWidth = 3.2;
-    ctx.setLineDash([7, 5]);
-    ctx.beginPath();
-    ctx.moveTo(sx, sy);
-    ctx.quadraticCurveTo((sx + ex) / 2, Math.min(sy, ey) - 38, ex, ey);
-    ctx.stroke();
+    ctx.strokeStyle = "rgba(255, 224, 102, 0.88)"; ctx.lineWidth = 3; ctx.setLineDash([6, 5]);
+    ctx.beginPath(); ctx.moveTo(sx, sy); ctx.quadraticCurveTo((sx + ex) / 2, Math.min(sy, ey) - 34, ex, ey); ctx.stroke();
     ctx.setLineDash([]);
 
-    // 风格 3：粗墨线卡通白手套活手势指针
     ctx.globalAlpha = p > 0.86 ? (1 - (p - 0.86) / 0.14) : 1;
-    ctx.translate(cx, cy);
-    ctx.scale(pinch, pinch);
-    ctx.rotate(-0.22);
-    // 手套投影
-    ctx.fillStyle = "rgba(24,14,8,0.34)";
-    ctx.beginPath(); ctx.ellipse(4, 18, 13, 6, 0, 0, Math.PI * 2); ctx.fill();
-    // 食指与手掌轮廓
-    ctx.fillStyle = "#fff8e8";
-    ctx.strokeStyle = "#24150c";
-    ctx.lineWidth = 2.6;
-    ctx.lineJoin = "round";
+    ctx.translate(cx, cy); ctx.rotate(-0.2);
+    ctx.fillStyle = "#fff8e8"; ctx.strokeStyle = "#24150c"; ctx.lineWidth = 2.4; ctx.lineJoin = "round";
     ctx.beginPath();
-    ctx.moveTo(-4, -15);
-    ctx.lineTo(2, -15);
-    ctx.lineTo(3, -3);
-    ctx.lineTo(9, -3);
-    ctx.lineTo(13, 1);
-    ctx.lineTo(13, 12);
-    ctx.quadraticCurveTo(12, 18, 2, 18);
-    ctx.lineTo(-6, 18);
-    ctx.quadraticCurveTo(-13, 16, -13, 7);
-    ctx.lineTo(-10, 1);
-    ctx.lineTo(-4, 4);
-    ctx.closePath();
-    ctx.fill();
-    ctx.stroke();
-    // 红色腕带袖口
+    ctx.moveTo(-4, -14); ctx.lineTo(2, -14); ctx.lineTo(3, -3); ctx.lineTo(9, -3);
+    ctx.lineTo(12, 1); ctx.lineTo(12, 11); ctx.quadraticCurveTo(11, 16, 2, 16);
+    ctx.lineTo(-6, 16); ctx.quadraticCurveTo(-12, 14, -12, 6); ctx.lineTo(-9, 1); ctx.lineTo(-4, 3);
+    ctx.closePath(); ctx.fill(); ctx.stroke();
     ctx.fillStyle = "#c92a1e";
-    ctx.beginPath(); ctx.roundRect(-8, 16, 16, 6, 3); ctx.fill(); ctx.stroke();
+    ctx.beginPath(); ctx.roundRect(-7, 14, 14, 5, 2.5); ctx.fill(); ctx.stroke();
     ctx.restore();
   }
 
