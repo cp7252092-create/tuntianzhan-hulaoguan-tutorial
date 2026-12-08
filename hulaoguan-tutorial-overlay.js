@@ -48,10 +48,10 @@
     }
     #hg-entry-hint.hide { display: none; }
 
-    /* 顶部紧凑军令条（位于血条下方非交互边界，绝不遮挡绿色可种植棋盘与底部手牌！） */
+    /* 顶部紧凑军令条（位于红蓝血条正下方，宽屏下自动对齐居中 390:844 游戏区宽度） */
     #hg-order {
-      position: fixed; top: 10.6%; left: 50%; transform: translateX(-50%);
-      width: min(94vw, 420px); z-index: 9993; pointer-events: none;
+      position: fixed; top: 15.6%; left: 50%; transform: translateX(-50%);
+      width: min(94vw, calc(100vh * 390 / 844 * 0.96)); z-index: 9993; pointer-events: none;
       background: linear-gradient(180deg, rgba(252,242,216,0.97) 0%, rgba(235,212,166,0.97) 100%);
       border: 2.5px solid #24150c; border-radius: 12px;
       box-shadow: 0 3px 0 #24150c, 0 8px 18px rgba(0,0,0,0.45);
@@ -345,26 +345,29 @@
   }
 
   // =========================================================================
-  // 真实 Cocos 画布坐标映射器（精确对齐 7x8 真实网格与底部 5 格手牌！）
+  // 真实 Cocos 画布坐标映射器（自动锁定居中 390:844 竖屏区，兼容 16:9 电脑宽屏与手机竖屏！）
   // =========================================================================
   function getGameRect() {
     const gc = document.getElementById("GameCanvas");
-    if (gc) {
-      const r = gc.getBoundingClientRect();
-      if (r.width > 100 && r.height > 100) return r;
-    }
-    return { left: 0, top: 0, width: window.innerWidth, height: window.innerHeight };
+    const raw = (gc && gc.getBoundingClientRect().width > 100)
+      ? gc.getBoundingClientRect()
+      : { left: 0, top: 0, width: window.innerWidth, height: window.innerHeight };
+    const aspect = 390 / 844;
+    const gameH = raw.height;
+    const gameW = Math.min(raw.width, gameH * aspect);
+    const gameLeft = raw.left + (raw.width - gameW) / 2;
+    return { left: gameLeft, top: raw.top, width: gameW, height: gameH };
   }
 
   function cellToScreen(rect, col, row) {
-    // Real Cocos player grid: col 0..6, row 12..19
-    const gx = rect.width * 0.032;
-    const gw = rect.width * 0.936;
-    const gy = rect.height * 0.125;
-    const gh = rect.height * 0.715;
+    // 实机截图实测：7列棋盘(col 0..6)居中对齐底部3张主牌宽度，10行可见网格(row 10..19)位于 y=21.5%..82.5%
+    const gx = rect.width * 0.145;
+    const gw = rect.width * 0.71;
+    const gy = rect.height * 0.215;
+    const gh = rect.height * 0.61;
     const cw = gw / 7;
-    const ch = gh / 8;
-    const rr = Math.max(0, Math.min(7, row - 12));
+    const ch = gh / 10;
+    const rr = Math.max(0, Math.min(9, row - 10));
     const cc = Math.max(0, Math.min(6, col));
     return {
       x: gx + (cc + 0.5) * cw,
@@ -376,12 +379,12 @@
   }
 
   function deckSlotRect(rect, slotIndex) {
-    // Real Cocos 5-slot bottom deck: 0=刷新, 1=土块, 2=稻田, 3=兵营, 4=将领
-    const centers = [0.10, 0.285, 0.495, 0.705, 0.90];
-    const w = rect.width * (slotIndex === 0 || slotIndex === 4 ? 0.16 : 0.19);
-    const h = rect.height * 0.125;
+    // 实机底部 5 格：0=刷新, 1=土块, 2=稻田, 3=刀兵营, 4=将领
+    const centers = [0.065, 0.275, 0.50, 0.725, 0.935];
+    const w = rect.width * (slotIndex === 0 || slotIndex === 4 ? 0.145 : 0.185);
+    const h = rect.height * 0.132;
     const cx = rect.width * centers[slotIndex];
-    const cy = rect.height * 0.922;
+    const cy = rect.height * 0.92;
     return { cx, cy, x: cx - w / 2, y: cy - h / 2, w, h };
   }
 
@@ -417,35 +420,35 @@
 
     if (T.act === 1) {
       if (!emptySoil) {
-        // 1a: 拖底部【土块】(slot 1) -> 后排绿色草地 (col 2, row 18)
+        // 1a: 拖底部【土块】(slot 1) -> 实机默认已开垦的绿色草地 (col 3, row 17)
         const card = deckSlotRect(rect, 1);
-        const cell = cellToScreen(rect, 2, 18);
+        const cell = cellToScreen(rect, 3, 17);
         drawPulseBox(card.x, card.y, card.w, card.h, "按住【土块】");
         drawTargetCell(cell.rx, cell.ry, cell.cw, cell.ch, "拖到这里开荒");
         drawGloveDrag(card.cx, card.cy, cell.x, cell.y);
       } else {
         // 1b: 拖底部【稻田】(slot 2) -> 玩家刚刚开垦的真实土块坐标！
         const card = deckSlotRect(rect, 2);
-        const cell = cellToScreen(rect, emptySoil.c ?? emptySoil.col ?? 2, emptySoil.r ?? emptySoil.row ?? 18);
+        const cell = cellToScreen(rect, emptySoil.c ?? emptySoil.col ?? 3, emptySoil.r ?? emptySoil.row ?? 17);
         drawPulseBox(card.x, card.y, card.w, card.h, "按住【稻田】");
         drawTargetCell(cell.rx, cell.ry, cell.cw, cell.ch, "种在土块上!");
         drawGloveDrag(card.cx, card.cy, cell.x, cell.y);
       }
     } else if (T.act === 2) {
-      // 拖底部【兵营】(slot 3) -> 中线防线 (col 2 or 4, row 15)
+      // 拖底部【兵营】(slot 3) -> 绿色可用格 (col 3 or 4, row 17/18)
       const card = deckSlotRect(rect, 3);
-      const targetCol = camps.length === 0 ? 2 : 4;
-      const cell = cellToScreen(rect, targetCol, 15);
+      const targetCol = camps.length === 0 ? 3 : 4;
+      const cell = cellToScreen(rect, targetCol, 17);
       drawPulseBox(card.x, card.y, card.w, card.h, "按住【兵营】");
       drawTargetCell(cell.rx, cell.ry, cell.cw, cell.ch, `拍第 ${camps.length + 1} 座营!`);
       drawGloveDrag(card.cx, card.cy, cell.x, cell.y);
     } else if (T.act === 3) {
       // 直接读取玩家真实两座 1 级兵营坐标，白手套从 A 营拖到 B 营合星！
       const lv1 = camps.filter(c => (c.lv || 1) === 1);
-      const cA = lv1[0] || { c: 2, r: 15 };
-      const cB = lv1[1] || { c: 4, r: 15 };
-      const pA = cellToScreen(rect, cA.c ?? cA.col ?? 2, cA.r ?? cA.row ?? 15);
-      const pB = cellToScreen(rect, cB.c ?? cB.col ?? 4, cB.r ?? cB.row ?? 15);
+      const cA = lv1[0] || { c: 3, r: 17 };
+      const cB = lv1[1] || { c: 4, r: 17 };
+      const pA = cellToScreen(rect, cA.c ?? cA.col ?? 3, cA.r ?? cA.row ?? 17);
+      const pB = cellToScreen(rect, cB.c ?? cB.col ?? 4, cB.r ?? cB.row ?? 17);
       drawTargetCell(pA.rx, pA.ry, pA.cw, pA.ch, "按住此营");
       drawTargetCell(pB.rx, pB.ry, pB.cw, pB.ch, "拖来合星!");
       drawGloveDrag(pA.x, pA.y, pB.x, pB.y);
